@@ -1,0 +1,727 @@
+/* FIT4014 · Add-on CSS & Nhận diện Thương hiệu Đại học Đại Nam (Cam - Xanh). Nạp SAU css/styles.css. */
+
+/* Dải màu nhận diện Cam - Xanh Đại Nam trên đỉnh trang */
+.dnu-ribbon {
+  height: 4px;
+  background: linear-gradient(90deg, #183e94 0%, #204098 58%, #f37021 58%, #ff9248 100%);
+}
+
+.dnu-header-logo-wrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 44px;
+  padding: 4px;
+  border-radius: 10px;
+  background: #ffffff;
+  border: 1.5px solid rgba(243, 112, 33, 0.35);
+  box-shadow: 0 2px 6px rgba(24, 62, 148, 0.08);
+  flex-shrink: 0;
+}
+
+.dnu-header-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.dnu-org-tag {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  color: var(--dnu-orange);
+  text-transform: uppercase;
+  margin-bottom: 1px;
+}
+
+/* KEY VISUAL TRANG CHỦ: TÔNG CAM - XANH ĐẠI HỌC ĐẠI NAM */
+.hero-section {
+  margin-bottom: 28px;
+}
+
+.dnu-hero {
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+  background: linear-gradient(128deg, #0b2256 0%, #163b8c 54%, #1e4db7 100%);
+  color: #ffffff;
+  padding: 34px 38px;
+  box-shadow: 0 16px 38px rgba(12, 36, 92, 0.22);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.dnu-hero-bg-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 32px 32px;
+  mask-image: linear-gradient(90deg, rgba(0,0,0,0.85), rgba(0,0,0,0.2));
+  pointer-events: none;
+}
+
+.dnu-hero-glow-orange {
+  position: absolute;
+  right: -90px;
+  top: -110px;
+  width: 440px;
+  height: 440px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(243, 112, 33, 0.48) 0%, rgba(243, 112, 33, 0.12) 48%, transparent 72%);
+  pointer-events: none;
+}
+
+.dnu-hero-ribbon-accent {
+  position: absolute;
+  right: 260px;
+  bottom: -60px;
+  width: 340px;
+  height: 150px;
+  transform: rotate(-18deg);
+  background: linear-gradient(90deg, rgba(243, 112, 33, 0.32), rgba(255, 154, 77, 0.04));
+  border-top: 2px solid rgba(255, 160, 92, 0.45);
+  pointer-events: none;
+}
+
+.dnu-hero-content {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1.45fr 0.55fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.dnu-hero-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.dnu-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.dnu-pill-orange {
+  background: #f37021;
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(243, 112, 33, 0.4);
+}
+
+.dnu-pill-glass {
+  background: rgba(255, 255, 255, 0.12);
+  color: #e2e8f0;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.dnu-kv-title {
+  margin: 0 0 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  line-height: 1.22;
+}
+
+.dnu-kv-kicker {
+  font-size: 1.18rem;
+  font-weight: 700;
+  color: #ffd5b8;
+  letter-spacing: 0.01em;
+}
+
+.dnu-kv-course {
+  font-size: 2.05rem;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+  text-shadow: 0 2px 12px rgba(8, 22, 58, 0.35);
+  border-left: 5px solid #f37021;
+  padding-left: 14px;
+}
+
+.dnu-kv-desc {
+  margin: 0 0 20px;
+  font-size: 0.92rem;
+  color: rgba(241, 245, 249, 0.9);
+  max-width: 720px;
+  line-height: 1.6;
+}
+
+.dnu-kv-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  max-width: 680px;
+  margin-bottom: 22px;
+}
+
+.dnu-kv-stat {
+  background: rgba(11, 30, 74, 0.52);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-top: 3px solid #f37021;
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+
+.dnu-kv-stat strong {
+  display: block;
+  font-size: 1.18rem;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.dnu-kv-stat span {
+  font-size: 0.74rem;
+  color: #cbd5e1;
+}
+
+.dnu-kv-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.dnu-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.15s ease, filter 0.15s ease, background 0.15s ease;
+}
+
+.dnu-cta:hover {
+  transform: translateY(-1px);
+}
+
+.dnu-cta-orange {
+  background: linear-gradient(135deg, #f37021 0%, #ff8533 100%);
+  color: #ffffff;
+  box-shadow: 0 6px 16px rgba(243, 112, 33, 0.42);
+}
+
+.dnu-cta-orange:hover {
+  filter: brightness(1.06);
+}
+
+.dnu-cta-glass {
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.26);
+}
+
+.dnu-cta-glass:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.dnu-hero-right {
+  display: flex;
+  justify-content: center;
+}
+
+.dnu-crest-card {
+  background: #ffffff;
+  color: #0f172a;
+  border-radius: 18px;
+  padding: 24px 22px 18px;
+  width: 100%;
+  max-width: 290px;
+  text-align: center;
+  box-shadow: 0 14px 32px rgba(6, 18, 48, 0.35);
+  border: 3px solid rgba(243, 112, 33, 0.65);
+  position: relative;
+}
+
+.dnu-crest-ring {
+  background: radial-gradient(circle, #fff8f3 0%, #ffffff 72%);
+  border: 1px dashed rgba(243, 112, 33, 0.45);
+  border-radius: 14px;
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+.dnu-hero-logo {
+  width: 100%;
+  max-width: 195px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+.dnu-crest-caption strong {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: #183e94;
+  margin-bottom: 3px;
+}
+
+.dnu-crest-caption span {
+  display: block;
+  font-size: 0.74rem;
+  color: #475569;
+}
+
+.dnu-crest-bar {
+  display: flex;
+  height: 5px;
+  border-radius: 999px;
+  overflow: hidden;
+  margin-top: 12px;
+}
+
+.dnu-crest-bar .bar-blue {
+  flex: 1;
+  background: #183e94;
+}
+
+.dnu-crest-bar .bar-orange {
+  flex: 1;
+  background: #f37021;
+}
+
+/* Đồng bộ điểm nhấn Cam - Xanh xuyên suốt các phần */
+.eyebrow {
+  color: var(--dnu-orange) !important;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.eyebrow::before {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  background: var(--dnu-blue);
+}
+
+.seg-btn.active {
+  color: var(--primary);
+  border-bottom: 2px solid var(--dnu-orange);
+}
+
+.ev-fill {
+  background: linear-gradient(90deg, #183e94 0%, #f37021 100%) !important;
+}
+
+.kpi-card.kpi-primary {
+  border-left: 4px solid var(--dnu-orange);
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.footer-logo {
+  width: 44px;
+  height: 40px;
+  object-fit: contain;
+  background: #ffffff;
+  padding: 4px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+}
+
+@media (max-width: 960px) {
+  .dnu-hero {
+    padding: 24px 20px;
+  }
+  .dnu-hero-content {
+    grid-template-columns: 1fr;
+  }
+  .dnu-kv-course {
+    font-size: 1.55rem;
+  }
+  .dnu-kv-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* KPI 6 cột & Phễu minh chứng */
+@media (min-width: 1180px) {
+  .kpi-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+}
+.funnel-wrap { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--border); overflow-x: auto; }
+.funnel-table { width: 100%; border-collapse: collapse; font-size: 0.78rem; text-align: left; }
+.funnel-table th, .funnel-table td { padding: 5px 8px; border-bottom: 1px solid var(--border); white-space: nowrap; }
+.funnel-table th { color: var(--text-muted); font-weight: 700; font-size: 0.73rem; text-transform: uppercase; }
+
+/* Ma trận CLO × tiêu chí */
+@media (min-width: 1081px) {
+  .clo-matrix-layout { grid-template-columns: 0.85fr 1.15fr; }
+}
+.criteria-col { min-width: 0; }
+.matrix-wrap { overflow-x: auto; }
+.obe-matrix { width: 100%; border-collapse: separate; border-spacing: 3px; font-size: 0.76rem; text-align: center; }
+.obe-matrix th { padding: 4px 2px; color: var(--text-secondary); white-space: nowrap; }
+.obe-matrix tbody th { text-align: left; padding-right: 6px; }
+.obe-matrix tbody th small { display: block; font-weight: 600; color: var(--text-muted); }
+.obe-matrix td { height: 36px; min-width: 32px; border-radius: 6px; background: var(--bg-subtle); }
+.obe-matrix td.hit { background: var(--primary); color: var(--bg-elevated); font-weight: 800; }
+.obe-matrix td.hit.note { background: var(--warn-bg); color: var(--text); border: 2px dashed var(--warn); }
+.obe-matrix td.total { font-weight: 800; }
+.obe-matrix tbody tr { cursor: pointer; transition: opacity 0.15s; }
+.obe-matrix tr.dimmed { opacity: 0.28; }
+.obe-matrix tr.highlighted th { color: var(--primary); }
+.tc-legend {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 14px;
+  margin: 12px 0 0; padding: 0; list-style: none; font-size: 0.78rem;
+}
+.tc-legend li.dimmed { opacity: 0.35; }
+.tc-legend li.highlighted { color: var(--primary); font-weight: 700; }
+.matrix-note {
+  margin: 12px 0 0; padding: 10px 12px; border-radius: var(--radius-sm);
+  background: var(--primary-soft); font-size: 0.82rem;
+}
+
+/* Khung 4 Thành phần Sản phẩm Đầu ra OBE & Ô Minh chứng chi tiết */
+.deliverables-spec-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.deliv-card {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--dnu-blue);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.deliv-card:nth-child(even) {
+  border-top-color: var(--dnu-orange);
+}
+
+.deliv-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.deliv-step {
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: var(--primary-soft);
+  color: var(--primary);
+}
+
+.deliv-card:nth-child(even) .deliv-step {
+  background: var(--dnu-orange-soft);
+  color: var(--dnu-orange);
+}
+
+.deliv-clo {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.deliv-title {
+  margin: 6px 0 4px;
+  font-size: 0.94rem;
+  font-weight: 800;
+  color: var(--text);
+  line-height: 1.35;
+}
+
+.deliv-desc {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.deliv-stat {
+  padding-top: 8px;
+  border-top: 1px dashed var(--border-strong);
+  font-size: 0.77rem;
+  color: var(--text-secondary);
+}
+
+.deliv-stat strong {
+  color: var(--primary);
+}
+
+/* Cột Sản phẩm & Minh chứng năng lực trong bảng 119 SV */
+.col-evidence {
+  min-width: 340px;
+  max-width: 470px;
+}
+
+.ev-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.ev-cell-top {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.ev-topic {
+  font-weight: 800;
+  font-size: 0.86rem;
+  color: var(--primary);
+}
+
+.ev-deploy-pill {
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 1px 7px;
+  border-radius: 999px;
+}
+
+.ev-deploy-ok {
+  background: var(--good-bg);
+  color: var(--good);
+}
+
+.ev-deploy-missing {
+  background: var(--warn-bg);
+  color: var(--warn);
+}
+
+.ev-cell-desc {
+  font-size: 0.81rem;
+  color: var(--text-secondary);
+  line-height: 1.45;
+}
+
+.ev-badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 2px;
+}
+
+.ev-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 7px;
+  border-radius: 6px;
+  font-size: 0.71rem;
+  font-weight: 600;
+  border: 1px solid var(--border);
+  background: var(--bg-subtle);
+  color: var(--text-secondary);
+}
+
+.ev-badge b {
+  color: var(--primary);
+  font-weight: 800;
+}
+
+.ev-badge.ev-good {
+  background: var(--good-bg);
+  border-color: rgba(5, 150, 105, 0.28);
+  color: var(--good);
+}
+
+.ev-badge.ev-good b {
+  color: inherit;
+}
+
+.ev-badge.ev-warn {
+  background: var(--warn-bg);
+  border-color: rgba(217, 119, 6, 0.32);
+  color: var(--warn);
+}
+
+.ev-badge.ev-warn b {
+  color: inherit;
+}
+
+.ev-badge.ev-zero {
+  background: var(--zero-bg);
+  border-color: rgba(190, 18, 60, 0.35);
+  color: var(--zero);
+  font-weight: 700;
+}
+
+.prod-topic-banner {
+  margin-top: 6px;
+  padding: 5px 9px;
+  border-radius: 7px;
+  background: var(--primary-soft);
+  color: var(--primary);
+  font-size: 0.8rem;
+  font-weight: 800;
+}
+
+@media (max-width: 1080px) {
+  .deliverables-spec-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 680px) {
+  .deliverables-spec-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Kệ sản phẩm */
+#btn-showcase-more { margin-top: 14px; }
+
+/* Bảng: tiêu đề dính + chip lọc nhanh */
+.table-responsive { max-height: 70vh; overflow: auto; }
+.data-table th { position: sticky; top: 0; z-index: 2; }
+.quick-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+.chip {
+  border: 1px solid var(--border-strong); background: var(--bg-elevated); color: var(--text-secondary);
+  border-radius: 999px; padding: 5px 12px; font: 600 0.8rem var(--font-sans); cursor: pointer;
+}
+.chip.on { border-color: var(--primary); background: var(--primary-soft); color: var(--primary); }
+.chip[data-group="0 nộp bài"] { border-color: var(--zero); color: var(--zero); }
+.chip[data-group="0 nộp bài"].on { background: var(--zero-bg); }
+.chip-reset { border-style: dashed; }
+.chip:focus-visible, .btn:focus-visible, .seg-btn:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
+
+/* Chế độ trình chiếu */
+.btn-present { background: linear-gradient(135deg, #f37021 0%, #ff8533 100%); border-color: #f37021; color: #ffffff; }
+.btn-present:hover { background: linear-gradient(135deg, #e06114 0%, #f37021 100%); filter: brightness(1.04); }
+.present-hud { display: none; }
+html.presenting { font-size: 18px; }
+html.presenting .container { max-width: 1600px; }
+html.presenting .topbar { position: static; }
+html.presenting .subnav,
+html.presenting .footer,
+html.presenting #btn-export-csv,
+html.presenting main .section:not(.slide-on) { display: none; }
+html.presenting main { padding-bottom: 84px; }
+html.presenting .present-hud {
+  position: fixed; right: 18px; bottom: 18px; z-index: 70; display: flex; align-items: center; gap: 10px;
+  padding: 8px 12px; border-radius: 999px; background: var(--bg-elevated);
+  border: 1px solid var(--border-strong); box-shadow: var(--shadow-md); font-weight: 700;
+}
+
+/* Che danh tính (chỉ che Họ tên, MSSV và liên kết cá nhân; giữ rõ Sản phẩm & Minh chứng OBE) */
+body.masked #students-tbody tr.student-row td:nth-child(2),
+body.masked #students-tbody tr.student-row td:nth-child(3),
+body.masked #students-tbody tr.student-row td:nth-child(8),
+body.masked .prod-student,
+body.masked .prod-meta,
+body.masked .prod-links,
+body.masked #modal-student-meta,
+body.masked #modal-student-name,
+body.masked #modal-body-content > .modal-grid > .modal-box:nth-child(2) > div {
+  filter: blur(7px); user-select: none; pointer-events: none;
+}
+
+/* Ghi chú nội bộ giảng viên: MẶC ĐỊNH GIẤU HOÀN TOÀN */
+body:not(.show-internal-notes) .internal-secret {
+  display: none !important;
+}
+
+.internal-note-box {
+  margin-top: 6px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: rgba(71, 85, 105, 0.1);
+  border: 1px dashed var(--border-strong);
+  color: var(--text-secondary);
+  font-size: 0.76rem;
+  line-height: 1.45;
+}
+
+.btn-internal-lock {
+  border: 1px dashed var(--border-strong);
+  background: transparent;
+  color: var(--text-muted);
+  border-radius: 999px;
+  padding: 2px 9px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  cursor: pointer;
+  opacity: 0.65;
+  transition: opacity 0.15s, background 0.15s, color 0.15s;
+}
+
+.btn-internal-lock:hover {
+  opacity: 1;
+}
+
+.btn-internal-lock.unlocked {
+  opacity: 1;
+  background: var(--bg-elevated);
+  border-style: solid;
+  border-color: var(--dnu-orange);
+  color: var(--dnu-orange);
+}
+
+.btn-collapse-zero {
+  border: 1px solid rgba(190, 18, 60, 0.4);
+  background: rgba(255, 255, 255, 0.75);
+  color: var(--zero);
+  border-radius: 6px;
+  padding: 3px 9px;
+  font-size: 0.73rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+[data-theme="dark"] .btn-collapse-zero {
+  background: rgba(15, 23, 42, 0.6);
+}
+
+html.presenting .internal-secret,
+html.presenting .btn-internal-lock {
+  display: none !important;
+}
+
+/* In / PDF: luôn dùng nền sáng, in đủ màu và đủ bảng, LUÔN GIẤU GHI CHÚ NỘI BỘ */
+@media print {
+  .internal-secret, .btn-internal-lock, .btn-collapse-zero {
+    display: none !important;
+  }
+  :root, [data-theme="dark"] {
+    --bg: #fff; --bg-elevated: #fff; --bg-subtle: #eef2f8; --bg-zero-row: #fff1f2; --bg-zero-divider: #ffe4e6;
+    --text: #0f172a; --text-secondary: #334155; --text-muted: #475569; --border: #e2e8f0; --border-strong: #cbd5e1;
+    --primary: #183e94; --primary-soft: #e6eefc; --class-02: #183e94; --class-04: #f37021;
+    --good: #047857; --good-bg: #d1fae5; --fair: #183e94; --fair-bg: #e6eefc;
+    --warn: #b45309; --warn-bg: #fef3c7; --zero: #be123c; --zero-bg: #ffe4e6;
+  }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .table-responsive { max-height: none; overflow: visible; }
+  .data-table th { position: static; }
+  .data-table tr { break-inside: avoid; }
+  #sec-students .card { break-inside: auto; }
+  .quick-chips, .present-hud, #btn-showcase-more { display: none !important; }
+  html.presenting main .section { display: block !important; }
+}

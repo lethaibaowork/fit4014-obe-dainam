@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Trường Đại học Đại Nam · Báo cáo học phần và sản phẩm đầu ra Thiết kế web và Triển khai hệ thống phần mềm (FIT4014)</title>
+  <link rel="icon" type="image/png" href="assets/logo-dai-nam.png" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/upgrade.css" />
+</head>
+<body>
+  <!-- Top Sticky Header -->
+  <header class="topbar">
+    <div class="dnu-ribbon" aria-hidden="true"></div>
+    <div class="container topbar-inner">
+      <a href="#sec-hero" class="brand" style="text-decoration:none;color:inherit">
+        <span class="dnu-header-logo-wrap">
+          <img src="assets/logo-dai-nam.png" alt="Logo Trường Đại học Đại Nam" class="dnu-header-logo" />
+        </span>
+        <div class="brand-text">
+          <span class="dnu-org-tag">TRƯỜNG ĐẠI HỌC ĐẠI NAM · KHOA CÔNG NGHỆ THÔNG TIN</span>
+          <h1>FIT4014 · Thiết kế web và Triển khai hệ thống phần mềm</h1>
+        </div>
+      </a>
+
+      <div class="topbar-controls">
+        <div class="segmented-control" id="class-switcher" role="tablist" aria-label="Chọn phạm vi lớp">
+          <button type="button" class="seg-btn active" data-class="ALL">Tất cả 2 lớp <span class="seg-count" id="count-all">119</span></button>
+          <button type="button" class="seg-btn" data-class="CNTT 20-02">CNTT 20-02 <span class="seg-count" id="count-02">62</span></button>
+          <button type="button" class="seg-btn" data-class="CNTT 20-04">CNTT 20-04 <span class="seg-count" id="count-04">57</span></button>
+        </div>
+
+        <div class="action-buttons">
+          <button type="button" class="btn btn-outline" id="btn-export-csv" title="Xuất danh sách CSV (nhóm 0 nộp bài xếp cuối)">
+            <span>⬇ Xuất CSV</span>
+          </button>
+          <button type="button" class="btn btn-outline" id="btn-print" title="In hoặc lưu báo cáo PDF">
+            <span>🖨 In / PDF</span>
+          </button>
+          <button type="button" class="btn btn-icon" id="btn-theme" title="Chuyển chế độ Sáng / Tối" aria-label="Đổi giao diện sáng tối">
+            <span id="theme-icon">🌙</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sub-navigation -->
+    <nav class="subnav" aria-label="Điều hướng nội dung báo cáo">
+      <div class="container subnav-inner">
+        <a href="#sec-hero" class="subnav-link">Trang chủ</a>
+        <a href="#sec-overview" class="subnav-link">1. Tổng quan OBE</a>
+        <a href="#sec-distribution" class="subnav-link">2. Biểu đồ phân phối điểm</a>
+        <a href="#sec-clo-matrix" class="subnav-link">3. Chuẩn đầu ra CLO &amp; 12 TC</a>
+        <a href="#sec-products" class="subnav-link">4. Sản phẩm năng lực đầu ra</a>
+        <a href="#sec-students" class="subnav-link">5. Danh sách &amp; Minh chứng (0 nộp bài xếp cuối)</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container main-content">
+    <!-- HERO KEY VISUAL: ĐẠI HỌC ĐẠI NAM (CAM - XANH) -->
+    <section id="sec-hero" class="section hero-section">
+      <div class="dnu-hero">
+        <!-- Decorative geometric background accents -->
+        <div class="dnu-hero-bg-grid" aria-hidden="true"></div>
+        <div class="dnu-hero-glow-orange" aria-hidden="true"></div>
+        <div class="dnu-hero-ribbon-accent" aria-hidden="true"></div>
+
+        <div class="dnu-hero-content">
+          <div class="dnu-hero-left">
+            <div class="dnu-hero-pills">
+              <span class="dnu-pill dnu-pill-orange">TRƯỜNG ĐẠI HỌC ĐẠI NAM</span>
+              <span class="dnu-pill dnu-pill-glass">KHOA CÔNG NGHỆ THÔNG TIN</span>
+              <span class="dnu-pill dnu-pill-glass">CHUẨN ĐẦU RA OBE · BM13</span>
+            </div>
+
+            <h2 class="dnu-kv-title">
+              <span class="dnu-kv-kicker">Báo cáo học phần và sản phẩm đầu ra học phần</span>
+              <span class="dnu-kv-course">Thiết kế web và Triển khai hệ thống phần mềm</span>
+            </h2>
+
+            <p class="dnu-kv-desc">
+              Hệ thống trực quan hóa kết quả giảng dạy theo định hướng chuẩn đầu ra OBE (6 CLO · 12 Tiêu chí A3), phổ điểm đánh giá và hồ sơ sản phẩm thực tế triển khai trên GitHub Pages của hai lớp <strong>CNTT 20-02</strong> &amp; <strong>CNTT 20-04</strong> — Học kỳ 1 năm học 2026–2027.
+            </p>
+
+            <div class="dnu-kv-metrics">
+              <div class="dnu-kv-stat">
+                <strong>FIT4014</strong>
+                <span>Mã học phần</span>
+              </div>
+              <div class="dnu-kv-stat">
+                <strong>119 SV</strong>
+                <span>Quy mô 2 lớp</span>
+              </div>
+              <div class="dnu-kv-stat">
+                <strong>91 A3</strong>
+                <span>Bài nộp hợp lệ (76,5%)</span>
+              </div>
+              <div class="dnu-kv-stat">
+                <strong>84 Web</strong>
+                <span>GitHub Pages mở được</span>
+              </div>
+            </div>
+
+            <div class="dnu-kv-actions">
+              <a href="#sec-distribution" class="dnu-cta dnu-cta-orange">📊 Xem Biểu đồ Phân phối Điểm</a>
+              <a href="#sec-products" class="dnu-cta dnu-cta-glass">🌐 Xem Sản phẩm Năng lực Đầu ra</a>
+              <a href="#sec-students" class="dnu-cta dnu-cta-glass">📋 Danh sách 119 SV</a>
+            </div>
+          </div>
+
+          <div class="dnu-hero-right">
+            <div class="dnu-crest-card">
+              <div class="dnu-crest-ring">
+                <img src="assets/logo-dai-nam.png" alt="Biểu trưng Trường Đại học Đại Nam" class="dnu-hero-logo" />
+              </div>
+              <div class="dnu-crest-caption">
+                <strong>ĐÀO TẠO GẮN LIỀN THỰC TIỄN</strong>
+                <span>Minh chứng Sản phẩm Web &amp; Báo cáo Kỹ thuật A3</span>
+              </div>
+              <div class="dnu-crest-bar">
+                <span class="bar-blue"></span>
+                <span class="bar-orange"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- SECTION 1: EXECUTIVE OBE OVERVIEW -->
+    <section id="sec-overview" class="section">
+      <div class="section-header">
+        <div>
+          <span class="eyebrow">PHẦN 1 · TỔNG QUAN KẾT QUẢ GIẢNG DẠY THEO OBE</span>
+          <h2>Bức tranh tổng thể đánh giá A3 &amp; Mức độ hoàn thành minh chứng đầu ra</h2>
+        </div>
+        <div class="scope-indicator" id="active-scope-badge">Phạm vi: Cả 2 lớp (119 sinh viên)</div>
+      </div>
+
+      <!-- KPI Grid -->
+      <div class="kpi-grid" id="kpi-grid">
+        <!-- Populated dynamically by app.js -->
+      </div>
+
+      <!-- Class Comparison & OBE Interpretation Banner -->
+      <div class="overview-split">
+        <div class="card">
+          <div class="card-header">
+            <h3>Đối sánh cơ cấu kết quả giữa hai lớp học phần</h3>
+            <span class="subtle-tag">Nhóm "0 nộp bài" tách riêng ở cuối thanh</span>
+          </div>
+          <div id="class-comparison-bars" class="comparison-stack-wrap">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+
+        <div class="card obe-notes-card">
+          <div class="card-header">
+            <h3>Nguyên tắc giải trình học thuật OBE (BM13 CNTT)</h3>
+            <span class="subtle-tag">Chuẩn đối chiếu</span>
+          </div>
+          <ul class="obe-notes-list" id="obe-notes-list">
+            <!-- Populated by app.js -->
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: SCORE DISTRIBUTION CHART -->
+    <section id="sec-distribution" class="section">
+      <div class="card">
+        <div class="card-header chart-header-wrap">
+          <div>
+            <span class="eyebrow">PHẦN 2 · PHÂN TÍCH PHỔ ĐIỂM ĐÁNH GIÁ A3</span>
+            <h2>Biểu đồ phân phối điểm &amp; Tách nhóm 0 nộp bài ở cuối</h2>
+            <p class="section-desc">
+              Toàn bộ sinh viên <strong>0 điểm</strong> được đẩy về cột cuối cùng bên phải và gắn nhãn <strong>"0 nộp bài"</strong> để không làm méo phổ điểm năng lực của nhóm có sản phẩm. Bấm vào cột bất kỳ để lọc danh sách bên dưới.
+            </p>
+          </div>
+
+          <div class="chart-controls">
+            <div class="segmented-control" id="dist-mode-switcher" aria-label="Chế độ xem phân phối điểm">
+              <button type="button" class="seg-btn active" data-mode="desc">Điểm Cao → Thấp + 0 nộp bài</button>
+              <button type="button" class="seg-btn" data-mode="asc">Điểm Thấp → Cao + 0 nộp bài</button>
+              <button type="button" class="seg-btn" data-mode="band">Theo nhóm OBE + 0 nộp bài</button>
+            </div>
+            <label class="toggle-check">
+              <input type="checkbox" id="chk-split-class" checked />
+              <span>Tách màu 2 lớp</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Chart Legend & Active Filter Pill -->
+        <div class="chart-meta-bar">
+          <div class="chart-legend" id="dist-legend"></div>
+          <div id="chart-filter-indicator" class="chart-filter-pill hidden">
+            <span id="chart-filter-text">Đang lọc: --</span>
+            <button type="button" id="btn-clear-chart-filter" class="pill-close" aria-label="Xóa lọc cột điểm">✕ Bỏ lọc</button>
+          </div>
+        </div>
+
+        <!-- SVG Chart Container -->
+        <div class="svg-chart-wrapper" id="score-chart-container">
+          <!-- Rendered by app.js -->
+        </div>
+
+        <!-- Distribution Summary Strip -->
+        <div class="dist-summary-strip" id="dist-summary-strip">
+          <!-- Rendered by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: OBE CLO - PI - 12 CRITERIA MATRIX -->
+    <section id="sec-clo-matrix" class="section">
+      <div class="section-header">
+        <div>
+          <span class="eyebrow">PHẦN 3 · MA TRẬN ÁNH XẠ CHUẨN ĐẦU RA (CLO ↔ PI ↔ TIÊU CHÍ A3)</span>
+          <h2>Mô tả kết quả dạy OBE theo 6 Chuẩn đầu ra &amp; Phân rã trọng số 12 Tiêu chí A3</h2>
+        </div>
+        <button type="button" class="btn btn-outline btn-sm hidden" id="btn-reset-clo">Hiện tất cả tiêu chí</button>
+      </div>
+
+      <div class="clo-matrix-layout">
+        <!-- Left: 6 CLOs -->
+        <div class="clo-cards-col">
+          <div class="col-subhead">
+            <h3>6 Chuẩn đầu ra học phần (CLO1 – CLO6)</h3>
+            <span>Bấm vào thẻ CLO để đối chiếu tiêu chí A3 liên quan</span>
+          </div>
+          <div class="clo-grid" id="clo-grid">
+            <!-- Rendered by app.js -->
+          </div>
+        </div>
+
+        <!-- Right: 12 Criteria Breakdown -->
+        <div class="card criteria-col">
+          <div class="card-header">
+            <div>
+              <h3>Ma trận CLO ↔ PI ↔ 12 tiêu chí A3 (trọng số BM13, tổng 100%)</h3>
+              <p class="card-sub">Ô tô màu: tiêu chí gắn với CLO; số trong ô: trọng số %. Bấm hàng hoặc thẻ CLO để làm nổi.</p>
+            </div>
+          </div>
+          <div id="criteria-bars" class="criteria-list">
+            <!-- Rendered by app.js -->
+          </div>
+          <div class="callout-warning">
+            <strong>Lưu ý kiểm định OBE đối với TC6a (2%) &amp; TC6b (3%):</strong>
+            Hai tiêu chí phản biện quyết định giao diện và demo xử lý tình huống vẫn nằm trong cơ cấu trọng số A3, nhưng do chưa lưu biên bản hỏi đáp cá nhân nên không diễn giải giá trị quy đổi này thành năng lực quan sát trực tiếp.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: COURSE COMPETENCY OUTPUT PRODUCTS -->
+    <section id="sec-products" class="section">
+      <div class="section-header">
+        <div>
+          <span class="eyebrow">PHẦN 4 · SẢN PHẨM NĂNG LỰC ĐẦU RA HỌC PHẦN</span>
+          <h2>Cấu trúc bộ sản phẩm đầu ra chuẩn OBE, Minh chứng năng lực &amp; Cải tiến (CQI)</h2>
+          <p class="section-desc">
+            Mỗi đồ án A3 của học phần <strong>FIT4014</strong> yêu cầu 4 thành phần sản phẩm đầu ra gắn trực tiếp với 6 chuẩn đầu ra (<code>CLO1</code>–<code>CLO6</code>) và 12 tiêu chí đánh giá BM13.
+          </p>
+        </div>
+      </div>
+
+      <!-- 4 Course OBE Output Product Pillars -->
+      <div class="deliverables-spec-grid" id="obe-deliverables-spec">
+        <!-- Rendered by app.js -->
+      </div>
+
+      <div class="products-analytics-grid">
+        <!-- Competency Evidence Frequency -->
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h3>Minh chứng năng lực được ghi nhận trong hồ sơ sản phẩm</h3>
+              <p class="card-sub">Theo ghi nhận rà soát (tỷ lệ trên số bài A3 hợp lệ và trên tổng sĩ số; không thay thế tỷ lệ đạt CLO)</p>
+            </div>
+          </div>
+          <div id="competency-evidence-bars" class="evidence-bars">
+            <!-- Rendered by app.js -->
+          </div>
+        </div>
+
+        <!-- Product Types & CQI Recommendations -->
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h3>Phân nhóm loại hình sản phẩm Web &amp; Cải tiến CQI</h3>
+              <p class="card-sub">Phân loại đề tài thực tế của sinh viên và các tồn tại cần khắc phục</p>
+            </div>
+          </div>
+          <div id="product-types-box" class="product-types-box">
+            <!-- Rendered by app.js -->
+          </div>
+          <div class="cqi-box" id="cqi-box">
+            <!-- Rendered by app.js -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Student Output Products Showcase -->
+      <div class="card showcase-card">
+        <div class="card-header showcase-header">
+          <div>
+            <h3>Sản phẩm năng lực đầu ra tiêu biểu (Có Website GitHub Pages &amp; Báo cáo A3)</h3>
+            <p class="card-sub" id="showcase-sub"></p>
+          </div>
+          <div class="segmented-control" id="showcase-filter" aria-label="Lọc loại hình sản phẩm tiêu biểu">
+            <button type="button" class="seg-btn active" data-cat="ALL">Tất cả đề tài</button>
+            <button type="button" class="seg-btn" data-cat="Portfolio cá nhân & Hồ sơ năng lực">Portfolio</button>
+            <button type="button" class="seg-btn" data-cat="Website Thương mại · Dịch vụ · Du lịch">Thương mại · Dịch vụ</button>
+            <button type="button" class="seg-btn" data-cat="Website Tổ chức · Giáo dục · Chuyên đề">Tổ chức · Chuyên đề</button>
+          </div>
+        </div>
+        <div class="showcase-grid" id="showcase-grid">
+          <!-- Rendered by app.js -->
+        </div>
+        <button type="button" class="btn btn-sm hidden" id="btn-showcase-more"></button>
+      </div>
+    </section>
+
+    <!-- SECTION 5: FULL STUDENT TABLE (0 POINTS AT BOTTOM AS "0 NỘP BÀI") -->
+    <section id="sec-students" class="section">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <span class="eyebrow">PHẦN 5 · DANH SÁCH CHI TIẾT &amp; ĐƯỜNG DẪN MINH CHỨNG</span>
+            <h2>Bảng kết quả A3 và hồ sơ năng lực theo sinh viên</h2>
+            <p class="section-desc">
+              Quy tắc sắp xếp mặc định: <strong>Toàn bộ sinh viên 0 điểm luôn được đẩy xuống cuối bảng và gắn nhãn "0 nộp bài"</strong> (kèm ghi chú chi tiết tình trạng tệp hồ sơ). Bấm vào một dòng để xem phân rã 12 tiêu chí A3.
+            </p>
+          </div>
+        </div>
+
+        <!-- Filter Toolbar -->
+        <div class="table-toolbar">
+          <div class="search-wrap">
+            <input type="search" id="inp-search" placeholder="Tìm theo MSSV, họ tên, đề tài sản phẩm (vd: cafe, hotel, portfolio...)" aria-label="Tìm kiếm sinh viên hoặc sản phẩm" />
+          </div>
+
+          <div class="filter-group">
+            <select id="sel-group" aria-label="Lọc theo nhóm năng lực">
+              <option value="ALL">Mọi nhóm kết quả</option>
+              <option value="Đạt tốt">Đạt tốt (≥ 8.5)</option>
+              <option value="Đạt khá">Đạt khá (7.5 – 8.0)</option>
+              <option value="Cần củng cố">Cần củng cố (0 &lt; đ &lt; 7.5)</option>
+              <option value="0 nộp bài">0 nộp bài (0 điểm - Cuối bảng)</option>
+            </select>
+
+            <select id="sel-pages" aria-label="Lọc theo trạng thái GitHub Pages">
+              <option value="ALL">Mọi trạng thái URL Pages</option>
+              <option value="YES">Có GitHub Pages mở được</option>
+              <option value="NO">Chưa có link Pages hợp lệ</option>
+            </select>
+
+            <select id="sel-evidence" aria-label="Lọc theo minh chứng năng lực OBE">
+              <option value="ALL">Mọi minh chứng năng lực</option>
+              <option value="TEST">Có kịch bản kiểm thử (CLO4)</option>
+              <option value="DESIGN">Có Thiết kế / Wireframe (CLO1·2)</option>
+              <option value="REPO">Có Phiên bản / Hồ sơ bàn giao (CLO3·5)</option>
+              <option value="SOURCE">Có Khai báo AI / Nguồn (CLO5·TC7)</option>
+            </select>
+
+            <select id="sel-sort" aria-label="Thứ tự sắp xếp">
+              <option value="score_desc">Điểm: Cao → Thấp (0 nộp bài ở cuối)</option>
+              <option value="score_asc">Điểm: Thấp → Cao (0 nộp bài ở cuối)</option>
+              <option value="name_asc">Tên: A → Z (0 nộp bài ở cuối)</option>
+              <option value="mssv_asc">MSSV tăng dần (0 nộp bài ở cuối)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="table-status-bar" id="table-status-bar">
+          <!-- Rendered by app.js -->
+        </div>
+
+        <div class="table-responsive">
+          <table class="data-table" id="students-table">
+            <thead>
+              <tr>
+                <th class="col-rank">#</th>
+                <th>MSSV</th>
+                <th>Họ và tên</th>
+                <th>Lớp</th>
+                <th class="col-score">Điểm A3</th>
+                <th>Xếp nhóm / Trạng thái</th>
+                <th>Sản phẩm &amp; Minh chứng năng lực</th>
+                <th>Liên kết minh chứng</th>
+                <th class="col-action">Hồ sơ</th>
+              </tr>
+            </thead>
+            <tbody id="students-tbody">
+              <!-- Rendered by app.js -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo-dai-nam.png" alt="Logo Đại học Đại Nam" class="footer-logo" />
+        <div>
+          <strong style="color:var(--text)">TRƯỜNG ĐẠI HỌC ĐẠI NAM · KHOA CÔNG NGHỆ THÔNG TIN</strong><br />
+          <span>Báo cáo học phần và sản phẩm đầu ra học phần <strong>Thiết kế web và Triển khai hệ thống phần mềm (FIT4014)</strong> · Lớp CNTT 20-02 &amp; CNTT 20-04 · HK1 (2026–2027).</span>
+        </div>
+      </div>
+      <div class="footer-meta">
+        Nguồn đối chiếu: <code>FIT4014_A3_BaoCao_OBE_2Lop_TrinhChuTich.xlsx</code> (119 SV · 6 CLO · 12 TC BM13).
+      </div>
+    </div>
+  </footer>
+
+  <!-- Tooltip for SVG Chart -->
+  <div id="chart-tooltip" class="chart-tooltip hidden" role="tooltip"></div>
+
+  <!-- Student Detail Modal -->
+  <div id="student-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-student-name">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="eyebrow" id="modal-student-meta">MSSV · Lớp</span>
+          <h3 id="modal-student-name">Họ và tên sinh viên</h3>
+        </div>
+        <button type="button" class="btn-close-modal" id="btn-close-modal" aria-label="Đóng hộp thoại">✕</button>
+      </div>
+      <div class="modal-body" id="modal-body-content">
+        <!-- Populated by app.js -->
+      </div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/upgrade.js"></script>
+</body>
+</html>
