@@ -596,8 +596,9 @@
   }
 }
 
-/* Tạm ẩn danh sách cả lớp khỏi giao diện web, trình chiếu và bản in */
-.roster-temp-hidden {
+/* Tạm ẩn danh sách cả lớp và các khối thống kê/đối sánh lớp khỏi giao diện web, trình chiếu và bản in */
+.roster-temp-hidden,
+.stats-temp-hidden {
   display: none !important;
 }
 

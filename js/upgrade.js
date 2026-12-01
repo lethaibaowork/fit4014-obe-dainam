@@ -75,7 +75,7 @@
 
   /* ---------- B. Chế độ trình chiếu ---------- */
   const root = document.documentElement;
-  const slides = [...document.querySelectorAll("main .section:not([hidden]):not(.roster-temp-hidden)")];
+  const slides = [...document.querySelectorAll("main .section:not([hidden]):not(.roster-temp-hidden):not(.stats-temp-hidden)")];
   let current = 0;
 
   const startBtn = makeBtn("btn btn-present", "▶ Trình chiếu");
@@ -142,14 +142,17 @@
   exitBtn.addEventListener("click", stop);
 
   // Bấm cột biểu đồ khi đang chiếu -> sang phần sản phẩm tiêu biểu (hoặc danh sách nếu đang bật)
-  $("#score-chart-container").addEventListener("click", (ev) => {
-    if (presenting() && ev.target.closest(".bar-group")) {
-      const idxStudents = slides.findIndex((s) => s.id === "sec-students");
-      const idxProducts = slides.findIndex((s) => s.id === "sec-products");
-      if (idxStudents !== -1) show(idxStudents);
-      else if (idxProducts !== -1) show(idxProducts);
-    }
-  }, true);
+  const scoreChartEl = $("#score-chart-container");
+  if (scoreChartEl) {
+    scoreChartEl.addEventListener("click", (ev) => {
+      if (presenting() && ev.target.closest(".bar-group")) {
+        const idxStudents = slides.findIndex((s) => s.id === "sec-students");
+        const idxProducts = slides.findIndex((s) => s.id === "sec-products");
+        if (idxStudents !== -1) show(idxStudents);
+        else if (idxProducts !== -1) show(idxProducts);
+      }
+    }, true);
+  }
 
   // capture: đọc trạng thái hộp thoại trước khi app.js đóng nó bằng Esc
   document.addEventListener("keydown", (ev) => {

@@ -25,10 +25,8 @@
       </a>
 
       <div class="topbar-controls">
-        <div class="segmented-control" id="class-switcher" role="tablist" aria-label="Chọn phạm vi lớp">
-          <button type="button" class="seg-btn active" data-class="ALL">Tất cả 2 lớp <span class="seg-count" id="count-all">119</span></button>
-          <button type="button" class="seg-btn" data-class="CNTT 20-02">CNTT 20-02 <span class="seg-count" id="count-02">62</span></button>
-          <button type="button" class="seg-btn" data-class="CNTT 20-04">CNTT 20-04 <span class="seg-count" id="count-04">57</span></button>
+        <div class="segmented-control stats-temp-hidden" id="class-switcher" role="tablist" aria-label="Chọn phạm vi lớp" hidden aria-hidden="true">
+          <button type="button" class="seg-btn active" data-class="ALL">Tất cả</button>
         </div>
 
         <div class="action-buttons">
@@ -49,11 +47,10 @@
     <nav class="subnav" aria-label="Điều hướng nội dung báo cáo">
       <div class="container subnav-inner">
         <a href="#sec-hero" class="subnav-link">Trang chủ</a>
-        <a href="#sec-overview" class="subnav-link">1. Tổng quan OBE</a>
-        <a href="#sec-distribution" class="subnav-link">2. Biểu đồ phân phối điểm</a>
-        <a href="#sec-clo-matrix" class="subnav-link">3. Chuẩn đầu ra CLO &amp; 12 TC</a>
-        <a href="#sec-products" class="subnav-link">4. Sản phẩm tiêu biểu (10 Tốt · 5 Khá 7–8đ)</a>
-        <a href="#sec-students" class="subnav-link roster-temp-hidden" hidden aria-hidden="true">5. Danh sách &amp; Minh chứng (Tạm ẩn)</a>
+        <a href="#sec-clo-matrix" class="subnav-link">1. Chuẩn đầu ra OBE (6 CLO &amp; 12 TC)</a>
+        <a href="#sec-products" class="subnav-link">2. Cấu trúc 4 Sản phẩm đầu ra</a>
+        <a href="#showcase-top10" class="subnav-link">3. 10 Bài làm tốt (9,0–9,5đ)</a>
+        <a href="#showcase-band78" class="subnav-link">4. 5 Bài mức 7,0–8,0 điểm</a>
       </div>
     </nav>
   </header>
@@ -81,7 +78,7 @@
             </h2>
 
             <p class="dnu-kv-desc">
-              Hệ thống trực quan hóa kết quả giảng dạy theo định hướng chuẩn đầu ra OBE (6 CLO · 12 Tiêu chí A3), phổ điểm đánh giá và hồ sơ sản phẩm thực tế triển khai trên GitHub Pages của hai lớp <strong>CNTT 20-02</strong> &amp; <strong>CNTT 20-04</strong> — Học kỳ 1 năm học 2026–2027.
+              Giới thiệu khung chuẩn đầu ra học phần theo định hướng OBE (6 CLO · 12 Tiêu chí đánh giá A3 theo BM13), cấu trúc 4 sản phẩm năng lực đầu ra và tuyển chọn 15 đồ án sinh viên tiêu biểu triển khai thực tế trên GitHub Pages — Học kỳ 1 năm học 2026–2027.
             </p>
 
             <div class="dnu-kv-metrics">
@@ -90,23 +87,23 @@
                 <span>Mã học phần</span>
               </div>
               <div class="dnu-kv-stat">
-                <strong>119 SV</strong>
-                <span>Quy mô 2 lớp</span>
+                <strong>6 CLO</strong>
+                <span>Chuẩn đầu ra học phần</span>
               </div>
               <div class="dnu-kv-stat">
-                <strong>91 A3</strong>
-                <span>Bài nộp hợp lệ (76,5%)</span>
+                <strong>12 Tiêu chí</strong>
+                <span>Thang đánh giá A3 (BM13)</span>
               </div>
               <div class="dnu-kv-stat">
-                <strong>84 Web</strong>
-                <span>GitHub Pages mở được</span>
+                <strong>15 Đồ án</strong>
+                <span>10 Bài tốt · 5 Bài 7–8đ</span>
               </div>
             </div>
 
             <div class="dnu-kv-actions">
-              <a href="#sec-distribution" class="dnu-cta dnu-cta-orange">📊 Xem Biểu đồ Phân phối Điểm</a>
-              <a href="#showcase-top10" class="dnu-cta dnu-cta-glass">🏆 10 Bài làm tốt (9,0–9,5đ)</a>
+              <a href="#showcase-top10" class="dnu-cta dnu-cta-orange">🏆 10 Bài làm tốt (9,0–9,5đ)</a>
               <a href="#showcase-band78" class="dnu-cta dnu-cta-glass">📘 5 Bài mức 7,0–8,0 điểm</a>
+              <a href="#sec-clo-matrix" class="dnu-cta dnu-cta-glass">🎯 Chuẩn đầu ra CLO &amp; 4 Sản phẩm</a>
             </div>
           </div>
 
@@ -128,8 +125,8 @@
         </div>
       </div>
     </section>
-    <!-- SECTION 1: EXECUTIVE OBE OVERVIEW -->
-    <section id="sec-overview" class="section">
+    <!-- SECTION 1: EXECUTIVE OBE OVERVIEW (HIDDEN PER INSTRUCTOR REQUEST: NO COHORT / CLASS STATS) -->
+    <section id="sec-overview" class="section stats-temp-hidden" hidden aria-hidden="true">
       <div class="section-header">
         <div>
           <span class="eyebrow">PHẦN 1 · TỔNG QUAN KẾT QUẢ GIẢNG DẠY THEO OBE</span>
@@ -167,8 +164,8 @@
       </div>
     </section>
 
-    <!-- SECTION 2: SCORE DISTRIBUTION CHART -->
-    <section id="sec-distribution" class="section">
+    <!-- SECTION 2: SCORE DISTRIBUTION CHART (HIDDEN PER INSTRUCTOR REQUEST: NO COHORT / CLASS STATS) -->
+    <section id="sec-distribution" class="section stats-temp-hidden" hidden aria-hidden="true">
       <div class="card">
         <div class="card-header chart-header-wrap">
           <div>
@@ -217,8 +214,8 @@
     <section id="sec-clo-matrix" class="section">
       <div class="section-header">
         <div>
-          <span class="eyebrow">PHẦN 3 · MA TRẬN ÁNH XẠ CHUẨN ĐẦU RA (CLO ↔ PI ↔ TIÊU CHÍ A3)</span>
-          <h2>Mô tả kết quả dạy OBE theo 6 Chuẩn đầu ra &amp; Phân rã trọng số 12 Tiêu chí A3</h2>
+          <span class="eyebrow">PHẦN 1 · KHUNG CHUẨN ĐẦU RA HỌC PHẦN (CLO ↔ PI ↔ TIÊU CHÍ A3)</span>
+          <h2>Chuẩn đầu ra giảng dạy OBE theo 6 CLO &amp; Phân rã trọng số 12 Tiêu chí đánh giá A3</h2>
         </div>
         <button type="button" class="btn btn-outline btn-sm hidden" id="btn-reset-clo">Hiện tất cả tiêu chí</button>
       </div>
@@ -258,10 +255,10 @@
     <section id="sec-products" class="section">
       <div class="section-header">
         <div>
-          <span class="eyebrow">PHẦN 4 · SẢN PHẨM NĂNG LỰC ĐẦU RA HỌC PHẦN</span>
-          <h2>Cấu trúc bộ sản phẩm đầu ra chuẩn OBE, Minh chứng năng lực &amp; Cải tiến (CQI)</h2>
+          <span class="eyebrow">PHẦN 2 · SẢN PHẨM NĂNG LỰC ĐẦU RA &amp; ĐỒ ÁN TIÊU BIỂU</span>
+          <h2>Cấu trúc 4 sản phẩm đầu ra chuẩn OBE &amp; Tuyển chọn 15 bài làm tiêu biểu</h2>
           <p class="section-desc">
-            Mỗi đồ án A3 của học phần <strong>FIT4014</strong> yêu cầu 4 thành phần sản phẩm đầu ra gắn trực tiếp với 6 chuẩn đầu ra (<code>CLO1</code>–<code>CLO6</code>) và 12 tiêu chí đánh giá BM13.
+            Mỗi đồ án cuối kỳ A3 của học phần <strong>FIT4014</strong> gồm 4 thành phần sản phẩm đầu ra gắn trực tiếp với 6 chuẩn đầu ra (<code>CLO1</code>–<code>CLO6</code>) và 12 tiêu chí đánh giá BM13. Dưới đây là <strong>10 bài làm tốt nhất (9,0–9,5 điểm)</strong> và <strong>5 bài tiêu biểu mức 7,0–8,0 điểm</strong>.
           </p>
         </div>
       </div>
@@ -271,7 +268,7 @@
         <!-- Rendered by app.js -->
       </div>
 
-      <div class="products-analytics-grid">
+      <div class="products-analytics-grid stats-temp-hidden" hidden aria-hidden="true">
         <!-- Competency Evidence Frequency -->
         <div class="card">
           <div class="card-header">
@@ -424,11 +421,11 @@
         <img src="assets/logo-dai-nam.png" alt="Logo Đại học Đại Nam" class="footer-logo" />
         <div>
           <strong style="color:var(--text)">TRƯỜNG ĐẠI HỌC ĐẠI NAM · KHOA CÔNG NGHỆ THÔNG TIN</strong><br />
-          <span>Báo cáo học phần và sản phẩm đầu ra học phần <strong>Thiết kế web và Triển khai hệ thống phần mềm (FIT4014)</strong> · Lớp CNTT 20-02 &amp; CNTT 20-04 · HK1 (2026–2027).</span>
+          <span>Báo cáo học phần và sản phẩm đầu ra học phần <strong>Thiết kế web và Triển khai hệ thống phần mềm (FIT4014)</strong> · Học kỳ 1 (2026–2027).</span>
         </div>
       </div>
       <div class="footer-meta">
-        Nguồn đối chiếu: <code>FIT4014_A3_BaoCao_OBE_2Lop_TrinhChuTich.xlsx</code> (119 SV · 6 CLO · 12 TC BM13).
+        Chuẩn đầu ra học phần OBE · BM13 CNTT (6 CLO · 12 Tiêu chí đánh giá A3).
       </div>
     </div>
   </footer>

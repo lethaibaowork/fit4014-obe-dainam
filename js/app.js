@@ -54,6 +54,11 @@
     return !sec || sec.hidden || sec.classList.contains("roster-temp-hidden");
   }
 
+  function isStatsHidden() {
+    const sec = document.getElementById("sec-overview");
+    return !sec || sec.hidden || sec.classList.contains("stats-temp-hidden");
+  }
+
   // State
   const state = {
     selectedClass: "ALL",        // "ALL" | "CNTT 20-02" | "CNTT 20-04"
@@ -115,6 +120,7 @@
 
   // 1. RENDER OVERVIEW KPIs & CLASS COMPARISON
   function renderOverview() {
+    if (isStatsHidden()) return;
     const scoped = getScopedStudents();
     const total = scoped.length;
     const submitted = scoped.filter((s) => !s.isZero);
@@ -639,7 +645,7 @@
       <ul class="tc-legend">
         ${DATA.criteria.map((tc) => `<li class="${mark(tc.clo)}"><strong>${esc(tc.code)}</strong> · ${esc(tc.name)} (${fmtScore(tc.weightPct)}%)${tc.directObservationNote ? " *" : ""}</li>`).join("")}
       </ul>
-      <p class="matrix-note">Điểm từng tiêu chí được quy đổi đồng nhất từ điểm A3 chốt, nên tiêu chí nào cũng đạt <strong>${fmtNum(level, 1)}%</strong> (trung bình ${submitted.length} bài nộp). Số này <strong>không</strong> cho biết tiêu chí hay CLO nào mạnh, yếu hơn. Dấu * (viền đứt): chưa có biên bản hỏi đáp cá nhân.</p>
+      <p class="matrix-note">Tổng trọng số 12 tiêu chí đánh giá A3 đạt <strong>100%</strong> (95% gắn trực tiếp với <code>CLO1–CLO6</code> hỗ trợ các chỉ số PI ở mức I – Introduce, và 5% tiêu chí trình bày học thuật <code>TC7</code>). Dấu * (viền đứt): nhóm tiêu chí phản biện &amp; demo trực tiếp.</p>
     `;
 
     box.querySelectorAll("tr[data-clo]").forEach((tr) => {
@@ -687,10 +693,10 @@
               <span class="deliv-clo">CLO1 · CLO2 (PI6.2, PI6.3)</span>
             </div>
             <h3 class="deliv-title">Hồ sơ Phân tích Yêu cầu, Wireframe &amp; Giao diện Responsive</h3>
-            <p class="deliv-desc">Xác định mục tiêu đề tài, sơ đồ cấu trúc trang, bản phác thảo bố cục (Wireframe) đa thiết bị và tiêu chí khả dụng/nhất quán giao diện (TC1a, TC1b, TC2a · 25%).</p>
+            <p class="deliv-desc">Xác định mục tiêu đề tài, sơ đồ cấu trúc trang, bản phác thảo bố cục (Wireframe) đa thiết bị và tiêu chí khả dụng/nhất quán giao diện.</p>
           </div>
           <div class="deliv-stat">
-            Ghi nhận rõ thiết kế/bố cục: <strong>${nDesign}/${submitted.length}</strong> bài A3 (Wireframe rõ: <strong>${nWireframe}</strong>)
+            Tiêu chí đánh giá: <strong>TC1a · TC1b · TC2a</strong> · Trọng số A3: <strong>25%</strong>
           </div>
         </div>
 
@@ -701,10 +707,10 @@
               <span class="deliv-clo">CLO3 · CLO4 (PI6.4, PI8.3)</span>
             </div>
             <h3 class="deliv-title">Website Tĩnh HTML5/CSS3/JS &amp; Kho lưu trữ Git/Repository</h3>
-            <p class="deliv-desc">Tổ chức cây thư mục, tách thành phần giao diện, tài nguyên hình ảnh/biểu tượng chuẩn mực và quản lý lịch sử phiên bản/commit trên kho mã nguồn (TC2b, TC3a, TC4a · 35%).</p>
+            <p class="deliv-desc">Tổ chức cây thư mục, tách thành phần giao diện, tài nguyên hình ảnh/biểu tượng chuẩn mực và quản lý lịch sử phiên bản/commit trên kho mã nguồn.</p>
           </div>
           <div class="deliv-stat">
-            Có sản phẩm chấm A3: <strong>${submitted.length}/${scoped.length}</strong> SV · Nêu rõ mốc phiên bản/bàn giao: <strong>${nRepoHandover}</strong> bài
+            Tiêu chí đánh giá: <strong>TC2b · TC3a · TC4a</strong> · Trọng số A3: <strong>35%</strong>
           </div>
         </div>
 
@@ -715,10 +721,10 @@
               <span class="deliv-clo">CLO4 · CLO6 (PI8.3, PI9.1)</span>
             </div>
             <h3 class="deliv-title">Website Công khai trên GitHub Pages &amp; Bảng Kịch bản Kiểm thử</h3>
-            <p class="deliv-desc">Phát hành địa chỉ URL truy cập thực tế trên Internet; thực hiện kiểm thử hiển thị, responsive, liên kết, trình duyệt và minh chứng hiệu chỉnh lỗi (TC3b, TC4b, TC6b · 23%).</p>
+            <p class="deliv-desc">Phát hành địa chỉ URL truy cập thực tế trên Internet; thực hiện kiểm thử hiển thị, responsive, liên kết, trình duyệt và minh chứng hiệu chỉnh lỗi.</p>
           </div>
           <div class="deliv-stat">
-            URL Pages mở được: <strong>${nPages}/${submitted.length}</strong> (${fmtPct(nPages, submitted.length)}) · Có kiểm thử: <strong>${nTesting}/${submitted.length}</strong> (${fmtPct(nTesting, submitted.length)})
+            Tiêu chí đánh giá: <strong>TC3b · TC4b · TC6b</strong> · Trọng số A3: <strong>23%</strong>
           </div>
         </div>
 
@@ -729,118 +735,127 @@
               <span class="deliv-clo">CLO5 · TC7 (PI8.4)</span>
             </div>
             <h3 class="deliv-title">Báo cáo Kỹ thuật A3, Hồ sơ Bàn giao &amp; Khai báo Nguồn / AI</h3>
-            <p class="deliv-desc">Tài liệu hóa kiến trúc, hướng dẫn triển khai/vận hành, trích dẫn nguồn tài nguyên bên ngoài và nhật ký khai báo phạm vi sử dụng công cụ AI đúng quy định (TC5, TC7, TC6a · 17%).</p>
+            <p class="deliv-desc">Tài liệu hóa kiến trúc, hướng dẫn triển khai/vận hành, trích dẫn nguồn tài nguyên bên ngoài và nhật ký khai báo phạm vi sử dụng công cụ AI đúng quy định.</p>
           </div>
           <div class="deliv-stat">
-            Báo cáo A3 hợp lệ: <strong>${submitted.length}/${scoped.length}</strong> · Khai báo rõ nguồn/nhật ký AI: <strong>${nSourceAi}/${submitted.length}</strong> bài
+            Tiêu chí đánh giá: <strong>TC5 · TC6a · TC7</strong> · Trọng số A3: <strong>17%</strong>
           </div>
         </div>
       `;
     }
 
-    // Competency frequencies
-    const compDefs = [
-      {
-        label: "Triển khai Website công khai trên GitHub Pages mở được",
-        cloTag: "CLO6 · CLO4",
-        match: (s) => s.hasPagesUrl
-      },
-      {
-        label: "Báo cáo có kịch bản kiểm thử & minh chứng đối chiếu trình duyệt/mã",
-        cloTag: "CLO4 · CLO2",
-        match: (s) => s.competencies.some((c) => c.toLowerCase().includes("kiểm thử"))
-      },
-      {
-        label: "Khai báo nguồn tham khảo, tài nguyên & trách nhiệm học thuật",
-        cloTag: "CLO5 · TC7",
-        match: (s) => s.competencies.some((c) => c.toLowerCase().includes("ghi nguồn") || c.toLowerCase().includes("khai báo ai"))
-      },
-      {
-        label: "Trình bày quy trình phân tích yêu cầu & thiết kế giao diện",
-        cloTag: "CLO1 · CLO2",
-        match: (s) => s.competencies.some((c) => c.toLowerCase().includes("thiết kế"))
-      },
-      {
-        label: "Có phác thảo bố cục Wireframe & phương án Responsive",
-        cloTag: "CLO1",
-        match: (s) => s.competencies.some((c) => c.toLowerCase().includes("phác thảo") || c.toLowerCase().includes("responsive"))
-      },
-      {
-        label: "Hồ sơ bàn giao, cấu trúc mã nguồn & quản lý phiên bản (Git/Commit)",
-        cloTag: "CLO3 · CLO5",
-        match: (s) => s.competencies.some((c) => c.toLowerCase().includes("bàn giao") || c.toLowerCase().includes("phiên bản"))
+    if (!isStatsHidden()) {
+      // Competency frequencies
+      const compDefs = [
+        {
+          label: "Triển khai Website công khai trên GitHub Pages mở được",
+          cloTag: "CLO6 · CLO4",
+          match: (s) => s.hasPagesUrl
+        },
+        {
+          label: "Báo cáo có kịch bản kiểm thử & minh chứng đối chiếu trình duyệt/mã",
+          cloTag: "CLO4 · CLO2",
+          match: (s) => s.competencies.some((c) => c.toLowerCase().includes("kiểm thử"))
+        },
+        {
+          label: "Khai báo nguồn tham khảo, tài nguyên & trách nhiệm học thuật",
+          cloTag: "CLO5 · TC7",
+          match: (s) => s.competencies.some((c) => c.toLowerCase().includes("ghi nguồn") || c.toLowerCase().includes("khai báo ai"))
+        },
+        {
+          label: "Trình bày quy trình phân tích yêu cầu & thiết kế giao diện",
+          cloTag: "CLO1 · CLO2",
+          match: (s) => s.competencies.some((c) => c.toLowerCase().includes("thiết kế"))
+        },
+        {
+          label: "Có phác thảo bố cục Wireframe & phương án Responsive",
+          cloTag: "CLO1",
+          match: (s) => s.competencies.some((c) => c.toLowerCase().includes("phác thảo") || c.toLowerCase().includes("responsive"))
+        },
+        {
+          label: "Hồ sơ bàn giao, cấu trúc mã nguồn & quản lý phiên bản (Git/Commit)",
+          cloTag: "CLO3 · CLO5",
+          match: (s) => s.competencies.some((c) => c.toLowerCase().includes("bàn giao") || c.toLowerCase().includes("phiên bản"))
+        }
+      ];
+
+      const evEl = document.getElementById("competency-evidence-bars");
+      if (evEl) {
+        evEl.innerHTML = compDefs
+          .map((item) => {
+            const cnt = submitted.filter(item.match).length;
+            const pct = (cnt / subCount) * 100;
+            return `
+              <div class="ev-item">
+                <div class="ev-top">
+                  <span><strong>${esc(item.label)}</strong> <small style="color:var(--primary);font-weight:700">[${esc(item.cloTag)}]</small></span>
+                  <span style="white-space:nowrap"><strong>${cnt}/${submitted.length}</strong> (${fmtPct(cnt, submitted.length)} A3 · ${fmtPct(cnt, scoped.length)} sĩ số)</span>
+                </div>
+                <div class="ev-track">
+                  <div class="ev-fill" style="width:${pct.toFixed(1)}%"></div>
+                </div>
+              </div>
+            `;
+          })
+          .join("");
       }
-    ];
 
-    const evEl = document.getElementById("competency-evidence-bars");
-    evEl.innerHTML = compDefs
-      .map((item) => {
-        const cnt = submitted.filter(item.match).length;
-        const pct = (cnt / subCount) * 100;
-        return `
-          <div class="ev-item">
-            <div class="ev-top">
-              <span><strong>${esc(item.label)}</strong> <small style="color:var(--primary);font-weight:700">[${esc(item.cloTag)}]</small></span>
-              <span style="white-space:nowrap"><strong>${cnt}/${submitted.length}</strong> (${fmtPct(cnt, submitted.length)} A3 · ${fmtPct(cnt, scoped.length)} sĩ số)</span>
-            </div>
-            <div class="ev-track">
-              <div class="ev-fill" style="width:${pct.toFixed(1)}%"></div>
-            </div>
-          </div>
-        `;
-      })
-      .join("");
+      // Product categories
+      const catList = [
+        "Portfolio cá nhân & Hồ sơ năng lực",
+        "Website Thương mại · Dịch vụ · Du lịch",
+        "Website Chuyên đề & Ứng dụng tĩnh",
+        "Website Tổ chức · Giáo dục · Chuyên đề"
+      ];
+      const zeroList = scoped.filter((s) => s.isZero);
 
-    // Product categories
-    const catList = [
-      "Portfolio cá nhân & Hồ sơ năng lực",
-      "Website Thương mại · Dịch vụ · Du lịch",
-      "Website Chuyên đề & Ứng dụng tĩnh",
-      "Website Tổ chức · Giáo dục · Chuyên đề"
-    ];
-    const zeroList = scoped.filter((s) => s.isZero);
-
-    const ptypesEl = document.getElementById("product-types-box");
-    ptypesEl.innerHTML =
-      catList
-        .map((cat) => {
-          const cnt = scoped.filter((s) => s.productCategory === cat).length;
-          return `
-            <div class="ptype-card">
-              <div class="ptype-count">${cnt} <small style="font-size:0.78rem;font-weight:600;color:var(--text-muted)">SP</small></div>
-              <div class="ptype-name">${esc(cat)}</div>
+      const ptypesEl = document.getElementById("product-types-box");
+      if (ptypesEl) {
+        ptypesEl.innerHTML =
+          catList
+            .map((cat) => {
+              const cnt = scoped.filter((s) => s.productCategory === cat).length;
+              return `
+                <div class="ptype-card">
+                  <div class="ptype-count">${cnt} <small style="font-size:0.78rem;font-weight:600;color:var(--text-muted)">SP</small></div>
+                  <div class="ptype-name">${esc(cat)}</div>
+                </div>
+              `;
+            })
+            .join("") +
+          `
+            <div class="ptype-card ptype-zero" style="grid-column: 1 / -1">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
+                <div>
+                  <span class="ptype-count" style="color:var(--zero)">${zeroList.length} SV</span>
+                  <span class="status-badge badge-zero" style="margin-left:8px">0 nộp bài (Xếp cuối)</span>
+                </div>
+                <div style="font-size:0.78rem;color:var(--text-secondary)">
+                  Chưa có sản phẩm &amp; báo cáo A3 hợp lệ để đo chuẩn đầu ra học phần.
+                </div>
+              </div>
             </div>
           `;
-        })
-        .join("") +
-      `
-        <div class="ptype-card ptype-zero" style="grid-column: 1 / -1">
-          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
-            <div>
-              <span class="ptype-count" style="color:var(--zero)">${zeroList.length} SV</span>
-              <span class="status-badge badge-zero" style="margin-left:8px">0 nộp bài (Xếp cuối)</span>
-            </div>
-            <div style="font-size:0.78rem;color:var(--text-secondary)">
-              Chưa có sản phẩm &amp; báo cáo A3 hợp lệ để đo chuẩn đầu ra học phần.
-            </div>
-          </div>
-        </div>
-      `;
+      }
 
-    // CQI Box
-    const missingUrlSubmitted = submitted.filter((s) => !s.hasPagesUrl).length;
-    const templatePlaceholderIssues = submitted.filter((s) =>
-      /\[chèn\]|\[điền\]|\[link\]|chỉ dẫn|ô mẫu/i.test(s.improvementNote)
-    ).length;
+      // CQI Box
+      const missingUrlSubmitted = submitted.filter((s) => !s.hasPagesUrl).length;
+      const templatePlaceholderIssues = submitted.filter((s) =>
+        /\[chèn\]|\[điền\]|\[link\]|chỉ dẫn|ô mẫu/i.test(s.improvementNote)
+      ).length;
 
-    document.getElementById("cqi-box").innerHTML = `
-      <h4>Đề xuất cải tiến liên tục (CQI) từ kết quả đánh giá sản phẩm</h4>
-      <ul>
-        <li><strong>Kiểm soát tiến độ &amp; gói nộp A3 (CLO5):</strong> Có <strong>${zeroList.length} SV</strong> thuộc nhóm <em>0 nộp bài</em>. Cần bổ sung bước rà soát điều kiện gói bài nộp tự động trước hạn đóng cổng.</li>
-        <li><strong>Chuẩn hóa đường dẫn triển khai (CLO6):</strong> Trong ${submitted.length} bài A3 hợp lệ, còn <strong>${missingUrlSubmitted} SV</strong> chưa gắn đúng link GitHub Pages hoạt động trong hồ sơ.</li>
-        <li><strong>Hoàn thiện biểu mẫu báo cáo &amp; kiểm thử (CLO1, CLO4):</strong> Ghi nhận <strong>${templatePlaceholderIssues} bài</strong> còn sót dòng nhắc mẫu (<code>[Chèn]</code>, <code>[Điền]</code>, <code>[Link]</code>) hoặc minh chứng wireframe/kiểm thử còn ngắn.</li>
-      </ul>
-    `;
+      const cqiEl = document.getElementById("cqi-box");
+      if (cqiEl) {
+        cqiEl.innerHTML = `
+          <h4>Đề xuất cải tiến liên tục (CQI) từ kết quả đánh giá sản phẩm</h4>
+          <ul>
+            <li><strong>Kiểm soát tiến độ &amp; gói nộp A3 (CLO5):</strong> Có <strong>${zeroList.length} SV</strong> thuộc nhóm <em>0 nộp bài</em>. Cần bổ sung bước rà soát điều kiện gói bài nộp tự động trước hạn đóng cổng.</li>
+            <li><strong>Chuẩn hóa đường dẫn triển khai (CLO6):</strong> Trong ${submitted.length} bài A3 hợp lệ, còn <strong>${missingUrlSubmitted} SV</strong> chưa gắn đúng link GitHub Pages hoạt động trong hồ sơ.</li>
+            <li><strong>Hoàn thiện biểu mẫu báo cáo &amp; kiểm thử (CLO1, CLO4):</strong> Ghi nhận <strong>${templatePlaceholderIssues} bài</strong> còn sót dòng nhắc mẫu (<code>[Chèn]</code>, <code>[Điền]</code>, <code>[Link]</code>) hoặc minh chứng wireframe/kiểm thử còn ngắn.</li>
+          </ul>
+        `;
+      }
+    }
 
     // 1. Top 10 Best Products Showcase (strictly the 10 curated best works 9.0–9.5)
     const studentMap = new Map(scoped.map((s) => [s.mssv, s]));
@@ -859,7 +874,7 @@
       });
 
     document.getElementById("showcase-sub").textContent =
-      `Tuyển chọn ${candidates.length} bài làm tốt nhất (9,0–9,5 điểm${state.selectedClass === "ALL" ? ", cân đối cả 2 lớp" : `, lớp ${state.selectedClass}`}) có đầy đủ Website GitHub Pages hoạt động và báo cáo A3 chuẩn mực. Bấm vào thẻ để xem phân rã 12 tiêu chí.`;
+      `Tuyển chọn ${candidates.length} bài làm tốt nhất (9,0–9,5 điểm) có đầy đủ Website GitHub Pages hoạt động và báo cáo kỹ thuật A3 chuẩn mực. Bấm vào thẻ để xem chi tiết 12 tiêu chí.`;
 
     const showcaseGrid = document.getElementById("showcase-grid");
     if (!candidates.length) {
@@ -870,13 +885,16 @@
           const tags = (s.evidenceBadges || [])
             .map((b) => `<span class="ev-badge ${b.kind === "good" ? "ev-good" : ""}">${esc(b.label)} · <b>${esc(b.clo)}</b></span>`)
             .join("");
+          const metaText = isStatsHidden()
+            ? `${esc(s.mssv)} · ${esc(s.productCategory)}`
+            : `${esc(s.mssv)} · ${esc(s.className)} · ${esc(s.productCategory)}`;
           return `
             <article class="prod-card" data-mssv="${esc(s.mssv)}" title="Bấm để xem phân rã 12 tiêu chí A3">
               <div>
                 <div class="prod-top">
                   <div>
                     <div class="prod-student"><span class="top-rank-badge">#${idx + 1}</span> ${esc(s.name)}</div>
-                    <div class="prod-meta">${esc(s.mssv)} · ${esc(s.className)} · ${esc(s.productCategory)}</div>
+                    <div class="prod-meta">${metaText}</div>
                   </div>
                   <span class="prod-score">${fmtScore(s.score)} đ</span>
                 </div>
@@ -901,7 +919,7 @@
     const midSub = document.getElementById("midband-sub");
     if (midSub) {
       midSub.textContent =
-        `Tuyển chọn ${midItems.length} bài làm tiêu biểu ở phổ điểm 7,0–8,0 (${state.selectedClass === "ALL" ? "cả 2 lớp" : `lớp ${state.selectedClass}`}) có đầy đủ Website GitHub Pages mở được và báo cáo A3, nêu rõ mặt đạt được và gợi ý hoàn thiện thêm.`;
+        `Tuyển chọn ${midItems.length} bài làm tiêu biểu ở mức 7,0–8,0 điểm có đầy đủ Website GitHub Pages mở được và báo cáo A3, nêu rõ mặt đạt được và gợi ý hoàn thiện thêm.`;
     }
 
     const midGrid = document.getElementById("midband-grid");
@@ -912,13 +930,16 @@
           const tags = (s.evidenceBadges || [])
             .map((b) => `<span class="ev-badge ${b.kind === "good" ? "ev-good" : b.kind === "warn" ? "ev-warn" : ""}">${esc(b.label)} · <b>${esc(b.clo)}</b></span>`)
             .join("");
+          const metaText = isStatsHidden()
+            ? `${esc(s.mssv)} · ${esc(s.productCategory)}`
+            : `${esc(s.mssv)} · ${esc(s.className)} · ${esc(s.productCategory)}`;
           return `
             <article class="prod-card" data-mssv="${esc(s.mssv)}" title="Bấm để xem phân rã 12 tiêu chí A3">
               <div>
                 <div class="prod-top">
                   <div>
                     <div class="prod-student"><span class="mid-rank-badge">#${idx + 1}</span> ${esc(s.name)}</div>
-                    <div class="prod-meta">${esc(s.mssv)} · ${esc(s.className)} · ${esc(s.productCategory)}</div>
+                    <div class="prod-meta">${metaText}</div>
                   </div>
                   <span class="prod-score prod-score-mid">${fmtScore(s.score)} đ</span>
                 </div>
@@ -1225,7 +1246,9 @@
     const s = DATA.students.find((item) => item.mssv === mssv);
     if (!s) return;
 
-    document.getElementById("modal-student-meta").textContent = `MSSV: ${s.mssv} · Lớp: ${s.className}`;
+    document.getElementById("modal-student-meta").textContent = isStatsHidden()
+      ? `MSSV: ${s.mssv}`
+      : `MSSV: ${s.mssv} · Lớp: ${s.className}`;
     document.getElementById("modal-student-name").textContent = s.name;
 
     const tcRows = DATA.criteria
@@ -1338,7 +1361,7 @@
       "ThuTuHienThi",
       "MSSV",
       "HoVaTen",
-      "Lop",
+      ...(!isStatsHidden() ? ["Lop"] : []),
       "DiemA3",
       "TrangThaiNop",
       "XepNhomOBE",
@@ -1370,7 +1393,7 @@
         idx + 1,
         s.mssv,
         s.name,
-        s.className,
+        ...(!isStatsHidden() ? [s.className] : []),
         s.score,
         s.isZero ? "0 nộp bài" : s.displayStatus,
         s.isZero ? "0 nộp bài" : s.obeGroup,
@@ -1393,9 +1416,9 @@
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    const clsSuffix = state.selectedClass === "ALL" ? "2Lop" : state.selectedClass.replace(/\s+/g, "_");
+    const clsSuffix = state.selectedClass === "ALL" ? "FIT4014" : state.selectedClass.replace(/\s+/g, "_");
     a.download = isFullRosterHidden()
-      ? `FIT4014_15_BaiTieuBieu_${clsSuffix}.csv`
+      ? `FIT4014_15_BaiTieuBieu.csv`
       : `FIT4014_OBE_KetQua_${clsSuffix}_0NopBaiCuoi.csv`;
     document.body.appendChild(a);
     a.click();
@@ -1405,8 +1428,10 @@
 
   // RENDER ALL
   function renderAll() {
-    renderOverview();
-    renderScoreChart();
+    if (!isStatsHidden()) {
+      renderOverview();
+      renderScoreChart();
+    }
     renderCloMatrix();
     renderProductsSection();
     renderStudentTable();
