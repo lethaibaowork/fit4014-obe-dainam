@@ -70,6 +70,7 @@
     splitClass: true,
     chartBucketFilter: null,     // { label, predicate } | null
     selectedClo: null,           // "CLO1".."CLO6" | null
+    matrixMode: "a3",            // "a3" (12 TC A3 = 100%) | "clo" (Mục 8.4 Đề cương = 100%/CLO)
     showcaseCat: "ALL",
     showcaseAll: false,
     searchQuery: "",
@@ -78,6 +79,81 @@
     evidenceFilter: "ALL",
     sortBy: "score_desc",
     collapseZeroRows: false
+  };
+
+  // Authentic OBE Competency Details & Section 8.4 CLO Weights from BM13_FIT4014 Syllabus
+  const CLO_COMPETENCY_SPECS = {
+    CLO1: {
+      headline: "Thiết kế Wireframe & Bố cục Responsive",
+      piDual: "CNTT: PI6.2 · HTTT: PI6.2 · Mức I",
+      canDo: "Phân tích yêu cầu website tĩnh, xác định cấu trúc nội dung, phác thảo sơ đồ bố cục (Wireframe) và lập phương án hiển thị thích ứng Mobile/Desktop.",
+      artifacts: ["Bản phác thảo Wireframe", "Sơ đồ cấu trúc nội dung", "Phương án ≥ 2 Breakpoint", "Tiêu chí chấp nhận giao diện"],
+      sources: [
+        { code: "A2.1.TC1", exam: "A2.1", name: "Yêu cầu và wireframe", pct: 18 },
+        { code: "A2.1.TC3a", exam: "A2.1", name: "Phương án bố cục responsive", pct: 9 },
+        { code: "A3.TC1a", exam: "A3", name: "Yêu cầu và tiêu chí thiết kế", pct: 36 },
+        { code: "A3.TC2a", exam: "A3", name: "Thiết kế giao diện responsive", pct: 37 }
+      ]
+    },
+    CLO2: {
+      headline: "Đánh giá, Hiệu chỉnh & Phản biện Giao diện",
+      piDual: "CNTT: PI6.3 · HTTT: PI6.3 · Mức I",
+      canDo: "Đánh giá tính nhất quán màu sắc/chữ, trạng thái tương tác tĩnh (hover/focus), khả năng tiếp cận (accessibility) cơ bản và giải trình quyết định thiết kế.",
+      artifacts: ["Đối chiếu giao diện trước/sau sửa", "Trạng thái hover/focus & form tĩnh", "Kiểm tra tương phản & khả năng đọc", "Lập luận bảo vệ phương án UI"],
+      sources: [
+        { code: "A2.2.TC5a", exam: "A2.2", name: "Đánh giá & giải thích cải tiến UI", pct: 13 },
+        { code: "A3.TC1b", exam: "A3", name: "Đánh giá phương án giao diện", pct: 26 },
+        { code: "A3.TC4a", exam: "A3", name: "Đánh giá giao diện và hiệu chỉnh", pct: 51 },
+        { code: "A3.TC6a", exam: "A3", name: "Phản biện quyết định giao diện", pct: 10 }
+      ]
+    },
+    CLO3: {
+      headline: "Tổ chức Thành phần Web & Quản trị Git Repo",
+      piDual: "CNTT: PI6.4 · HTTT: PI8.2 · Mức I",
+      canDo: "Thiết kế cấu trúc thư mục chuẩn (index.html, css/, assets/), xây dựng HTML5 ngữ nghĩa và quản lý lịch sử phiên bản mã nguồn trên Git/GitHub.",
+      artifacts: ["Cây thư mục HTML/CSS/assets", "Trang Semantic HTML5 chuẩn", "Kho mã nguồn GitHub công khai", "Lịch sử Git commit có quy ước"],
+      sources: [
+        { code: "A2.1.TC2", exam: "A2.1", name: "Cấu trúc HTML ngữ nghĩa & tài nguyên", pct: 25 },
+        { code: "A2.2.TC1", exam: "A2.2", name: "Repository và lịch sử Git", pct: 25 },
+        { code: "A3.TC2b", exam: "A3", name: "Thiết kế thành phần & tổ chức mã nguồn", pct: 50 }
+      ]
+    },
+    CLO4: {
+      headline: "Hiện thực HTML5/CSS3 & Kiểm thử Thực chứng",
+      piDual: "CNTT: PI8.3 · HTTT: PI8.3 · Mức I",
+      canDo: "Phát triển hoàn chỉnh giao diện bằng Box Model, Flexbox, CSS Grid, Media Query; thực hiện kiểm thử thủ công theo checklist và lưu bằng chứng sửa lỗi.",
+      artifacts: ["Website HTML5/CSS3 chạy ổn định", "Bảng Checklist Test Case", "Ảnh kiểm thử DevTools đa màn hình", "Issue & Commit sửa lỗi hiển thị"],
+      sources: [
+        { code: "A2.1.TC3b", exam: "A2.1", name: "Hiện thực CSS và responsive", pct: 14 },
+        { code: "A2.1.TC4", exam: "A2.1", name: "Kiểm thử responsive và sửa lỗi", pct: 14 },
+        { code: "A3.TC3a", exam: "A3", name: "Phát triển website HTML5/CSS3", pct: 43 },
+        { code: "A3.TC4b", exam: "A3", name: "Kiểm thử và minh chứng sửa lỗi", pct: 29 }
+      ]
+    },
+    CLO5: {
+      headline: "Tài liệu hóa Bàn giao & Minh bạch AI_LOG",
+      piDual: "CNTT: PI8.4 · HTTT: PI8.4 · Mức I",
+      canDo: "Viết tài liệu hướng dẫn cài đặt/sử dụng (README), ghi nhận lịch sử phát hành (Release Note), báo cáo kỹ thuật và khai báo trung thực việc dùng AI.",
+      artifacts: ["Tài liệu hướng dẫn README.md", "Nhật ký khai báo công cụ AI (AI_LOG)", "Hồ sơ phiên bản Release Note", "Báo cáo kỹ thuật tổng hợp A3"],
+      sources: [
+        { code: "A2.2.TC2", exam: "A2.2", name: "README và AI_LOG", pct: 23 },
+        { code: "A2.2.TC4a", exam: "A2.2", name: "Release note và hồ sơ phiên bản", pct: 15 },
+        { code: "A3.TC5", exam: "A3", name: "Báo cáo kỹ thuật & tài liệu bàn giao", pct: 62 }
+      ]
+    },
+    CLO6: {
+      headline: "Triển khai & Xác minh Vận hành GitHub Pages",
+      piDual: "CNTT: PI9.1 · HTTT: PI9.2 · Mức I",
+      canDo: "Cấu hình xuất bản website tĩnh lên URL công khai của GitHub Pages, kiểm chứng đồng bộ Local – Repo – URL, xử lý lỗi tài nguyên và demo trực tiếp.",
+      artifacts: ["Địa chỉ URL GitHub Pages hoạt động", "Checklist kiểm chứng Local–Repo–URL", "Xử lý đường dẫn CSS/ảnh khi deploy", "Kịch bản Demo & xử lý tình huống"],
+      sources: [
+        { code: "A2.2.TC3", exam: "A2.2", name: "Triển khai GitHub Pages", pct: 31 },
+        { code: "A2.2.TC4b", exam: "A2.2", name: "Kiểm chứng local–repo–URL", pct: 10 },
+        { code: "A2.2.TC5b", exam: "A2.2", name: "Demo và giải thích triển khai", pct: 5 },
+        { code: "A3.TC3b", exam: "A3", name: "Triển khai và xác minh phiên bản", pct: 41 },
+        { code: "A3.TC6b", exam: "A3", name: "Demo & xử lý tình huống triển khai", pct: 13 }
+      ]
+    }
   };
 
   // Helpers
@@ -575,11 +651,8 @@
     `;
   }
 
-  // 3. RENDER CLO - PI - 12 CRITERIA MATRIX
+  // 3. RENDER CLO - PI - 12 CRITERIA MATRIX & COMPETENCY SPOTLIGHT
   function renderCloMatrix() {
-    const scoped = getScopedStudents();
-    const submitted = scoped.filter((s) => !s.isZero);
-
     const cloGrid = document.getElementById("clo-grid");
     const resetBtn = document.getElementById("btn-reset-clo");
     if (state.selectedClo) {
@@ -591,16 +664,18 @@
     cloGrid.innerHTML = DATA.clos
       .map((c) => {
         const isActive = state.selectedClo === c.code;
+        const spec = CLO_COMPETENCY_SPECS[c.code];
         return `
-          <div class="clo-card ${isActive ? "active" : ""}" data-clo="${esc(c.code)}">
+          <div class="clo-card ${isActive ? "active" : ""}" data-clo="${esc(c.code)}" tabindex="0" role="button" aria-pressed="${isActive}">
             <div class="clo-top">
               <div class="clo-badges">
                 <span class="badge-clo">${esc(c.code)}</span>
-                <span class="badge-pi">${esc(c.pi)} · Mức ${esc(c.piLevel)}</span>
+                <span class="badge-pi">${esc(spec ? spec.piDual : `${c.pi} · Mức ${c.piLevel}`)}</span>
                 <span class="badge-tc">${esc(c.tcText)}</span>
               </div>
-              <span class="clo-weight">Trọng số A3: ${fmtScore(c.weightPct)}%</span>
+              <span class="clo-weight">A3: ${fmtScore(c.weightPct)}%</span>
             </div>
+            ${spec ? `<div class="clo-headline">${esc(spec.headline)}</div>` : ""}
             <p class="clo-desc">${esc(c.description)}</p>
           </div>
         `;
@@ -608,49 +683,136 @@
       .join("");
 
     cloGrid.querySelectorAll(".clo-card").forEach((card) => {
-      card.addEventListener("click", () => {
+      const toggle = () => {
         const code = card.getAttribute("data-clo");
         state.selectedClo = state.selectedClo === code ? null : code;
         renderCloMatrix();
+      };
+      card.addEventListener("click", toggle);
+      card.addEventListener("keydown", (ev) => {
+        if (ev.key === "Enter" || ev.key === " ") {
+          ev.preventDefault();
+          toggle();
+        }
       });
     });
 
-    const selectedCloObj = DATA.clos.find((c) => c.code === state.selectedClo);
-    const activeTcs = selectedCloObj ? new Set(selectedCloObj.tcs) : null;
+    // Render Competency Spotlight Panel
+    const spotlightEl = document.getElementById("clo-spotlight");
+    if (spotlightEl) {
+      const activeCode = state.selectedClo || "CLO1";
+      const activeClo = DATA.clos.find((c) => c.code === activeCode) || DATA.clos[0];
+      const spec = CLO_COMPETENCY_SPECS[activeCode];
+      const formulaStr = spec
+        ? spec.sources.map((src) => `<code>${esc(src.code)}</code> × <strong>${src.pct}%</strong>`).join(" + ")
+        : "";
+      spotlightEl.innerHTML = `
+        <div class="spotlight-head">
+          <div>
+            <span class="eyebrow">${state.selectedClo ? `ĐANG ĐỐI CHIẾU NĂNG LỰC · ${esc(activeCode)}` : `TIÊU ĐIỂM NĂNG LỰC ĐẦU RA · ${esc(activeCode)} (BẤM THẺ CLO BÊN TRÁI ĐỂ CHUYỂN)`}</span>
+            <h4>${esc(activeCode)} — ${esc(spec ? spec.headline : activeClo.description)}</h4>
+          </div>
+          <span class="badge-pi">${esc(spec ? spec.piDual : activeClo.pi)}</span>
+        </div>
+        <p class="spotlight-desc">${esc(spec ? spec.canDo : activeClo.description)}</p>
+        <div class="spotlight-artifacts">
+          ${(spec ? spec.artifacts : []).map((a) => `<div class="spotlight-artifact-chip">✓ ${esc(a)}</div>`).join("")}
+        </div>
+        <div class="spotlight-formula">
+          <strong>Nguồn đo &amp; Công thức tính điểm ${esc(activeCode)} (Mục 8.4 Đề cương):</strong>
+          <span>${formulaStr} = <strong>100%</strong></span>
+        </div>
+      `;
+    }
+
+    // Update Matrix Card Titles & Mode Buttons
+    const isA3Mode = state.matrixMode !== "clo";
+    const mTitle = document.getElementById("matrix-card-title");
+    const mSub = document.getElementById("matrix-card-sub");
+    if (mTitle) {
+      mTitle.textContent = isA3Mode
+        ? "Bảng Ma trận CLO ↔ PI ↔ 12 Tiêu chí đánh giá cuối kỳ A3 (tổng 100%)"
+        : "Bảng Nguồn đo & Tỷ trọng tính điểm từng CLO toàn học phần (A2.1 + A2.2 + A3 = 100%/CLO)";
+    }
+    if (mSub) {
+      mSub.textContent = isA3Mode
+        ? "Số trong ô là trọng số % của từng tiêu chí (TC1a–TC7) trong bài đồ án cuối kỳ A3 theo Đề cương BM13."
+        : "Số trong ô là tỷ trọng % đóng góp từ các bài đánh giá quá trình A2.1 (15%), A2.2 (15%) và cuối kỳ A3 (60%) vào điểm từng CLO (Mục 8.4.1).";
+    }
+    document.querySelectorAll("#matrix-mode-switcher .seg-btn").forEach((b) => {
+      b.classList.toggle("active", b.getAttribute("data-mmode") === state.matrixMode);
+    });
 
     const box = document.getElementById("criteria-bars");
     const mark = (clo) => (!state.selectedClo ? "" : state.selectedClo === clo ? "highlighted" : "dimmed");
-    const matrixRows = [...new Set([...DATA.clos.map((c) => c.code), ...DATA.criteria.map((tc) => tc.clo)])];
-    const level = submitted.length ? calcMean(submitted.map((s) => s.score)) * 10 : 0;
 
-    box.innerHTML = `
-      <div class="matrix-wrap">
-        <table class="obe-matrix">
-          <thead><tr>
-            <th scope="col">CLO · PI / TC</th>
-            ${DATA.criteria.map((tc) => `<th scope="col" title="${esc(tc.name)}">${esc(tc.code.replace(/^TC/, ""))}</th>`).join("")}
-            <th scope="col">Σ %</th>
-          </tr></thead>
-          <tbody>
-            ${matrixRows.map((code) => {
-              const clo = DATA.clos.find((c) => c.code === code);
-              const sum = DATA.criteria.filter((tc) => tc.clo === code).reduce((a, tc) => a + tc.weightPct, 0);
-              return `<tr class="${mark(code)}" ${clo ? `data-clo="${esc(code)}" tabindex="0"` : ""}>
-                <th scope="row">${esc(code)}<small>${clo ? `${esc(clo.pi)} · mức ${esc(clo.piLevel)}` : "không gắn PI"}</small></th>
-                ${DATA.criteria.map((tc) => tc.clo === code
-                  ? `<td class="hit ${tc.directObservationNote ? "note" : ""}" title="${esc(tc.code + " · " + tc.name)}">${fmtScore(tc.weightPct)}</td>`
-                  : "<td></td>").join("")}
-                <td class="total">${fmtScore(sum)}</td>
-              </tr>`;
-            }).join("")}
-          </tbody>
-        </table>
-      </div>
-      <ul class="tc-legend">
-        ${DATA.criteria.map((tc) => `<li class="${mark(tc.clo)}"><strong>${esc(tc.code)}</strong> · ${esc(tc.name)} (${fmtScore(tc.weightPct)}%)${tc.directObservationNote ? " *" : ""}</li>`).join("")}
-      </ul>
-      <p class="matrix-note">Tổng trọng số 12 tiêu chí đánh giá A3 đạt <strong>100%</strong> (95% gắn trực tiếp với <code>CLO1–CLO6</code> hỗ trợ các chỉ số PI ở mức I – Introduce, và 5% tiêu chí trình bày học thuật <code>TC7</code>). Dấu * (viền đứt): nhóm tiêu chí phản biện &amp; demo trực tiếp.</p>
-    `;
+    if (isA3Mode) {
+      const matrixRows = [...new Set([...DATA.clos.map((c) => c.code), ...DATA.criteria.map((tc) => tc.clo)])];
+      box.innerHTML = `
+        <div class="matrix-wrap">
+          <table class="obe-matrix">
+            <thead><tr>
+              <th scope="col">CLO · PI / TC</th>
+              ${DATA.criteria.map((tc) => `<th scope="col" title="${esc(tc.name)}">${esc(tc.code.replace(/^TC/, ""))}</th>`).join("")}
+              <th scope="col">Σ %</th>
+            </tr></thead>
+            <tbody>
+              ${matrixRows.map((code) => {
+                const clo = DATA.clos.find((c) => c.code === code);
+                const sum = DATA.criteria.filter((tc) => tc.clo === code).reduce((a, tc) => a + tc.weightPct, 0);
+                return `<tr class="${mark(code)}" ${clo ? `data-clo="${esc(code)}" tabindex="0"` : ""}>
+                  <th scope="row">${esc(code)}<small>${clo ? `${esc(clo.pi)} · mức ${esc(clo.piLevel)}` : "không gắn PI"}</small></th>
+                  ${DATA.criteria.map((tc) => tc.clo === code
+                    ? `<td class="hit ${tc.directObservationNote ? "note" : ""}" title="${esc(tc.code + " · " + tc.name)}">${fmtScore(tc.weightPct)}</td>`
+                    : "<td></td>").join("")}
+                  <td class="total">${fmtScore(sum)}</td>
+                </tr>`;
+              }).join("")}
+            </tbody>
+          </table>
+        </div>
+        <ul class="tc-legend">
+          ${DATA.criteria.map((tc) => `<li class="${mark(tc.clo)}"><strong>${esc(tc.code)}</strong> · ${esc(tc.name)} <span class="tc-clo-tag">[${esc(tc.clo)}]</span> — <strong>${fmtScore(tc.weightPct)}%</strong>${tc.directObservationNote ? " *" : ""}</li>`).join("")}
+        </ul>
+        <p class="matrix-note">Tổng trọng số 12 tiêu chí đánh giá A3 đạt <strong>100%</strong> (95% gắn trực tiếp với <code>CLO1–CLO6</code> hỗ trợ PI ở mức I, và 5% tiêu chí quy cách trình bày <code>TC7</code>). Dấu * (viền đứt): nhóm tiêu chí phản biện &amp; demo trực tiếp.</p>
+      `;
+    } else {
+      // Full CLO Source Breakdown Table from Section 8.4.1 of BM13 Syllabus
+      const allSources = [];
+      Object.entries(CLO_COMPETENCY_SPECS).forEach(([cloCode, spec]) => {
+        spec.sources.forEach((src) => allSources.push({ clo: cloCode, ...src }));
+      });
+      box.innerHTML = `
+        <div class="matrix-wrap">
+          <table class="obe-matrix clo-source-table">
+            <thead>
+              <tr>
+                <th scope="col" style="text-align:left">CLO (PI hỗ trợ)</th>
+                <th scope="col">Bài ĐG</th>
+                <th scope="col">Mã tiêu chí</th>
+                <th scope="col" style="text-align:left">Nội dung tiêu chí rubric đo CLO</th>
+                <th scope="col">Tỷ trọng trong CLO</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${allSources.map((row) => {
+                const spec = CLO_COMPETENCY_SPECS[row.clo];
+                return `
+                  <tr class="${mark(row.clo)}" data-clo="${esc(row.clo)}" tabindex="0">
+                    <th scope="row"><strong>${esc(row.clo)}</strong><small>${esc(spec ? spec.piDual : "")}</small></th>
+                    <td><span class="exam-pill exam-${esc(row.exam.replace(".", ""))}">${esc(row.exam)}</span></td>
+                    <td><code>${esc(row.code)}</code></td>
+                    <td style="text-align:left">${esc(row.name)}</td>
+                    <td class="hit"><strong>${row.pct}%</strong></td>
+                  </tr>
+                `;
+              }).join("")}
+            </tbody>
+          </table>
+        </div>
+        <p class="matrix-note">Công thức Mục 8.4 Đề cương BM13: <strong>Điểm CLO = Σ [Điểm tiêu chí × Tỷ trọng trong điểm CLO (%)]</strong>. Tổng tỷ trọng các tiêu chí đo trực tiếp mỗi CLO luôn bằng <strong>100%</strong> (kết hợp quá trình <code>A2.1</code>, <code>A2.2</code> và cuối kỳ <code>A3</code>).</p>
+      `;
+    }
 
     box.querySelectorAll("tr[data-clo]").forEach((tr) => {
       const pick = () => {
@@ -861,6 +1023,34 @@
       }
     }
 
+    function buildPillarScoreStrip(s) {
+      const tc = s.tcContrib || {};
+      const p1 = (tc.TC1a || 0) + (tc.TC1b || 0) + (tc.TC2a || 0); // / 2.50
+      const p2 = (tc.TC2b || 0) + (tc.TC3a || 0) + (tc.TC4a || 0); // / 3.50
+      const p3 = (tc.TC3b || 0) + (tc.TC4b || 0) + (tc.TC6b || 0); // / 2.30
+      const p4 = (tc.TC5 || 0) + (tc.TC6a || 0) + (tc.TC7 || 0);   // / 1.70
+      return `
+        <div class="obe-score-strip" aria-label="Điểm đóng góp theo 4 cấu phần tiêu chí OBE">
+          <div class="obe-strip-cell" title="Thiết kế (TC1a, TC1b, TC2a · tối đa 2,50đ)">
+            <span>Thiết kế (25%)</span>
+            <strong>${fmtNum(p1, 2)}<small>/2,50</small></strong>
+          </div>
+          <div class="obe-strip-cell" title="Mã nguồn &amp; Cấu trúc (TC2b, TC3a, TC4a · tối đa 3,50đ)">
+            <span>Mã nguồn (35%)</span>
+            <strong>${fmtNum(p2, 2)}<small>/3,50</small></strong>
+          </div>
+          <div class="obe-strip-cell" title="Triển khai &amp; Kiểm thử (TC3b, TC4b, TC6b · tối đa 2,30đ)">
+            <span>Deploy &amp; Test (23%)</span>
+            <strong>${fmtNum(p3, 2)}<small>/2,30</small></strong>
+          </div>
+          <div class="obe-strip-cell" title="Báo cáo, Bàn giao &amp; Quy cách (TC5, TC6a, TC7 · tối đa 1,70đ)">
+            <span>Hồ sơ &amp; AI (17%)</span>
+            <strong>${fmtNum(p4, 2)}<small>/1,70</small></strong>
+          </div>
+        </div>
+      `;
+    }
+
     // 1. Top 10 Best Products Showcase (strictly the 10 curated best works 9.0–9.5)
     const studentMap = new Map(scoped.map((s) => [getItemKey(s), s]));
     const candidates = TOP10_IDS
@@ -878,7 +1068,7 @@
       });
 
     document.getElementById("showcase-sub").textContent =
-      `Tuyển chọn ${candidates.length} bài làm tốt nhất (9,0–9,5 điểm) có đầy đủ Website GitHub Pages hoạt động và báo cáo kỹ thuật A3 chuẩn mực. Bấm vào thẻ để xem chi tiết 12 tiêu chí.`;
+      `Tuyển chọn ${candidates.length} bài làm tốt nhất (9,0–9,5 điểm) có đầy đủ điểm quy đổi tiêu chí OBE, Website GitHub Pages hoạt động và báo cáo kỹ thuật A3 chuẩn mực.`;
 
     const showcaseGrid = document.getElementById("showcase-grid");
     if (!candidates.length) {
@@ -891,23 +1081,25 @@
             .join("");
           const itemKey = getItemKey(s);
           return `
-            <article class="prod-card" data-key="${esc(itemKey)}" title="Bấm để xem phân rã 12 tiêu chí A3">
+            <article class="prod-card" data-key="${esc(itemKey)}" title="Bấm để xem bảng điểm chi tiết 12 tiêu chí A3">
               <div>
                 <div class="prod-top">
                   <div>
                     <div class="prod-student"><span class="top-rank-badge">#${idx + 1}</span> ${esc(s.name)}</div>
                     <div class="prod-meta">${esc(s.productCategory)}</div>
                   </div>
-                  <span class="prod-score">${fmtScore(s.score)} đ</span>
+                  <span class="prod-score">${fmtScore(s.score)} <small>/10</small></span>
                 </div>
                 <div class="prod-topic-banner">🏷 ${esc(s.productTitle || s.productCategory)}</div>
                 <p class="prod-summary" style="margin-top:8px">${esc(s.reportSummary)}</p>
+                ${buildPillarScoreStrip(s)}
               </div>
               <div>
                 <div class="ev-badge-row" style="margin-bottom:8px">${tags}</div>
                 <div class="prod-links">
                   ${s.pagesUrl ? `<a class="ext-link" href="${esc(s.pagesUrl)}" target="_blank" rel="noopener noreferrer">🌐 Mở Website Live ↗</a>` : ""}
                   ${s.docUrl ? `<a class="ext-link" href="${esc(s.docUrl)}" target="_blank" rel="noopener noreferrer">📄 Báo cáo A3 ↗</a>` : ""}
+                  <button type="button" class="btn-card-tc" data-open-tc="${esc(itemKey)}">📊 Bảng điểm 12 TC</button>
                 </div>
               </div>
             </article>
@@ -921,7 +1113,7 @@
     const midSub = document.getElementById("midband-sub");
     if (midSub) {
       midSub.textContent =
-        `Tuyển chọn ${midItems.length} bài làm tiêu biểu ở mức 7,0–8,0 điểm có đầy đủ Website GitHub Pages mở được và báo cáo A3, nêu rõ mặt đạt được và gợi ý hoàn thiện thêm.`;
+        `Tuyển chọn ${midItems.length} bài làm tiêu biểu ở mức 7,0–8,0 điểm kèm phân rã điểm tiêu chí OBE, Website GitHub Pages mở được và báo cáo A3, nêu rõ mặt đạt được và gợi ý hoàn thiện thêm.`;
     }
 
     const midGrid = document.getElementById("midband-grid");
@@ -934,24 +1126,26 @@
             .join("");
           const itemKey = getItemKey(s);
           return `
-            <article class="prod-card" data-key="${esc(itemKey)}" title="Bấm để xem phân rã 12 tiêu chí A3">
+            <article class="prod-card" data-key="${esc(itemKey)}" title="Bấm để xem bảng điểm chi tiết 12 tiêu chí A3">
               <div>
                 <div class="prod-top">
                   <div>
                     <div class="prod-student"><span class="mid-rank-badge">#${idx + 1}</span> ${esc(s.name)}</div>
                     <div class="prod-meta">${esc(s.productCategory)}</div>
                   </div>
-                  <span class="prod-score prod-score-mid">${fmtScore(s.score)} đ</span>
+                  <span class="prod-score prod-score-mid">${fmtScore(s.score)} <small>/10</small></span>
                 </div>
                 <div class="prod-topic-banner">🏷 ${esc(s.productTitle || s.productCategory)}</div>
                 <p class="prod-summary" style="margin-top:8px"><strong>Điểm đạt được:</strong> ${esc(item.achieved)}</p>
                 <div class="prod-improve-note"><strong>Gợi ý hoàn thiện thêm:</strong> ${esc(item.improve)}</div>
+                ${buildPillarScoreStrip(s)}
               </div>
               <div style="margin-top:8px">
                 <div class="ev-badge-row" style="margin-bottom:8px">${tags}</div>
                 <div class="prod-links">
                   ${s.pagesUrl ? `<a class="ext-link" href="${esc(s.pagesUrl)}" target="_blank" rel="noopener noreferrer">🌐 Mở Website Live ↗</a>` : ""}
                   ${s.docUrl ? `<a class="ext-link" href="${esc(s.docUrl)}" target="_blank" rel="noopener noreferrer">📄 Báo cáo A3 ↗</a>` : ""}
+                  <button type="button" class="btn-card-tc" data-open-tc="${esc(itemKey)}">📊 Bảng điểm 12 TC</button>
                 </div>
               </div>
             </article>
@@ -1471,6 +1665,14 @@
     document.getElementById("btn-reset-clo").addEventListener("click", () => {
       state.selectedClo = null;
       renderCloMatrix();
+    });
+
+    // Matrix mode switcher (A3 12 TC vs Section 8.4 CLO Sources)
+    document.querySelectorAll("#matrix-mode-switcher .seg-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.matrixMode = btn.getAttribute("data-mmode") || "a3";
+        renderCloMatrix();
+      });
     });
 
     // Showcase filter

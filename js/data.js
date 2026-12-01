@@ -1,4 +1,4 @@
-// Dữ liệu chuẩn đầu ra OBE & 15 đồ án tiêu biểu FIT4014 (không lưu MSSV, không thống kê lớp)
+// Dữ liệu chuẩn đầu ra OBE & 15 đồ án tiêu biểu FIT4014
 window.OBE_DATA = {
   "meta": {
     "courseCode": "FIT4014",

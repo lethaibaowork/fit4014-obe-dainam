@@ -80,7 +80,7 @@
 
   const startBtn = makeBtn("btn btn-present", "▶ Trình chiếu");
   startBtn.id = "btn-present";
-  startBtn.title = "← → hoặc PageUp/PageDown để chuyển phần · 1–3 nhảy phần · Esc thoát";
+  startBtn.title = "← → hoặc PageUp/PageDown để chuyển phần · 1–5 nhảy phần · Esc thoát";
   $(".action-buttons").prepend(startBtn);
 
   const hud = document.createElement("div");
@@ -155,4 +155,20 @@
   document.addEventListener("fullscreenchange", () => {
     if (!document.fullscreenElement) stop();
   });
+
+  // Scroll-spy làm nổi mục điều hướng hiện tại
+  if ("IntersectionObserver" in window) {
+    const navLinks = [...document.querySelectorAll(".subnav-link:not([hidden])")];
+    const spy = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((en) => {
+          if (en.isIntersecting) {
+            navLinks.forEach((a) => a.classList.toggle("active", a.getAttribute("href") === `#${en.target.id}`));
+          }
+        });
+      },
+      { rootMargin: "-18% 0px -55% 0px" }
+    );
+    slides.forEach((sec) => { if (sec.id) spy.observe(sec); });
+  }
 })();
