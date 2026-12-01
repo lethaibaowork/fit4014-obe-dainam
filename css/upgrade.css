@@ -596,8 +596,90 @@
   }
 }
 
-/* Kệ sản phẩm */
-#btn-showcase-more { margin-top: 14px; }
+/* Kệ 10 sản phẩm tốt nhất & 5 bài chưa đạt điển hình */
+.showcase-grid-top10 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.top-rank-badge {
+  display: inline-block;
+  padding: 1px 6px;
+  margin-right: 4px;
+  border-radius: 5px;
+  background: var(--dnu-orange);
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 800;
+  vertical-align: middle;
+}
+
+.remediation-card {
+  margin-top: 16px;
+  border-top: 3px solid var(--zero);
+}
+
+.remediation-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.remed-card {
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--warn);
+  border-radius: var(--radius-md);
+  padding: 15px 16px;
+  background: var(--bg-subtle);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.remed-card.remed-zero {
+  border-left-color: var(--zero);
+  background: var(--bg-zero-row);
+}
+
+.remed-student {
+  font-weight: 700;
+  font-size: 0.92rem;
+}
+
+.remed-meta {
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}
+
+.remed-issue-title {
+  margin-top: 8px;
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.remed-card.remed-zero .remed-issue-title {
+  color: var(--zero);
+}
+
+.remed-reason {
+  margin: 6px 0 0;
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.remed-footer {
+  padding-top: 8px;
+  border-top: 1px dashed var(--border-strong);
+}
+
+@media (max-width: 760px) {
+  .showcase-grid-top10,
+  .remediation-grid {
+    grid-template-columns: 1fr;
+  }
+}
 
 /* Bảng: tiêu đề dính + chip lọc nhanh */
 .table-responsive { max-height: 70vh; overflow: auto; }
@@ -631,13 +713,15 @@ html.presenting .present-hud {
   border: 1px solid var(--border-strong); box-shadow: var(--shadow-md); font-weight: 700;
 }
 
-/* Che danh tính (chỉ che Họ tên, MSSV và liên kết cá nhân; giữ rõ Sản phẩm & Minh chứng OBE) */
+/* Che danh tính (chỉ che Họ tên, MSSV và liên kết cá nhân; giữ rõ Sản phẩm, Minh chứng & Lý do chưa đạt) */
 body.masked #students-tbody tr.student-row td:nth-child(2),
 body.masked #students-tbody tr.student-row td:nth-child(3),
 body.masked #students-tbody tr.student-row td:nth-child(8),
 body.masked .prod-student,
 body.masked .prod-meta,
 body.masked .prod-links,
+body.masked .remed-student,
+body.masked .remed-meta,
 body.masked #modal-student-meta,
 body.masked #modal-student-name,
 body.masked #modal-body-content > .modal-grid > .modal-box:nth-child(2) > div {

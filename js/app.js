@@ -800,8 +800,22 @@
       </ul>
     `;
 
-    // Featured Showcase
+    // Top 10 Best Products Showcase (strictly capped at 10 best representative works)
+    const TOP10_PRIORITY = [
+      "1671020151", // Lê Ngọc Hưng (9.5 - 20-02 - Cafe Guest)
+      "2071020020", // Trần Việt Anh (9.5 - 20-04 - Audi Vietnam)
+      "1771020780", // Đỗ Trung Kiên (9.5 - 20-02 - Gein Hotel)
+      "2071020054", // Nguyễn Bình Dương (9.5 - 20-04 - Đồ án cuối kỳ khớp repo)
+      "2071020088", // Lê Văn Hùng (9.5 - 20-02 - Portfolio đầy đủ bàn giao)
+      "2071020163", // Đỗ Thị Quỳnh (9.5 - 20-02 - Qtech)
+      "2071020046", // Bùi Trung Đức (9.5 - 20-02 - Portfolio khai báo AI rõ)
+      "2071020181", // Ngô Quốc Triệu (9.0 - 20-04 - BookingKOC101 5 trang)
+      "2071020026", // Bàn An Bình (9.0 - 20-04 - Mượn trả sách)
+      "1771020359"  // Trần Đoàn Quang Huy (9.0 - 20-02 - Huni Uniform)
+    ];
+    const prioMap = new Map(TOP10_PRIORITY.map((id, idx) => [id, idx]));
     const hasTest = (s) => s.competencies.some((c) => c.toLowerCase().includes("kiểm thử"));
+
     const pool = scoped
       .filter((s) => !s.isZero && s.hasPagesUrl && s.score >= 9.0)
       .filter((s) => {
@@ -814,56 +828,176 @@
         }
         return s.productCategory === state.showcaseCat;
       })
-      .sort((a, b) => b.score - a.score || Number(hasTest(b)) - Number(hasTest(a)) || a.stt - b.stt);
+      .sort((a, b) => {
+        const pa = prioMap.has(a.mssv) ? prioMap.get(a.mssv) : 999;
+        const pb = prioMap.has(b.mssv) ? prioMap.get(b.mssv) : 999;
+        if (pa !== pb) return pa - pb;
+        return b.score - a.score || Number(hasTest(b)) - Number(hasTest(a)) || a.stt - b.stt;
+      });
 
-    // Xen kẽ 2 lớp để lớp nào cũng có mặt trên kệ
-    const lanes = DATA.meta.classes.map((c) => pool.filter((s) => s.className === c));
-    const mixed = [];
-    for (let i = 0; i < pool.length; i++) lanes.forEach((lane) => { if (lane[i]) mixed.push(lane[i]); });
-    const candidates = state.showcaseAll ? mixed : mixed.slice(0, 9);
+    const candidates = pool.slice(0, 10);
 
     document.getElementById("showcase-sub").textContent =
-      `Đang hiện ${candidates.length}/${pool.length} bài đạt 9,0–9,5 có website mở được (${pool.filter(hasTest).length} bài ghi nhận có nội dung kiểm thử). Xếp xen kẽ hai lớp.`;
-    const moreBtn = document.getElementById("btn-showcase-more");
-    moreBtn.classList.toggle("hidden", pool.length <= 9);
-    moreBtn.textContent = state.showcaseAll ? "Thu gọn còn 9 sản phẩm" : `Xem tất cả ${pool.length} sản phẩm`;
-    moreBtn.onclick = () => { state.showcaseAll = !state.showcaseAll; renderProductsSection(); };
+      `Tuyển chọn gọn ${candidates.length} đồ án xuất sắc nhất (9,0–9,5 điểm) đại diện cho hai lớp, có đầy đủ Website GitHub Pages hoạt động và hồ sơ báo cáo A3 chuẩn mực.`;
 
     const showcaseGrid = document.getElementById("showcase-grid");
     if (!candidates.length) {
       showcaseGrid.innerHTML = `<p style="color:var(--text-muted);font-size:0.86rem;">Không có sản phẩm tiêu biểu khớp bộ lọc hiện tại.</p>`;
-      return;
+    } else {
+      showcaseGrid.innerHTML = candidates
+        .map((s, idx) => {
+          const tags = (s.evidenceBadges || [])
+            .map((b) => `<span class="ev-badge ${b.kind === "good" ? "ev-good" : ""}">${esc(b.label)} · <b>${esc(b.clo)}</b></span>`)
+            .join("");
+          return `
+            <article class="prod-card">
+              <div>
+                <div class="prod-top">
+                  <div>
+                    <div class="prod-student"><span class="top-rank-badge">#${idx + 1}</span> ${esc(s.name)}</div>
+                    <div class="prod-meta">${esc(s.mssv)} · ${esc(s.className)} · ${esc(s.productCategory)}</div>
+                  </div>
+                  <span class="prod-score">${fmtScore(s.score)} đ</span>
+                </div>
+                <div class="prod-topic-banner">🏷 ${esc(s.productTitle || s.productCategory)}</div>
+                <p class="prod-summary" style="margin-top:8px">${esc(s.reportSummary)}</p>
+              </div>
+              <div>
+                <div class="ev-badge-row" style="margin-bottom:8px">${tags}</div>
+                <div class="prod-links">
+                  ${s.pagesUrl ? `<a class="ext-link" href="${esc(s.pagesUrl)}" target="_blank" rel="noopener noreferrer">🌐 Mở Website Live ↗</a>` : ""}
+                  ${s.docUrl ? `<a class="ext-link" href="${esc(s.docUrl)}" target="_blank" rel="noopener noreferrer">📄 Báo cáo A3 ↗</a>` : ""}
+                </div>
+              </div>
+            </article>
+          `;
+        })
+        .join("");
     }
 
-    showcaseGrid.innerHTML = candidates
-      .map((s) => {
-        const tags = (s.evidenceBadges || [])
-          .map((b) => `<span class="ev-badge ${b.kind === "good" ? "ev-good" : ""}">${esc(b.label)} · <b>${esc(b.clo)}</b></span>`)
-          .join("");
-        return `
-          <article class="prod-card">
-            <div>
-              <div class="prod-top">
-                <div>
-                  <div class="prod-student">${esc(s.name)}</div>
-                  <div class="prod-meta">${esc(s.mssv)} · ${esc(s.className)} · ${esc(s.productCategory)}</div>
+    // 4-5 Representative Unsatisfactory / Non-passing Cases with Explicit Reasons
+    const REMEDIATION_CATALOG = [
+      {
+        mssv: "2071020222",
+        issueTitle: "Chỉ nộp mã nguồn & tài liệu rời, thiếu báo cáo A3 tổng hợp",
+        statusTag: "0 điểm · Không đủ điều kiện A3",
+        severity: "zero",
+        reason:
+          "Gói nộp ZIP chỉ có mã nguồn portfolio và hai tệp PDF tài liệu kỹ thuật rời; không nộp báo cáo A3 tổng hợp theo biểu mẫu và chưa có đường dẫn GitHub Pages hợp lệ để kiểm chứng triển khai.",
+        missingClo: "Thiếu báo cáo tổng hợp TC5 (CLO5) · Thiếu URL triển khai TC3b (CLO6)"
+      },
+      {
+        mssv: "1771020119",
+        issueTitle: "Nộp nhầm báo cáo của học phần khác (sai môn)",
+        statusTag: "0 điểm · Hồ sơ không hợp lệ",
+        severity: "zero",
+        reason:
+          "Tệp nộp là báo cáo môn Thiết kế, lập trình Front-end năm 2025, không phải sản phẩm và báo cáo đánh giá A3 của học phần FIT4014 hiện tại; không có link GitHub Pages.",
+        missingClo: "Không có minh chứng CLO1–CLO6 của học phần FIT4014"
+      },
+      {
+        mssv: "2071020109",
+        issueTitle: "Nộp nhầm báo cáo môn Hệ thống máy tính (FIT4013)",
+        statusTag: "0 điểm · Hồ sơ không hợp lệ",
+        severity: "zero",
+        reason:
+          "Tệp gửi lên hệ thống là báo cáo của môn FIT4013, hoàn toàn không có mã nguồn website tĩnh, đường dẫn triển khai GitHub Pages hay báo cáo kỹ thuật A3 của môn FIT4014.",
+        missingClo: "Không có minh chứng CLO1–CLO6 của học phần FIT4014"
+      },
+      {
+        mssv: "2071020183",
+        issueTitle: "Có website chạy nhưng báo cáo DOCX để trống khung mẫu",
+        statusTag: "5,5 điểm · Thiếu hụt nặng minh chứng",
+        severity: "warn",
+        reason:
+          "Website công khai có hoạt động nhưng tệp báo cáo A3 gần như còn nguyên biểu mẫu trống; thiếu phân tích thiết kế giao diện, thiếu bảng kịch bản kiểm thử và thiếu hồ sơ bàn giao.",
+        missingClo: "Hổng minh chứng TC1a, TC2a (CLO1) · TC4b (CLO4) · TC5 (CLO5)"
+      },
+      {
+        mssv: "2071020130",
+        issueTitle: "Lẫn tên sinh viên khác trong báo cáo, ít minh chứng & gõ sai URL",
+        statusTag: "6,5 điểm · Sai quy cách & thiếu đối chiếu",
+        severity: "warn",
+        reason:
+          "Báo cáo rất ít ảnh minh chứng thực tế, xuất hiện tên của sinh viên khác trong nội dung và gõ sai địa chỉ URL GitHub Pages trong DOCX (phải tự tra cứu khôi phục lại).",
+        missingClo: "Vi phạm quy cách TC7 · Hạn chế minh chứng TC3b, TC4b (CLO4, CLO6)"
+      },
+      {
+        mssv: "2071020081",
+        issueTitle: "Lệch tên Repository với GitHub Pages & chưa điền khai báo AI",
+        statusTag: "6,5 điểm · Chưa đạt chuẩn quy cách bàn giao",
+        severity: "warn",
+        reason:
+          "Website và repo mở được nhưng đường dẫn repo và GitHub Pages không đồng nhất tên dự án; mục khai báo sử dụng AI trong báo cáo vẫn để nguyên câu chỉ dẫn mẫu chưa điền.",
+        missingClo: "Hạn chế quản lý cấu hình TC2b (CLO3) · Thiếu khai báo AI TC5, TC7 (CLO5)"
+      },
+      {
+        mssv: "2071020053",
+        issueTitle: "Chỉ nén mã nguồn & tệp chứa link GitHub, không viết báo cáo A3",
+        statusTag: "0 điểm · Không đủ điều kiện A3",
+        severity: "zero",
+        reason:
+          "Gói RAR nộp lên chỉ có mã nguồn, README và một tệp Word gắn đường dẫn GitHub; hoàn toàn không có nội dung báo cáo kỹ thuật A3 phân tích thiết kế, kiểm thử và bàn giao.",
+        missingClo: "Thiếu toàn bộ minh chứng báo cáo TC1a–TC7 (CLO1–CLO6)"
+      },
+      {
+        mssv: "2071020056",
+        issueTitle: "Báo cáo còn nhiều ô mẫu chưa điền, thiếu thiết kế & kiểm thử",
+        statusTag: "7,0 điểm · Cần củng cố hồ sơ kỹ thuật",
+        severity: "warn",
+        reason:
+          "Website công khai mở được nhưng tệp DOCX còn sót nhiều ô hướng dẫn của mẫu, thiếu hẳn mục phân tích thiết kế giao diện và không có minh chứng kiểm thử cụ thể.",
+        missingClo: "Thiếu hụt TC1a, TC2a (CLO1) · TC4b (CLO4)"
+      },
+      {
+        mssv: "2071020138",
+        issueTitle: "Có báo cáo đề tài nhưng thiếu URL GitHub Pages hợp lệ",
+        statusTag: "7,0 điểm · Thiếu minh chứng triển khai công khai",
+        severity: "warn",
+        reason:
+          "Báo cáo CLB dài 35 trang có trình bày thiết kế và thử nghiệm nhưng không cung cấp được đường dẫn GitHub Pages công khai hợp lệ để xác minh sản phẩm vận hành thực tế.",
+        missingClo: "Thiếu minh chứng triển khai công khai TC3b, TC6b (CLO6)"
+      }
+    ];
+
+    const studentMap = new Map(scoped.map((s) => [s.mssv, s]));
+    const remedItems = REMEDIATION_CATALOG
+      .filter((item) => studentMap.has(item.mssv))
+      .slice(0, 5);
+
+    const remedSub = document.getElementById("remediation-sub");
+    if (remedSub) {
+      remedSub.textContent =
+        `Chọn lọc ${remedItems.length} trường hợp chưa đạt yêu cầu hoặc hồ sơ yếu điển hình (${state.selectedClass === "ALL" ? "cả 2 lớp" : state.selectedClass}), chỉ rõ nguyên nhân chuyên môn/quy cách và chuẩn đầu ra bị thiếu hụt.`;
+    }
+
+    const remedGrid = document.getElementById("remediation-grid");
+    if (remedGrid) {
+      remedGrid.innerHTML = remedItems
+        .map((item) => {
+          const s = studentMap.get(item.mssv);
+          const isZeroCase = item.severity === "zero";
+          return `
+            <article class="remed-card ${isZeroCase ? "remed-zero" : "remed-warn"}">
+              <div>
+                <div class="prod-top">
+                  <div>
+                    <div class="remed-student">${esc(s.name)}</div>
+                    <div class="remed-meta">${esc(s.mssv)} · ${esc(s.className)}</div>
+                  </div>
+                  <span class="status-badge ${isZeroCase ? "badge-zero" : "badge-warn"}">${esc(item.statusTag)}</span>
                 </div>
-                <span class="prod-score">${fmtScore(s.score)} đ</span>
+                <div class="remed-issue-title">⚠ ${esc(item.issueTitle)}</div>
+                <p class="remed-reason"><strong>Lý do chưa đạt:</strong> ${esc(item.reason)}</p>
               </div>
-              <div class="prod-topic-banner">🏷 ${esc(s.productTitle || s.productCategory)}</div>
-              <p class="prod-summary" style="margin-top:8px">${esc(s.reportSummary)}</p>
-            </div>
-            <div>
-              <div class="ev-badge-row" style="margin-bottom:8px">${tags}</div>
-              <div class="prod-links">
-                ${s.pagesUrl ? `<a class="ext-link" href="${esc(s.pagesUrl)}" target="_blank" rel="noopener noreferrer">🌐 Mở Website Live ↗</a>` : ""}
-                ${s.docUrl ? `<a class="ext-link" href="${esc(s.docUrl)}" target="_blank" rel="noopener noreferrer">📄 Báo cáo A3 ↗</a>` : ""}
+              <div class="remed-footer">
+                <span class="ev-badge ${isZeroCase ? "ev-zero" : "ev-warn"}">🎯 ${esc(item.missingClo)}</span>
               </div>
-            </div>
-          </article>
-        `;
-      })
-      .join("");
+            </article>
+          `;
+        })
+        .join("");
+    }
   }
 
   // 5. RENDER STUDENT TABLE (0 POINTS ALWAYS PUSHED TO BOTTOM AS "0 NỘP BÀI")
