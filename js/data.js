@@ -1,4 +1,4 @@
-// Bản xuất bản công khai FIT4014 (đã loại bỏ hoàn toàn dữ liệu ghi chú nội bộ)
+// Dữ liệu chuẩn hóa OBE FIT4014 (bản công khai: chỉ giữ hồ sơ 15 bài tiêu biểu, ẩn danh sách cả lớp)
 window.OBE_DATA = {
   "meta": {
     "courseCode": "FIT4014",
@@ -206,7 +206,6 @@ window.OBE_DATA = {
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
       "docUrl": "https://docs.google.com/document/d/1hseOWnxd6kjfli_DOWo6BEv9fB92V8Yp/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
       "productCategory": "Website Thương mại · Dịch vụ · Du lịch",
       "reportSummary": "Báo cáo website quán cà phê trong ZIP có thiết kế, kiểm thử và nguồn.",
       "competencies": [
@@ -282,7 +281,6 @@ window.OBE_DATA = {
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
       "docUrl": "https://docs.google.com/document/d/1gzLBguFyKzdlh6EaB5F8B9AfWxTf0wRh/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
       "productCategory": "Portfolio cá nhân & Hồ sơ năng lực",
       "reportSummary": "Portfolio có Pages khớp mã; wireframe, kiểm thử và hồ sơ bàn giao tương đối đủ.",
       "competencies": [
@@ -343,9 +341,9 @@ window.OBE_DATA = {
     },
     {
       "stt": 3,
-      "mssv": "1771020119",
-      "name": "Đinh Mạnh Đà",
-      "givenName": "Đà",
+      "mssv": "HIDDEN_001",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 0.0,
       "isZero": true,
@@ -353,16 +351,15 @@ window.OBE_DATA = {
       "rawStatus": "Không có bài A3 hợp lệ",
       "obeGroup": "0 nộp bài",
       "rawGroup": "Không có bài A3 hợp lệ",
-      "zeroDetail": "",
+      "zeroDetail": "Nộp nhầm môn / thiếu báo cáo tổng hợp A3",
       "pagesUrl": "",
       "hasPagesUrl": false,
       "urlStatus": "Chưa có link GitHub Pages hợp lệ trong hồ sơ",
       "docUrl": "",
-      "archiveNote": "",
       "productCategory": "0 nộp bài",
-      "reportSummary": "0 nộp bài — Chưa có sản phẩm và báo cáo A3 hợp lệ.",
+      "reportSummary": "",
       "competencies": [],
-      "improvementNote": "0 nộp bài — Không có báo cáo A3 hợp lệ để đo năng lực qua A3.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.0,
         "TC1b": 0.0,
@@ -377,7 +374,7 @@ window.OBE_DATA = {
         "TC6b": 0.0,
         "TC7": 0.0
       },
-      "productTitle": "0 nộp bài (Không có sản phẩm A3 hợp lệ)",
+      "productTitle": "",
       "evidenceBadges": [],
       "hasIssueNote": true
     },
@@ -398,7 +395,6 @@ window.OBE_DATA = {
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
       "docUrl": "https://docs.google.com/document/d/1XnlnN8kj1p97yK-5leGD7O6DBb0xNIEo/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
       "productCategory": "Website Thương mại · Dịch vụ · Du lịch",
       "reportSummary": "Báo cáo Huni Uniform trong ZIP có truy vết tiêu chí, thiết kế, kiểm thử và tài liệu.",
       "competencies": [
@@ -452,9 +448,9 @@ window.OBE_DATA = {
     },
     {
       "stt": 5,
-      "mssv": "1771020716",
-      "name": "Lỗ Văn Tuấn",
-      "givenName": "Tuấn",
+      "mssv": "HIDDEN_002",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 8.5,
       "isZero": false,
@@ -463,18 +459,17 @@ window.OBE_DATA = {
       "obeGroup": "Đạt tốt",
       "rawGroup": "Đạt tốt",
       "zeroDetail": "",
-      "pagesUrl": "https://tuan1143.github.io/BTL_TKWEB_TKHTPM/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://docs.google.com/document/d/1t7ZiceS4Es46Kzn8W4UdBJtDFkRiBkqh/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Thương mại · Dịch vụ · Du lịch",
-      "reportSummary": "CampVibe hoạt động; phần wireframe trong DOCX vẫn là chỉ dẫn chèn hình, ảnh minh chứng rất ít.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "có phác thảo giao diện"
       ],
-      "improvementNote": "CampVibe hoạt động; phần wireframe trong DOCX vẫn là chỉ dẫn chèn hình, ảnh minh chứng rất ít.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.85,
         "TC1b": 0.425,
@@ -489,27 +484,8 @@ window.OBE_DATA = {
         "TC6b": 0.255,
         "TC7": 0.425
       },
-      "productTitle": "Website Du lịch cắm trại CampVibe",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Bản phác thảo Wireframe",
-          "clo": "CLO1",
-          "tc": "TC2a",
-          "kind": "info"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
@@ -529,7 +505,6 @@ window.OBE_DATA = {
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
       "docUrl": "https://docs.google.com/document/d/1JtN3kyLJaECztwQFVL04hwlPfaya90BV/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
       "productCategory": "Website Thương mại · Dịch vụ · Du lịch",
       "reportSummary": "Gein Hotel hoạt động; báo cáo phân biệt rõ kiểm thử mã và kiểm thử trình duyệt, nêu giới hạn và nguồn AI.",
       "competencies": [
@@ -583,9 +558,9 @@ window.OBE_DATA = {
     },
     {
       "stt": 7,
-      "mssv": "1771020781",
-      "name": "Lưu Thế Hưng",
-      "givenName": "Hưng",
+      "mssv": "HIDDEN_003",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 9.0,
       "isZero": false,
@@ -594,19 +569,18 @@ window.OBE_DATA = {
       "obeGroup": "Đạt tốt",
       "rawGroup": "Đạt tốt",
       "zeroDetail": "",
-      "pagesUrl": "https://hung-lt.github.io/DegsLand/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://docs.google.com/document/d/1WlDIGj3jUCGL5jNvgc_yG3MTiqrayjqr/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Chuyên đề & Ứng dụng tĩnh",
-      "reportSummary": "DegsLand hoạt động; báo cáo nhiều phân tích, wireframe và kiểm thử; một số kết luận chủ yếu dựa trên mô tả.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "có phác thảo giao diện",
         "có nội dung kiểm thử"
       ],
-      "improvementNote": "Không ghi nhận thiếu sót cụ thể trong ghi chú rà soát.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.9,
         "TC1b": 0.45,
@@ -621,33 +595,8 @@ window.OBE_DATA = {
         "TC6b": 0.27,
         "TC7": 0.45
       },
-      "productTitle": "Website Thiết kế DegsLand",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Bản phác thảo Wireframe",
-          "clo": "CLO1",
-          "tc": "TC2a",
-          "kind": "info"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": false
     },
     {
@@ -667,7 +616,6 @@ window.OBE_DATA = {
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
       "docUrl": "https://docs.google.com/document/d/1ZNqhHgSlbmUJozaX9dYxciqt6CjRFzmT/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
       "productCategory": "Website Thương mại · Dịch vụ · Du lịch",
       "reportSummary": "Báo cáo FoodOrder trong ZIP có thiết kế và kiểm thử; phần phiên bản và wireframe còn gọn.",
       "competencies": [
@@ -735,9 +683,9 @@ window.OBE_DATA = {
     },
     {
       "stt": 9,
-      "mssv": "2071020001",
-      "name": "Trần Phúc An",
-      "givenName": "An",
+      "mssv": "HIDDEN_004",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 7.0,
       "isZero": false,
@@ -746,17 +694,16 @@ window.OBE_DATA = {
       "obeGroup": "Cần củng cố",
       "rawGroup": "Cần củng cố",
       "zeroDetail": "",
-      "pagesUrl": "https://phucantran616-droid.github.io/a3-an-toplap/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://docs.google.com/document/d/1TRi6eRrNaIYBq0XRuoh0TVstKBk-j9LE/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Thương mại · Dịch vụ · Du lịch",
-      "reportSummary": "AN TOPLAP hoạt động, nhiều ảnh sản phẩm; mục đánh giá giao diện còn câu chỉ dẫn của mẫu.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu"
       ],
-      "improvementNote": "AN TOPLAP hoạt động, nhiều ảnh sản phẩm; mục đánh giá giao diện còn câu chỉ dẫn của mẫu.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.7,
         "TC1b": 0.35,
@@ -771,28 +718,15 @@ window.OBE_DATA = {
         "TC6b": 0.21,
         "TC7": 0.35
       },
-      "productTitle": "Website Cửa hàng Laptop AN TOPLAP",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 10,
-      "mssv": "2071020007",
-      "name": "Phạm Hoàng Anh",
-      "givenName": "Anh",
+      "mssv": "HIDDEN_005",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 9.0,
       "isZero": false,
@@ -801,19 +735,18 @@ window.OBE_DATA = {
       "obeGroup": "Đạt tốt",
       "rawGroup": "Đạt tốt",
       "zeroDetail": "",
-      "pagesUrl": "https://phamhoanganh08.github.io/K20_ClubITDNU_CNTT20-02/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://docs.google.com/document/d/1jN-bQ1u1DUsQxjpMOWRKUPXCS8RfnAzR/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Thương mại · Dịch vụ · Du lịch",
-      "reportSummary": "Website CLB sinh viên hoạt động, thiết kế và tài liệu tương đối rõ; minh chứng kiểm thử có thể đối chiếu.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "trình bày quá trình thiết kế",
         "có nội dung kiểm thử"
       ],
-      "improvementNote": "Không ghi nhận thiếu sót cụ thể trong ghi chú rà soát.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.9,
         "TC1b": 0.45,
@@ -828,40 +761,15 @@ window.OBE_DATA = {
         "TC6b": 0.27,
         "TC7": 0.45
       },
-      "productTitle": "Website CLB Sinh viên CNTT Đại Nam (ClubITDNU)",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Quy trình thiết kế giao diện",
-          "clo": "CLO1·CLO2",
-          "tc": "TC1a·1b",
-          "kind": "info"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": false
     },
     {
       "stt": 11,
-      "mssv": "2071020009",
-      "name": "Nguyễn Kỳ Anh",
-      "givenName": "Anh",
+      "mssv": "HIDDEN_006",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 0.0,
       "isZero": true,
@@ -869,16 +777,15 @@ window.OBE_DATA = {
       "rawStatus": "Không có bài A3",
       "obeGroup": "0 nộp bài",
       "rawGroup": "Không có bài A3 hợp lệ",
-      "zeroDetail": "",
+      "zeroDetail": "Chỉ có tệp nén mã nguồn, không nộp báo cáo A3",
       "pagesUrl": "",
       "hasPagesUrl": false,
       "urlStatus": "Chưa có link GitHub Pages hợp lệ trong hồ sơ",
       "docUrl": "",
-      "archiveNote": "",
       "productCategory": "0 nộp bài",
-      "reportSummary": "0 nộp bài — Chưa có sản phẩm và báo cáo A3 hợp lệ.",
+      "reportSummary": "",
       "competencies": [],
-      "improvementNote": "0 nộp bài — Không có báo cáo A3 hợp lệ để đo năng lực qua A3.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.0,
         "TC1b": 0.0,
@@ -893,15 +800,15 @@ window.OBE_DATA = {
         "TC6b": 0.0,
         "TC7": 0.0
       },
-      "productTitle": "0 nộp bài (Không có sản phẩm A3 hợp lệ)",
+      "productTitle": "",
       "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 12,
-      "mssv": "2071020010",
-      "name": "Nguyễn Việt Anh",
-      "givenName": "Anh",
+      "mssv": "HIDDEN_007",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 0.0,
       "isZero": true,
@@ -909,16 +816,15 @@ window.OBE_DATA = {
       "rawStatus": "Không có bài A3",
       "obeGroup": "0 nộp bài",
       "rawGroup": "Không có bài A3 hợp lệ",
-      "zeroDetail": "",
+      "zeroDetail": "Chỉ có tệp nén mã nguồn, không nộp báo cáo A3",
       "pagesUrl": "",
       "hasPagesUrl": false,
       "urlStatus": "Chưa có link GitHub Pages hợp lệ trong hồ sơ",
       "docUrl": "",
-      "archiveNote": "",
       "productCategory": "0 nộp bài",
-      "reportSummary": "0 nộp bài — Chưa có sản phẩm và báo cáo A3 hợp lệ.",
+      "reportSummary": "",
       "competencies": [],
-      "improvementNote": "0 nộp bài — Không có báo cáo A3 hợp lệ để đo năng lực qua A3.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.0,
         "TC1b": 0.0,
@@ -933,15 +839,15 @@ window.OBE_DATA = {
         "TC6b": 0.0,
         "TC7": 0.0
       },
-      "productTitle": "0 nộp bài (Không có sản phẩm A3 hợp lệ)",
+      "productTitle": "",
       "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 13,
-      "mssv": "2071020024",
-      "name": "Phạm Quốc Bảo",
-      "givenName": "Bảo",
+      "mssv": "HIDDEN_008",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 9.0,
       "isZero": false,
@@ -950,19 +856,18 @@ window.OBE_DATA = {
       "obeGroup": "Đạt tốt",
       "rawGroup": "Đạt tốt",
       "zeroDetail": "",
-      "pagesUrl": "https://baoctdq.github.io/Baofashion/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://docs.google.com/document/d/1jDLf1kQv_K9KPBQqVlv7Cn-e5-h4ewAZ/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Thương mại · Dịch vụ · Du lịch",
-      "reportSummary": "Báo cáo BaoFashion trong RAR có nguồn và kiểm thử nhưng còn nhiều lời nhắc [Chèn].",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "có nội dung kiểm thử",
         "có ghi nguồn"
       ],
-      "improvementNote": "Báo cáo BaoFashion trong RAR có nguồn và kiểm thử nhưng còn nhiều lời nhắc [Chèn].",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.9,
         "TC1b": 0.45,
@@ -977,40 +882,15 @@ window.OBE_DATA = {
         "TC6b": 0.27,
         "TC7": 0.45
       },
-      "productTitle": "Website Thời trang BaoFashion",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Khai báo nguồn tham khảo",
-          "clo": "CLO5",
-          "tc": "TC7",
-          "kind": "info"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 14,
-      "mssv": "2071020029",
-      "name": "Đinh Công Quang Chí",
-      "givenName": "Chí",
+      "mssv": "HIDDEN_009",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 8.5,
       "isZero": false,
@@ -1019,18 +899,17 @@ window.OBE_DATA = {
       "obeGroup": "Đạt tốt",
       "rawGroup": "Đạt tốt",
       "zeroDetail": "",
-      "pagesUrl": "https://quangchi20888.github.io/K20_Portfolio_CNTT20-02/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://docs.google.com/document/d/1JABMRieIeWMmsZusJNItDpOog09JbBwo/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Portfolio cá nhân & Hồ sơ năng lực",
-      "reportSummary": "Portfolio học tập hoạt động; đối chiếu repo, commit và tài liệu bàn giao khá rõ.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "có tài liệu bàn giao"
       ],
-      "improvementNote": "Không ghi nhận thiếu sót cụ thể trong ghi chú rà soát.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.85,
         "TC1b": 0.425,
@@ -1045,40 +924,15 @@ window.OBE_DATA = {
         "TC6b": 0.255,
         "TC7": 0.425
       },
-      "productTitle": "Website Portfolio học tập cá nhân",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Đối chiếu Repo / Mốc phiên bản",
-          "clo": "CLO3",
-          "tc": "TC2b",
-          "kind": "info"
-        },
-        {
-          "label": "Hồ sơ bàn giao triển khai",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "info"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": false
     },
     {
       "stt": 15,
-      "mssv": "2071020035",
-      "name": "Đỗ Hải Đăng",
-      "givenName": "Đăng",
+      "mssv": "HIDDEN_010",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 0.0,
       "isZero": true,
@@ -1086,16 +940,15 @@ window.OBE_DATA = {
       "rawStatus": "Không có bài A3",
       "obeGroup": "0 nộp bài",
       "rawGroup": "Không có bài A3 hợp lệ",
-      "zeroDetail": "",
+      "zeroDetail": "Chỉ có tệp nén mã nguồn, không nộp báo cáo A3",
       "pagesUrl": "",
       "hasPagesUrl": false,
       "urlStatus": "Chưa có link GitHub Pages hợp lệ trong hồ sơ",
       "docUrl": "",
-      "archiveNote": "",
       "productCategory": "0 nộp bài",
-      "reportSummary": "0 nộp bài — Chưa có sản phẩm và báo cáo A3 hợp lệ.",
+      "reportSummary": "",
       "competencies": [],
-      "improvementNote": "0 nộp bài — Không có báo cáo A3 hợp lệ để đo năng lực qua A3.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.0,
         "TC1b": 0.0,
@@ -1110,15 +963,15 @@ window.OBE_DATA = {
         "TC6b": 0.0,
         "TC7": 0.0
       },
-      "productTitle": "0 nộp bài (Không có sản phẩm A3 hợp lệ)",
+      "productTitle": "",
       "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 16,
-      "mssv": "2071020045",
-      "name": "Lê Anh Đức",
-      "givenName": "Đức",
+      "mssv": "HIDDEN_011",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 8.5,
       "isZero": false,
@@ -1127,19 +980,18 @@ window.OBE_DATA = {
       "obeGroup": "Đạt tốt",
       "rawGroup": "Đạt tốt",
       "zeroDetail": "",
-      "pagesUrl": "https://anhducle183-cmd.github.io/Anhduc-CNTT-20-02./",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://docs.google.com/document/d/10KapkftZPF9IiD2stoe63Roe3TAR7aQX/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Portfolio cá nhân & Hồ sơ năng lực",
-      "reportSummary": "Báo cáo portfolio game trong ZIP có thiết kế, kiểm thử và tài liệu.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "trình bày quá trình thiết kế",
         "có nội dung kiểm thử"
       ],
-      "improvementNote": "Không ghi nhận thiếu sót cụ thể trong ghi chú rà soát.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.85,
         "TC1b": 0.425,
@@ -1154,33 +1006,8 @@ window.OBE_DATA = {
         "TC6b": 0.255,
         "TC7": 0.425
       },
-      "productTitle": "Website Portfolio chủ đề Game",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Quy trình thiết kế giao diện",
-          "clo": "CLO1·CLO2",
-          "tc": "TC1a·1b",
-          "kind": "info"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": false
     },
     {
@@ -1200,7 +1027,6 @@ window.OBE_DATA = {
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
       "docUrl": "https://docs.google.com/document/d/1Irquh7W5363OJ4bWmmPy5zZI3G4Hrx2v/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
       "productCategory": "Portfolio cá nhân & Hồ sơ năng lực",
       "reportSummary": "Portfolio hoạt động; khai báo phần AI tham gia rõ, có wireframe và bằng chứng hiệu chỉnh.",
       "competencies": [
@@ -1247,9 +1073,9 @@ window.OBE_DATA = {
     },
     {
       "stt": 18,
-      "mssv": "2071020048",
-      "name": "Nguyễn Quang Đức",
-      "givenName": "Đức",
+      "mssv": "HIDDEN_012",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 7.5,
       "isZero": false,
@@ -1261,15 +1087,14 @@ window.OBE_DATA = {
       "pagesUrl": "",
       "hasPagesUrl": false,
       "urlStatus": "Chưa có link GitHub Pages hợp lệ trong hồ sơ",
-      "docUrl": "https://docs.google.com/document/d/1LHcZLDEWVjTMhFjmfHLxqKv98tWqDV_d/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Portfolio cá nhân & Hồ sơ năng lực",
-      "reportSummary": "Báo cáo portfolio trong ZIP còn nhiều ô [Điền], website ở bìa ghi nhầm repository.",
+      "reportSummary": "",
       "competencies": [
         "Có bài A3 được chấm",
         "cần xem tệp gốc để mô tả năng lực cụ thể"
       ],
-      "improvementNote": "Báo cáo portfolio trong ZIP còn nhiều ô [Điền], website ở bìa ghi nhầm repository.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.75,
         "TC1b": 0.375,
@@ -1284,28 +1109,15 @@ window.OBE_DATA = {
         "TC6b": 0.225,
         "TC7": 0.375
       },
-      "productTitle": "Website Portfolio cá nhân",
-      "evidenceBadges": [
-        {
-          "label": "Thiếu URL Pages hợp lệ",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "warn"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 19,
-      "mssv": "2071020058",
-      "name": "Ngô Đức Giang",
-      "givenName": "Giang",
+      "mssv": "HIDDEN_013",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 0.0,
       "isZero": true,
@@ -1313,16 +1125,15 @@ window.OBE_DATA = {
       "rawStatus": "Không có bài A3",
       "obeGroup": "0 nộp bài",
       "rawGroup": "Không có bài A3 hợp lệ",
-      "zeroDetail": "",
+      "zeroDetail": "Không có bài nộp A3 trong hồ sơ",
       "pagesUrl": "",
       "hasPagesUrl": false,
       "urlStatus": "Chưa có link GitHub Pages hợp lệ trong hồ sơ",
       "docUrl": "",
-      "archiveNote": "",
       "productCategory": "0 nộp bài",
-      "reportSummary": "0 nộp bài — Chưa có sản phẩm và báo cáo A3 hợp lệ.",
+      "reportSummary": "",
       "competencies": [],
-      "improvementNote": "0 nộp bài — Không có báo cáo A3 hợp lệ để đo năng lực qua A3.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.0,
         "TC1b": 0.0,
@@ -1337,15 +1148,15 @@ window.OBE_DATA = {
         "TC6b": 0.0,
         "TC7": 0.0
       },
-      "productTitle": "0 nộp bài (Không có sản phẩm A3 hợp lệ)",
+      "productTitle": "",
       "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 20,
-      "mssv": "2071020063",
-      "name": "Ngô Văn Hoàng Hải",
-      "givenName": "Hải",
+      "mssv": "HIDDEN_014",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 9.0,
       "isZero": false,
@@ -1354,18 +1165,17 @@ window.OBE_DATA = {
       "obeGroup": "Đạt tốt",
       "rawGroup": "Đạt tốt",
       "zeroDetail": "",
-      "pagesUrl": "https://discorsmemaybeo-maker.github.io/Fortfolio/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://docs.google.com/document/d/1quGNNjNP8sO-gdxrBp_3N6WFEu696hxu/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Portfolio cá nhân & Hồ sơ năng lực",
-      "reportSummary": "Báo cáo portfolio trong ZIP có yêu cầu, kiểm thử và URL; nội dung được tổ chức khá rõ.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "có nội dung kiểm thử"
       ],
-      "improvementNote": "Không ghi nhận thiếu sót cụ thể trong ghi chú rà soát.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.9,
         "TC1b": 0.45,
@@ -1380,34 +1190,15 @@ window.OBE_DATA = {
         "TC6b": 0.27,
         "TC7": 0.45
       },
-      "productTitle": "Website Portfolio cá nhân",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": false
     },
     {
       "stt": 21,
-      "mssv": "2071020066",
-      "name": "Lê Hoàng Trung Hậu",
-      "givenName": "Hậu",
+      "mssv": "HIDDEN_015",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 7.0,
       "isZero": false,
@@ -1416,20 +1207,19 @@ window.OBE_DATA = {
       "obeGroup": "Cần củng cố",
       "rawGroup": "Cần củng cố",
       "zeroDetail": "",
-      "pagesUrl": "https://trhau98.github.io/H-S-B-N-GIAO-PORTFOLIO-V8-/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://drive.google.com/file/d/1Xj1WZdz4RDq390q8TilCADIBcc4vOUFz/view?usp=drivesdk",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Portfolio cá nhân & Hồ sơ năng lực",
-      "reportSummary": "Báo cáo portfolio có thiết kế và nguồn nhưng còn ô mẫu và kiểm thử ít.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "trình bày quá trình thiết kế",
         "có nội dung kiểm thử",
         "có ghi nguồn"
       ],
-      "improvementNote": "Báo cáo portfolio có thiết kế và nguồn nhưng còn ô mẫu và kiểm thử ít.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.7,
         "TC1b": 0.35,
@@ -1444,46 +1234,15 @@ window.OBE_DATA = {
         "TC6b": 0.21,
         "TC7": 0.35
       },
-      "productTitle": "Website Portfolio cá nhân (V8)",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Quy trình thiết kế giao diện",
-          "clo": "CLO1·CLO2",
-          "tc": "TC1a·1b",
-          "kind": "info"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Khai báo nguồn tham khảo",
-          "clo": "CLO5",
-          "tc": "TC7",
-          "kind": "info"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 22,
-      "mssv": "2071020068",
-      "name": "Nguyễn Hoàng Hiệp",
-      "givenName": "Hiệp",
+      "mssv": "HIDDEN_016",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 0.0,
       "isZero": true,
@@ -1491,16 +1250,15 @@ window.OBE_DATA = {
       "rawStatus": "Không có bài A3",
       "obeGroup": "0 nộp bài",
       "rawGroup": "Không có bài A3 hợp lệ",
-      "zeroDetail": "",
+      "zeroDetail": "Không có bài nộp A3 trong hồ sơ",
       "pagesUrl": "",
       "hasPagesUrl": false,
       "urlStatus": "Chưa có link GitHub Pages hợp lệ trong hồ sơ",
       "docUrl": "",
-      "archiveNote": "",
       "productCategory": "0 nộp bài",
-      "reportSummary": "0 nộp bài — Chưa có sản phẩm và báo cáo A3 hợp lệ.",
+      "reportSummary": "",
       "competencies": [],
-      "improvementNote": "0 nộp bài — Không có báo cáo A3 hợp lệ để đo năng lực qua A3.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.0,
         "TC1b": 0.0,
@@ -1515,15 +1273,15 @@ window.OBE_DATA = {
         "TC6b": 0.0,
         "TC7": 0.0
       },
-      "productTitle": "0 nộp bài (Không có sản phẩm A3 hợp lệ)",
+      "productTitle": "",
       "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 23,
-      "mssv": "2071020071",
-      "name": "Vũ Đức Hiếu",
-      "givenName": "Hiếu",
+      "mssv": "HIDDEN_017",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 0.0,
       "isZero": true,
@@ -1531,16 +1289,15 @@ window.OBE_DATA = {
       "rawStatus": "Không có bài A3",
       "obeGroup": "0 nộp bài",
       "rawGroup": "Không có bài A3 hợp lệ",
-      "zeroDetail": "",
+      "zeroDetail": "Chỉ có tệp nén mã nguồn, không nộp báo cáo A3",
       "pagesUrl": "",
       "hasPagesUrl": false,
       "urlStatus": "Chưa có link GitHub Pages hợp lệ trong hồ sơ",
       "docUrl": "",
-      "archiveNote": "",
       "productCategory": "0 nộp bài",
-      "reportSummary": "0 nộp bài — Chưa có sản phẩm và báo cáo A3 hợp lệ.",
+      "reportSummary": "",
       "competencies": [],
-      "improvementNote": "0 nộp bài — Không có báo cáo A3 hợp lệ để đo năng lực qua A3.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.0,
         "TC1b": 0.0,
@@ -1555,15 +1312,15 @@ window.OBE_DATA = {
         "TC6b": 0.0,
         "TC7": 0.0
       },
-      "productTitle": "0 nộp bài (Không có sản phẩm A3 hợp lệ)",
+      "productTitle": "",
       "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 24,
-      "mssv": "2071020073",
-      "name": "Mai Trung Hiếu",
-      "givenName": "Hiếu",
+      "mssv": "HIDDEN_018",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 9.5,
       "isZero": false,
@@ -1572,18 +1329,17 @@ window.OBE_DATA = {
       "obeGroup": "Đạt tốt",
       "rawGroup": "Đạt tốt",
       "zeroDetail": "",
-      "pagesUrl": "https://trung-hieu2705.github.io/b-i-t-p-cu-i-k-1-wed/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://docs.google.com/document/d/1t0ctxbN3Yob9HnmOglVeAO5iD7NI1CUy/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Portfolio cá nhân & Hồ sơ năng lực",
-      "reportSummary": "Website giới thiệu bản thân hoạt động; báo cáo tự nhận một yêu cầu chưa đủ, có nhật ký AI và kiểm tra phiên bản.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "có thông tin phiên bản"
       ],
-      "improvementNote": "Website giới thiệu bản thân hoạt động; báo cáo tự nhận một yêu cầu chưa đủ, có nhật ký AI và kiểm tra phiên bản.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.95,
         "TC1b": 0.475,
@@ -1598,40 +1354,15 @@ window.OBE_DATA = {
         "TC6b": 0.285,
         "TC7": 0.475
       },
-      "productTitle": "Website Giới thiệu bản thân (Portfolio)",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Đối chiếu Repo / Mốc phiên bản",
-          "clo": "CLO3",
-          "tc": "TC2b",
-          "kind": "info"
-        },
-        {
-          "label": "Nhật ký khai báo AI & nguồn",
-          "clo": "CLO5",
-          "tc": "TC5·TC7",
-          "kind": "good"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 25,
-      "mssv": "2071020077",
-      "name": "Lộc Hoàng Minh Hiệu",
-      "givenName": "Hiệu",
+      "mssv": "HIDDEN_019",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 8.5,
       "isZero": false,
@@ -1640,18 +1371,17 @@ window.OBE_DATA = {
       "obeGroup": "Đạt tốt",
       "rawGroup": "Đạt tốt",
       "zeroDetail": "",
-      "pagesUrl": "https://minhhieu2k10.github.io/K20_Portfolio_CNTT20_02/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://docs.google.com/document/d/1jPUSYfxnJAAiTGXIlPCWu602HK0E6nuN/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Portfolio cá nhân & Hồ sơ năng lực",
-      "reportSummary": "Portfolio hoạt động; có đối chiếu tệp triển khai và kiểm thử trước/sau bằng minh chứng cụ thể.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "có nội dung kiểm thử"
       ],
-      "improvementNote": "Không ghi nhận thiếu sót cụ thể trong ghi chú rà soát.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.85,
         "TC1b": 0.425,
@@ -1666,34 +1396,15 @@ window.OBE_DATA = {
         "TC6b": 0.255,
         "TC7": 0.425
       },
-      "productTitle": "Website Portfolio cá nhân",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": false
     },
     {
       "stt": 26,
-      "mssv": "2071020079",
-      "name": "Nguyễn Huy Hoàng",
-      "givenName": "Hoàng",
+      "mssv": "HIDDEN_020",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 8.5,
       "isZero": false,
@@ -1702,18 +1413,17 @@ window.OBE_DATA = {
       "obeGroup": "Đạt tốt",
       "rawGroup": "Đạt tốt",
       "zeroDetail": "",
-      "pagesUrl": "https://hoangnguyen27a.github.io/BTL_LAPTRINHWED/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://drive.google.com/file/d/1SgX-tmTi89fX03g4Agufjv4R678g2Hfz/view?usp=drivesdk",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Thương mại · Dịch vụ · Du lịch",
-      "reportSummary": "Báo cáo có URL và nguồn nhưng bìa ghi sai MSSV, tên đề tài để mẫu, thiếu kiểm thử.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "có ghi nguồn"
       ],
-      "improvementNote": "Báo cáo có URL và nguồn nhưng bìa ghi sai MSSV, tên đề tài để mẫu, thiếu kiểm thử.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.85,
         "TC1b": 0.425,
@@ -1728,34 +1438,15 @@ window.OBE_DATA = {
         "TC6b": 0.255,
         "TC7": 0.425
       },
-      "productTitle": "Website Bài tập lớn Thiết kế Web",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Khai báo nguồn tham khảo",
-          "clo": "CLO5",
-          "tc": "TC7",
-          "kind": "info"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 27,
-      "mssv": "2071020080",
-      "name": "Lê Đình Hoàng",
-      "givenName": "Hoàng",
+      "mssv": "HIDDEN_021",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 8.5,
       "isZero": false,
@@ -1764,13 +1455,12 @@ window.OBE_DATA = {
       "obeGroup": "Đạt tốt",
       "rawGroup": "Đạt tốt",
       "zeroDetail": "",
-      "pagesUrl": "https://hoanglele2.github.io/ledinhhoang_k20_20-02_baitaplon/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://docs.google.com/document/d/1gGxRSREy9Ap8IVRlIJUr2OWZ5unVUPYQ/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Thương mại · Dịch vụ · Du lịch",
-      "reportSummary": "Website quán cơm hoạt động; báo cáo đầy đủ yêu cầu, wireframe, kiểm thử, phiên bản và nguồn.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "có phác thảo giao diện",
@@ -1778,7 +1468,7 @@ window.OBE_DATA = {
         "có thông tin phiên bản",
         "có ghi nguồn"
       ],
-      "improvementNote": "Không ghi nhận thiếu sót cụ thể trong ghi chú rà soát.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.85,
         "TC1b": 0.425,
@@ -1793,52 +1483,15 @@ window.OBE_DATA = {
         "TC6b": 0.255,
         "TC7": 0.425
       },
-      "productTitle": "Website Quán cơm",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Bản phác thảo Wireframe",
-          "clo": "CLO1",
-          "tc": "TC2a",
-          "kind": "info"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Đối chiếu Repo / Mốc phiên bản",
-          "clo": "CLO3",
-          "tc": "TC2b",
-          "kind": "info"
-        },
-        {
-          "label": "Khai báo nguồn tham khảo",
-          "clo": "CLO5",
-          "tc": "TC7",
-          "kind": "info"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": false
     },
     {
       "stt": 28,
-      "mssv": "2071020081",
-      "name": "Nguyễn Đức Hoàng",
-      "givenName": "Hoàng",
+      "mssv": "HIDDEN_022",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 6.5,
       "isZero": false,
@@ -1847,17 +1500,16 @@ window.OBE_DATA = {
       "obeGroup": "Cần củng cố",
       "rawGroup": "Cần củng cố",
       "zeroDetail": "",
-      "pagesUrl": "https://hoangnguyenduc2800-ui.github.io/K20-Porfolio-CNTT20-02/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://docs.google.com/document/d/1FpBtMrLTOjejKzP6QKSmkxJzXBdjo0VQ/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Thương mại · Dịch vụ · Du lịch",
-      "reportSummary": "Website và repo mở được nhưng URL repo và Pages khác tên, phần khai báo AI còn nguyên chỉ dẫn mẫu.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu"
       ],
-      "improvementNote": "Website và repo mở được nhưng URL repo và Pages khác tên, phần khai báo AI còn nguyên chỉ dẫn mẫu.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.65,
         "TC1b": 0.325,
@@ -1872,28 +1524,15 @@ window.OBE_DATA = {
         "TC6b": 0.195,
         "TC7": 0.325
       },
-      "productTitle": "Website Portfolio cá nhân",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 29,
-      "mssv": "2071020085",
-      "name": "Nguyễn Hữu Hoàng",
-      "givenName": "Hoàng",
+      "mssv": "HIDDEN_023",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 0.0,
       "isZero": true,
@@ -1901,16 +1540,15 @@ window.OBE_DATA = {
       "rawStatus": "Không có bài A3",
       "obeGroup": "0 nộp bài",
       "rawGroup": "Không có bài A3 hợp lệ",
-      "zeroDetail": "",
+      "zeroDetail": "Không có bài nộp A3 trong hồ sơ",
       "pagesUrl": "",
       "hasPagesUrl": false,
       "urlStatus": "Chưa có link GitHub Pages hợp lệ trong hồ sơ",
       "docUrl": "",
-      "archiveNote": "",
       "productCategory": "0 nộp bài",
-      "reportSummary": "0 nộp bài — Chưa có sản phẩm và báo cáo A3 hợp lệ.",
+      "reportSummary": "",
       "competencies": [],
-      "improvementNote": "0 nộp bài — Không có báo cáo A3 hợp lệ để đo năng lực qua A3.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.0,
         "TC1b": 0.0,
@@ -1925,7 +1563,7 @@ window.OBE_DATA = {
         "TC6b": 0.0,
         "TC7": 0.0
       },
-      "productTitle": "0 nộp bài (Không có sản phẩm A3 hợp lệ)",
+      "productTitle": "",
       "evidenceBadges": [],
       "hasIssueNote": true
     },
@@ -1946,7 +1584,6 @@ window.OBE_DATA = {
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
       "docUrl": "https://docs.google.com/document/d/1Z4na3n3DVOVk8plDcABzVNzxkU7ASzd_/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
       "productCategory": "Portfolio cá nhân & Hồ sơ năng lực",
       "reportSummary": "Báo cáo portfolio trong ZIP có thiết kế, kiểm thử, nguồn và tài liệu bàn giao.",
       "competencies": [
@@ -2014,9 +1651,9 @@ window.OBE_DATA = {
     },
     {
       "stt": 31,
-      "mssv": "2071020093",
-      "name": "Nguyễn Tiến Hưng",
-      "givenName": "Hưng",
+      "mssv": "HIDDEN_024",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 0.0,
       "isZero": true,
@@ -2024,16 +1661,15 @@ window.OBE_DATA = {
       "rawStatus": "Không có bài A3",
       "obeGroup": "0 nộp bài",
       "rawGroup": "Không có bài A3 hợp lệ",
-      "zeroDetail": "",
+      "zeroDetail": "Chỉ có tệp nén mã nguồn, không nộp báo cáo A3",
       "pagesUrl": "",
       "hasPagesUrl": false,
       "urlStatus": "Chưa có link GitHub Pages hợp lệ trong hồ sơ",
       "docUrl": "",
-      "archiveNote": "",
       "productCategory": "0 nộp bài",
-      "reportSummary": "0 nộp bài — Chưa có sản phẩm và báo cáo A3 hợp lệ.",
+      "reportSummary": "",
       "competencies": [],
-      "improvementNote": "0 nộp bài — Không có báo cáo A3 hợp lệ để đo năng lực qua A3.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.0,
         "TC1b": 0.0,
@@ -2048,15 +1684,15 @@ window.OBE_DATA = {
         "TC6b": 0.0,
         "TC7": 0.0
       },
-      "productTitle": "0 nộp bài (Không có sản phẩm A3 hợp lệ)",
+      "productTitle": "",
       "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 32,
-      "mssv": "2071020102",
-      "name": "Ngọ Minh Khôi",
-      "givenName": "Khôi",
+      "mssv": "HIDDEN_025",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 0.0,
       "isZero": true,
@@ -2064,16 +1700,15 @@ window.OBE_DATA = {
       "rawStatus": "Không có bài A3",
       "obeGroup": "0 nộp bài",
       "rawGroup": "Không có bài A3 hợp lệ",
-      "zeroDetail": "",
+      "zeroDetail": "Chỉ có tệp nén mã nguồn, không nộp báo cáo A3",
       "pagesUrl": "",
       "hasPagesUrl": false,
       "urlStatus": "Chưa có link GitHub Pages hợp lệ trong hồ sơ",
       "docUrl": "",
-      "archiveNote": "",
       "productCategory": "0 nộp bài",
-      "reportSummary": "0 nộp bài — Chưa có sản phẩm và báo cáo A3 hợp lệ.",
+      "reportSummary": "",
       "competencies": [],
-      "improvementNote": "0 nộp bài — Không có báo cáo A3 hợp lệ để đo năng lực qua A3.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.0,
         "TC1b": 0.0,
@@ -2088,15 +1723,15 @@ window.OBE_DATA = {
         "TC6b": 0.0,
         "TC7": 0.0
       },
-      "productTitle": "0 nộp bài (Không có sản phẩm A3 hợp lệ)",
+      "productTitle": "",
       "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 33,
-      "mssv": "2071020103",
-      "name": "Hoàng Minh Khôi",
-      "givenName": "Khôi",
+      "mssv": "HIDDEN_026",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 0.0,
       "isZero": true,
@@ -2104,16 +1739,15 @@ window.OBE_DATA = {
       "rawStatus": "Không có bài A3",
       "obeGroup": "0 nộp bài",
       "rawGroup": "Không có bài A3 hợp lệ",
-      "zeroDetail": "",
+      "zeroDetail": "Không có bài nộp A3 trong hồ sơ",
       "pagesUrl": "",
       "hasPagesUrl": false,
       "urlStatus": "Chưa có link GitHub Pages hợp lệ trong hồ sơ",
       "docUrl": "",
-      "archiveNote": "",
       "productCategory": "0 nộp bài",
-      "reportSummary": "0 nộp bài — Chưa có sản phẩm và báo cáo A3 hợp lệ.",
+      "reportSummary": "",
       "competencies": [],
-      "improvementNote": "0 nộp bài — Không có báo cáo A3 hợp lệ để đo năng lực qua A3.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.0,
         "TC1b": 0.0,
@@ -2128,15 +1762,15 @@ window.OBE_DATA = {
         "TC6b": 0.0,
         "TC7": 0.0
       },
-      "productTitle": "0 nộp bài (Không có sản phẩm A3 hợp lệ)",
+      "productTitle": "",
       "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 34,
-      "mssv": "2071020107",
-      "name": "Đỗ Trung Kiên",
-      "givenName": "Kiên",
+      "mssv": "HIDDEN_027",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 9.5,
       "isZero": false,
@@ -2145,19 +1779,18 @@ window.OBE_DATA = {
       "obeGroup": "Đạt tốt",
       "rawGroup": "Đạt tốt",
       "zeroDetail": "",
-      "pagesUrl": "https://poscherclassic.github.io/BTL_Trang_QL_Thoi_Gian_Trung_Kien/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://docs.google.com/document/d/1NcM0KwI8Evq4s6WldEH6hlxPQygWBnjt/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Tổ chức · Giáo dục · Chuyên đề",
-      "reportSummary": "Báo cáo quản lý thời gian trong ZIP có wireframe và tài liệu; kiểm thử còn gọn.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "có phác thảo giao diện",
         "có nội dung kiểm thử"
       ],
-      "improvementNote": "Báo cáo quản lý thời gian trong ZIP có wireframe và tài liệu; kiểm thử còn gọn.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.95,
         "TC1b": 0.475,
@@ -2172,40 +1805,15 @@ window.OBE_DATA = {
         "TC6b": 0.285,
         "TC7": 0.475
       },
-      "productTitle": "Website Ứng dụng Quản lý thời gian",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Bản phác thảo Wireframe",
-          "clo": "CLO1",
-          "tc": "TC2a",
-          "kind": "info"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 35,
-      "mssv": "2071020115",
-      "name": "Lưu Duy Lân",
-      "givenName": "Lân",
+      "mssv": "HIDDEN_028",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 0.0,
       "isZero": true,
@@ -2213,16 +1821,15 @@ window.OBE_DATA = {
       "rawStatus": "Không có bài A3",
       "obeGroup": "0 nộp bài",
       "rawGroup": "Không có bài A3 hợp lệ",
-      "zeroDetail": "",
+      "zeroDetail": "Không có bài nộp A3 trong hồ sơ",
       "pagesUrl": "",
       "hasPagesUrl": false,
       "urlStatus": "Chưa có link GitHub Pages hợp lệ trong hồ sơ",
       "docUrl": "",
-      "archiveNote": "",
       "productCategory": "0 nộp bài",
-      "reportSummary": "0 nộp bài — Chưa có sản phẩm và báo cáo A3 hợp lệ.",
+      "reportSummary": "",
       "competencies": [],
-      "improvementNote": "0 nộp bài — Không có báo cáo A3 hợp lệ để đo năng lực qua A3.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.0,
         "TC1b": 0.0,
@@ -2237,15 +1844,15 @@ window.OBE_DATA = {
         "TC6b": 0.0,
         "TC7": 0.0
       },
-      "productTitle": "0 nộp bài (Không có sản phẩm A3 hợp lệ)",
+      "productTitle": "",
       "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 36,
-      "mssv": "2071020119",
-      "name": "Nguyễn Xuân Lộc",
-      "givenName": "Lộc",
+      "mssv": "HIDDEN_029",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 0.0,
       "isZero": true,
@@ -2253,16 +1860,15 @@ window.OBE_DATA = {
       "rawStatus": "Không có bài A3",
       "obeGroup": "0 nộp bài",
       "rawGroup": "Không có bài A3 hợp lệ",
-      "zeroDetail": "",
+      "zeroDetail": "Chỉ có tệp nén mã nguồn, không nộp báo cáo A3",
       "pagesUrl": "",
       "hasPagesUrl": false,
       "urlStatus": "Chưa có link GitHub Pages hợp lệ trong hồ sơ",
       "docUrl": "",
-      "archiveNote": "",
       "productCategory": "0 nộp bài",
-      "reportSummary": "0 nộp bài — Chưa có sản phẩm và báo cáo A3 hợp lệ.",
+      "reportSummary": "",
       "competencies": [],
-      "improvementNote": "0 nộp bài — Không có báo cáo A3 hợp lệ để đo năng lực qua A3.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.0,
         "TC1b": 0.0,
@@ -2277,15 +1883,15 @@ window.OBE_DATA = {
         "TC6b": 0.0,
         "TC7": 0.0
       },
-      "productTitle": "0 nộp bài (Không có sản phẩm A3 hợp lệ)",
+      "productTitle": "",
       "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 37,
-      "mssv": "2071020127",
-      "name": "Hà Vũ Mạnh",
-      "givenName": "Mạnh",
+      "mssv": "HIDDEN_030",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 8.5,
       "isZero": false,
@@ -2294,19 +1900,18 @@ window.OBE_DATA = {
       "obeGroup": "Đạt tốt",
       "rawGroup": "Đạt tốt",
       "zeroDetail": "",
-      "pagesUrl": "https://havumanh01062008-blip.github.io/thietkeweb-Ha-Vu-Manh/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://drive.google.com/file/d/1bcjimGUH-HpdzJQ55bHssIarKIAGReNk/view?usp=drivesdk",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Tổ chức · Giáo dục · Chuyên đề",
-      "reportSummary": "Báo cáo CLB bóng chuyền có kiểm thử và nguồn nhưng còn ô mẫu chưa điền.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "có nội dung kiểm thử",
         "có ghi nguồn"
       ],
-      "improvementNote": "Báo cáo CLB bóng chuyền có kiểm thử và nguồn nhưng còn ô mẫu chưa điền.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.85,
         "TC1b": 0.425,
@@ -2321,40 +1926,15 @@ window.OBE_DATA = {
         "TC6b": 0.255,
         "TC7": 0.425
       },
-      "productTitle": "Website CLB Bóng chuyền",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Khai báo nguồn tham khảo",
-          "clo": "CLO5",
-          "tc": "TC7",
-          "kind": "info"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 38,
-      "mssv": "2071020129",
-      "name": "Phạm Bình Minh",
-      "givenName": "Minh",
+      "mssv": "HIDDEN_031",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 8.5,
       "isZero": false,
@@ -2363,17 +1943,16 @@ window.OBE_DATA = {
       "obeGroup": "Đạt tốt",
       "rawGroup": "Đạt tốt",
       "zeroDetail": "",
-      "pagesUrl": "https://pm247208-lgtm.github.io/the-universe/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://docs.google.com/document/d/1Xdk_Q_bGIUlWiR2NvVOELPgwAov10T-N/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Chuyên đề & Ứng dụng tĩnh",
-      "reportSummary": "THE UNIVERSE hoạt động; báo cáo còn nguyên mục tự nhắc điền thông tin và thiếu ảnh Console để kiểm chứng.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu"
       ],
-      "improvementNote": "THE UNIVERSE hoạt động; báo cáo còn nguyên mục tự nhắc điền thông tin và thiếu ảnh Console để kiểm chứng.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.85,
         "TC1b": 0.425,
@@ -2388,28 +1967,15 @@ window.OBE_DATA = {
         "TC6b": 0.255,
         "TC7": 0.425
       },
-      "productTitle": "Website Khám phá Vũ trụ (The Universe)",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 39,
-      "mssv": "2071020130",
-      "name": "Cao Bùi Tiến Minh",
-      "givenName": "Minh",
+      "mssv": "HIDDEN_032",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 6.5,
       "isZero": false,
@@ -2418,17 +1984,16 @@ window.OBE_DATA = {
       "obeGroup": "Cần củng cố",
       "rawGroup": "Cần củng cố",
       "zeroDetail": "",
-      "pagesUrl": "https://tienminhbuicao201-creator.github.io/minhcaok20-02/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được; URL trong DOCX gõ sai",
-      "docUrl": "https://docs.google.com/document/d/1GNDw2orFn5ZTopo_nn5uYUZee2kixihH/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Chuyên đề & Ứng dụng tĩnh",
-      "reportSummary": "Báo cáo rất ít ảnh và có tên sinh viên khác; URL Pages gõ sai trong DOCX nhưng đã khôi phục được trang hoạt động.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu"
       ],
-      "improvementNote": "Báo cáo rất ít ảnh và có tên sinh viên khác; URL Pages gõ sai trong DOCX nhưng đã khôi phục được trang hoạt động.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.65,
         "TC1b": 0.325,
@@ -2443,28 +2008,15 @@ window.OBE_DATA = {
         "TC6b": 0.195,
         "TC7": 0.325
       },
-      "productTitle": "Website Bài tập lớn cá nhân",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 40,
-      "mssv": "2071020134",
-      "name": "Nguyễn Xuân Minh",
-      "givenName": "Minh",
+      "mssv": "HIDDEN_033",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 9.5,
       "isZero": false,
@@ -2473,18 +2025,17 @@ window.OBE_DATA = {
       "obeGroup": "Đạt tốt",
       "rawGroup": "Đạt tốt",
       "zeroDetail": "",
-      "pagesUrl": "https://thebestaov04-glitch.github.io/Web-wiki-Delta-Force/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://docs.google.com/document/d/1AvblqzTgFXKnLahCvyOJx27FWaudd5YH/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Tổ chức · Giáo dục · Chuyên đề",
-      "reportSummary": "Website Delta Force chạy và khớp repo; báo cáo có ảnh và tài liệu, kiểm thử trình duyệt còn hạn chế.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "có nội dung kiểm thử"
       ],
-      "improvementNote": "Website Delta Force chạy và khớp repo; báo cáo có ảnh và tài liệu, kiểm thử trình duyệt còn hạn chế.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.95,
         "TC1b": 0.475,
@@ -2499,34 +2050,15 @@ window.OBE_DATA = {
         "TC6b": 0.285,
         "TC7": 0.475
       },
-      "productTitle": "Website Wiki Game Delta Force",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 41,
-      "mssv": "2071020139",
-      "name": "Nguyễn Bá Nhật Nam",
-      "givenName": "Nam",
+      "mssv": "HIDDEN_034",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 7.0,
       "isZero": false,
@@ -2535,19 +2067,18 @@ window.OBE_DATA = {
       "obeGroup": "Cần củng cố",
       "rawGroup": "Cần củng cố",
       "zeroDetail": "",
-      "pagesUrl": "https://nhatnam-5.github.io/BaiTapLon_K20-02_Ki1/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://drive.google.com/file/d/1sdjZb5T7ng_43FBpyF8uNB1vaDbOirRF/view?usp=drivesdk",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Tổ chức · Giáo dục · Chuyên đề",
-      "reportSummary": "PDF 7 trang có yêu cầu và tài liệu; phần thiết kế và kiểm thử còn gọn.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "trình bày quá trình thiết kế",
         "có nội dung kiểm thử"
       ],
-      "improvementNote": "PDF 7 trang có yêu cầu và tài liệu; phần thiết kế và kiểm thử còn gọn.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.7,
         "TC1b": 0.35,
@@ -2562,40 +2093,15 @@ window.OBE_DATA = {
         "TC6b": 0.21,
         "TC7": 0.35
       },
-      "productTitle": "Website Bài tập lớn Học kỳ 1",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Quy trình thiết kế giao diện",
-          "clo": "CLO1·CLO2",
-          "tc": "TC1a·1b",
-          "kind": "info"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 42,
-      "mssv": "2071020142",
-      "name": "Phạm Bảo Ngọc",
-      "givenName": "Ngọc",
+      "mssv": "HIDDEN_035",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 0.0,
       "isZero": true,
@@ -2603,16 +2109,15 @@ window.OBE_DATA = {
       "rawStatus": "Không có bài A3",
       "obeGroup": "0 nộp bài",
       "rawGroup": "Không có bài A3 hợp lệ",
-      "zeroDetail": "",
+      "zeroDetail": "Chỉ có tệp nén mã nguồn, không nộp báo cáo A3",
       "pagesUrl": "",
       "hasPagesUrl": false,
       "urlStatus": "Chưa có link GitHub Pages hợp lệ trong hồ sơ",
       "docUrl": "",
-      "archiveNote": "",
       "productCategory": "0 nộp bài",
-      "reportSummary": "0 nộp bài — Chưa có sản phẩm và báo cáo A3 hợp lệ.",
+      "reportSummary": "",
       "competencies": [],
-      "improvementNote": "0 nộp bài — Không có báo cáo A3 hợp lệ để đo năng lực qua A3.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.0,
         "TC1b": 0.0,
@@ -2627,15 +2132,15 @@ window.OBE_DATA = {
         "TC6b": 0.0,
         "TC7": 0.0
       },
-      "productTitle": "0 nộp bài (Không có sản phẩm A3 hợp lệ)",
+      "productTitle": "",
       "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 43,
-      "mssv": "2071020144",
-      "name": "Nguyễn Văn Nguyên",
-      "givenName": "Nguyên",
+      "mssv": "HIDDEN_036",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 0.0,
       "isZero": true,
@@ -2643,16 +2148,15 @@ window.OBE_DATA = {
       "rawStatus": "Không có bài A3",
       "obeGroup": "0 nộp bài",
       "rawGroup": "Không có bài A3 hợp lệ",
-      "zeroDetail": "",
+      "zeroDetail": "Không có bài nộp A3 trong hồ sơ",
       "pagesUrl": "",
       "hasPagesUrl": false,
       "urlStatus": "Chưa có link GitHub Pages hợp lệ trong hồ sơ",
       "docUrl": "",
-      "archiveNote": "",
       "productCategory": "0 nộp bài",
-      "reportSummary": "0 nộp bài — Chưa có sản phẩm và báo cáo A3 hợp lệ.",
+      "reportSummary": "",
       "competencies": [],
-      "improvementNote": "0 nộp bài — Không có báo cáo A3 hợp lệ để đo năng lực qua A3.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.0,
         "TC1b": 0.0,
@@ -2667,15 +2171,15 @@ window.OBE_DATA = {
         "TC6b": 0.0,
         "TC7": 0.0
       },
-      "productTitle": "0 nộp bài (Không có sản phẩm A3 hợp lệ)",
+      "productTitle": "",
       "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 44,
-      "mssv": "2071020145",
-      "name": "Vũ Đình Nguyên",
-      "givenName": "Nguyên",
+      "mssv": "HIDDEN_037",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 0.0,
       "isZero": true,
@@ -2683,16 +2187,15 @@ window.OBE_DATA = {
       "rawStatus": "Không có bài A3",
       "obeGroup": "0 nộp bài",
       "rawGroup": "Không có bài A3 hợp lệ",
-      "zeroDetail": "",
+      "zeroDetail": "Chỉ có tệp nén mã nguồn, không nộp báo cáo A3",
       "pagesUrl": "",
       "hasPagesUrl": false,
       "urlStatus": "Chưa có link GitHub Pages hợp lệ trong hồ sơ",
       "docUrl": "",
-      "archiveNote": "",
       "productCategory": "0 nộp bài",
-      "reportSummary": "0 nộp bài — Chưa có sản phẩm và báo cáo A3 hợp lệ.",
+      "reportSummary": "",
       "competencies": [],
-      "improvementNote": "0 nộp bài — Không có báo cáo A3 hợp lệ để đo năng lực qua A3.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.0,
         "TC1b": 0.0,
@@ -2707,7 +2210,7 @@ window.OBE_DATA = {
         "TC6b": 0.0,
         "TC7": 0.0
       },
-      "productTitle": "0 nộp bài (Không có sản phẩm A3 hợp lệ)",
+      "productTitle": "",
       "evidenceBadges": [],
       "hasIssueNote": true
     },
@@ -2728,7 +2231,6 @@ window.OBE_DATA = {
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
       "docUrl": "https://drive.google.com/file/d/1jMxINO-oKpN0nsgD5W4b69AArOKzaKav/view?usp=drivesdk",
-      "archiveNote": "",
       "productCategory": "Portfolio cá nhân & Hồ sơ năng lực",
       "reportSummary": "PDF 12 trang có wireframe, kiểm thử và nguồn; một số URL trình bày chưa thống nhất.",
       "competencies": [
@@ -2789,9 +2291,9 @@ window.OBE_DATA = {
     },
     {
       "stt": 46,
-      "mssv": "2071020159",
-      "name": "Cù Diệp Minh Quang",
-      "givenName": "Quang",
+      "mssv": "HIDDEN_038",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 0.0,
       "isZero": true,
@@ -2799,16 +2301,15 @@ window.OBE_DATA = {
       "rawStatus": "Không có bài A3",
       "obeGroup": "0 nộp bài",
       "rawGroup": "Không có bài A3 hợp lệ",
-      "zeroDetail": "",
+      "zeroDetail": "Không có bài nộp A3 trong hồ sơ",
       "pagesUrl": "",
       "hasPagesUrl": false,
       "urlStatus": "Chưa có link GitHub Pages hợp lệ trong hồ sơ",
       "docUrl": "",
-      "archiveNote": "",
       "productCategory": "0 nộp bài",
-      "reportSummary": "0 nộp bài — Chưa có sản phẩm và báo cáo A3 hợp lệ.",
+      "reportSummary": "",
       "competencies": [],
-      "improvementNote": "0 nộp bài — Không có báo cáo A3 hợp lệ để đo năng lực qua A3.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.0,
         "TC1b": 0.0,
@@ -2823,7 +2324,7 @@ window.OBE_DATA = {
         "TC6b": 0.0,
         "TC7": 0.0
       },
-      "productTitle": "0 nộp bài (Không có sản phẩm A3 hợp lệ)",
+      "productTitle": "",
       "evidenceBadges": [],
       "hasIssueNote": true
     },
@@ -2844,7 +2345,6 @@ window.OBE_DATA = {
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
       "docUrl": "https://drive.google.com/file/d/1FrZ9M70wcl9RG-sI-xrRj4AIzZhxzHv0/view?usp=drivesdk",
-      "archiveNote": "",
       "productCategory": "Website Tổ chức · Giáo dục · Chuyên đề",
       "reportSummary": "Báo cáo Qtech trong ZIP có yêu cầu, wireframe, kiểm thử và tài liệu.",
       "competencies": [
@@ -2898,9 +2398,9 @@ window.OBE_DATA = {
     },
     {
       "stt": 48,
-      "mssv": "2071020169",
-      "name": "Tống Xuân Thành",
-      "givenName": "Thành",
+      "mssv": "HIDDEN_039",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 8.0,
       "isZero": false,
@@ -2909,18 +2409,17 @@ window.OBE_DATA = {
       "obeGroup": "Đạt khá",
       "rawGroup": "Đạt khá",
       "zeroDetail": "",
-      "pagesUrl": "https://thanhtong-255.github.io/web-model-kit/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://docs.google.com/document/d/1mCDiJNdO4s6YztkgwvcULO3Pe_Jstvt-/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Chuyên đề & Ứng dụng tĩnh",
-      "reportSummary": "Website mở được; báo cáo còn nhiều ô mẫu chưa điền, thiếu wireframe và minh chứng kiểm thử cụ thể.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "có nội dung kiểm thử"
       ],
-      "improvementNote": "Website mở được; báo cáo còn nhiều ô mẫu chưa điền, thiếu wireframe và minh chứng kiểm thử cụ thể.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.8,
         "TC1b": 0.4,
@@ -2935,34 +2434,15 @@ window.OBE_DATA = {
         "TC6b": 0.24,
         "TC7": 0.4
       },
-      "productTitle": "Website Mô hình lắp ráp (Web Model Kit)",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 49,
-      "mssv": "2071020170",
-      "name": "Nguyễn Văn Thế",
-      "givenName": "Thế",
+      "mssv": "HIDDEN_040",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 9.0,
       "isZero": false,
@@ -2971,13 +2451,12 @@ window.OBE_DATA = {
       "obeGroup": "Đạt tốt",
       "rawGroup": "Đạt tốt",
       "zeroDetail": "",
-      "pagesUrl": "https://coii22.github.io/Bai-cuoi-ki/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://drive.google.com/file/d/1auVOaKwmjCXdppsA4q2EJa9XZ8M0HveP/view?usp=drivesdk",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Portfolio cá nhân & Hồ sơ năng lực",
-      "reportSummary": "Portfolio có yêu cầu, wireframe, kiểm thử, nguồn và mốc commit.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "có phác thảo giao diện",
@@ -2985,7 +2464,7 @@ window.OBE_DATA = {
         "có mốc phiên bản",
         "có ghi nguồn"
       ],
-      "improvementNote": "Không ghi nhận thiếu sót cụ thể trong ghi chú rà soát.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.9,
         "TC1b": 0.45,
@@ -3000,52 +2479,15 @@ window.OBE_DATA = {
         "TC6b": 0.27,
         "TC7": 0.45
       },
-      "productTitle": "Website Portfolio cá nhân",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Bản phác thảo Wireframe",
-          "clo": "CLO1",
-          "tc": "TC2a",
-          "kind": "info"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Đối chiếu Repo / Mốc phiên bản",
-          "clo": "CLO3",
-          "tc": "TC2b",
-          "kind": "info"
-        },
-        {
-          "label": "Khai báo nguồn tham khảo",
-          "clo": "CLO5",
-          "tc": "TC7",
-          "kind": "info"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": false
     },
     {
       "stt": 50,
-      "mssv": "2071020174",
-      "name": "Vũ Văn Thuận",
-      "givenName": "Thuận",
+      "mssv": "HIDDEN_041",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 9.0,
       "isZero": false,
@@ -3054,19 +2496,18 @@ window.OBE_DATA = {
       "obeGroup": "Đạt tốt",
       "rawGroup": "Đạt tốt",
       "zeroDetail": "",
-      "pagesUrl": "https://vuvanthuan952008-dotcom.github.io/B-i-T-p-L-n-2222/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://docs.google.com/document/d/13tKLp-q8bzag2odNRiYajU7iwZQqfHJZ/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Chuyên đề & Ứng dụng tĩnh",
-      "reportSummary": "Báo cáo trong ZIP có wireframe, kiểm thử và README; phần đánh giá còn gọn.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "có phác thảo giao diện",
         "có nội dung kiểm thử"
       ],
-      "improvementNote": "Báo cáo trong ZIP có wireframe, kiểm thử và README; phần đánh giá còn gọn.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.9,
         "TC1b": 0.45,
@@ -3081,40 +2522,15 @@ window.OBE_DATA = {
         "TC6b": 0.27,
         "TC7": 0.45
       },
-      "productTitle": "Website Đồ án tĩnh cuối kỳ",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Bản phác thảo Wireframe",
-          "clo": "CLO1",
-          "tc": "TC2a",
-          "kind": "info"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 51,
-      "mssv": "2071020177",
-      "name": "Mai Xuân Toàn",
-      "givenName": "Toàn",
+      "mssv": "HIDDEN_042",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 9.5,
       "isZero": false,
@@ -3123,18 +2539,17 @@ window.OBE_DATA = {
       "obeGroup": "Đạt tốt",
       "rawGroup": "Đạt tốt",
       "zeroDetail": "",
-      "pagesUrl": "https://chickenwuw-star.github.io/K20_CNTT_BaiCuoiKy/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://docs.google.com/document/d/1gqrrg5si_1xWSqJqCrLp2UFMGguAR2xF/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Portfolio cá nhân & Hồ sơ năng lực",
-      "reportSummary": "Portfolio hoạt động, có nhiều mục dự án và tài liệu bàn giao; minh chứng đánh giá trước/sau ở mức vừa.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "có tài liệu bàn giao"
       ],
-      "improvementNote": "Không ghi nhận thiếu sót cụ thể trong ghi chú rà soát.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.95,
         "TC1b": 0.475,
@@ -3149,34 +2564,15 @@ window.OBE_DATA = {
         "TC6b": 0.285,
         "TC7": 0.475
       },
-      "productTitle": "Website Portfolio dự án cá nhân",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Hồ sơ bàn giao triển khai",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "info"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": false
     },
     {
       "stt": 52,
-      "mssv": "2071020180",
-      "name": "Vi Thị Thu Trang",
-      "givenName": "Trang",
+      "mssv": "HIDDEN_043",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 9.0,
       "isZero": false,
@@ -3185,17 +2581,16 @@ window.OBE_DATA = {
       "obeGroup": "Đạt tốt",
       "rawGroup": "Đạt tốt",
       "zeroDetail": "",
-      "pagesUrl": "https://trang-251.github.io/BaiA3/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://drive.google.com/file/d/1rZh2CoRhtLJFoPyIK12JN1ezuSaN0afk/view?usp=drivesdk",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Chuyên đề & Ứng dụng tĩnh",
-      "reportSummary": "Báo cáo thư viện có nhiều minh chứng nhưng còn ô mẫu [Điền] trong bản chốt.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu"
       ],
-      "improvementNote": "Báo cáo thư viện có nhiều minh chứng nhưng còn ô mẫu [Điền] trong bản chốt.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.9,
         "TC1b": 0.45,
@@ -3210,28 +2605,15 @@ window.OBE_DATA = {
         "TC6b": 0.27,
         "TC7": 0.45
       },
-      "productTitle": "Website Quản lý / Giới thiệu Thư viện",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 53,
-      "mssv": "2071020183",
-      "name": "Trịnh Việt Trung",
-      "givenName": "Trung",
+      "mssv": "HIDDEN_044",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 5.5,
       "isZero": false,
@@ -3240,19 +2622,18 @@ window.OBE_DATA = {
       "obeGroup": "Cần củng cố",
       "rawGroup": "Cần củng cố",
       "zeroDetail": "",
-      "pagesUrl": "https://cryintvt.github.io/bao-cao-bai-tap-lon/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://docs.google.com/document/d/1rqRb20hhnuQYs1PUxrID4-3Vox4em5lX/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Chuyên đề & Ứng dụng tĩnh",
-      "reportSummary": "Website công khai hoạt động nhưng DOCX gần như còn mẫu trống, thiếu thiết kế, kiểm thử và bàn giao.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "có nội dung kiểm thử",
         "có tài liệu bàn giao"
       ],
-      "improvementNote": "Website công khai hoạt động nhưng DOCX gần như còn mẫu trống, thiếu thiết kế, kiểm thử và bàn giao.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.55,
         "TC1b": 0.275,
@@ -3267,40 +2648,15 @@ window.OBE_DATA = {
         "TC6b": 0.165,
         "TC7": 0.275
       },
-      "productTitle": "Website Đồ án cuối kỳ",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Hồ sơ bàn giao triển khai",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "info"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 54,
-      "mssv": "2071020194",
-      "name": "Hoàng Xuân Tùng",
-      "givenName": "Tùng",
+      "mssv": "HIDDEN_045",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 0.0,
       "isZero": true,
@@ -3308,16 +2664,15 @@ window.OBE_DATA = {
       "rawStatus": "Không có bài A3",
       "obeGroup": "0 nộp bài",
       "rawGroup": "Không có bài A3 hợp lệ",
-      "zeroDetail": "",
+      "zeroDetail": "Chỉ có tệp nén mã nguồn, không nộp báo cáo A3",
       "pagesUrl": "",
       "hasPagesUrl": false,
       "urlStatus": "Chưa có link GitHub Pages hợp lệ trong hồ sơ",
       "docUrl": "",
-      "archiveNote": "",
       "productCategory": "0 nộp bài",
-      "reportSummary": "0 nộp bài — Chưa có sản phẩm và báo cáo A3 hợp lệ.",
+      "reportSummary": "",
       "competencies": [],
-      "improvementNote": "0 nộp bài — Không có báo cáo A3 hợp lệ để đo năng lực qua A3.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.0,
         "TC1b": 0.0,
@@ -3332,15 +2687,15 @@ window.OBE_DATA = {
         "TC6b": 0.0,
         "TC7": 0.0
       },
-      "productTitle": "0 nộp bài (Không có sản phẩm A3 hợp lệ)",
+      "productTitle": "",
       "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 55,
-      "mssv": "2071020208",
-      "name": "Lê Danh Minh",
-      "givenName": "Minh",
+      "mssv": "HIDDEN_046",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 0.0,
       "isZero": true,
@@ -3348,16 +2703,15 @@ window.OBE_DATA = {
       "rawStatus": "Không có bài A3",
       "obeGroup": "0 nộp bài",
       "rawGroup": "Không có bài A3 hợp lệ",
-      "zeroDetail": "",
+      "zeroDetail": "Không có bài nộp A3 trong hồ sơ",
       "pagesUrl": "",
       "hasPagesUrl": false,
       "urlStatus": "Chưa có link GitHub Pages hợp lệ trong hồ sơ",
       "docUrl": "",
-      "archiveNote": "",
       "productCategory": "0 nộp bài",
-      "reportSummary": "0 nộp bài — Chưa có sản phẩm và báo cáo A3 hợp lệ.",
+      "reportSummary": "",
       "competencies": [],
-      "improvementNote": "0 nộp bài — Không có báo cáo A3 hợp lệ để đo năng lực qua A3.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.0,
         "TC1b": 0.0,
@@ -3372,15 +2726,15 @@ window.OBE_DATA = {
         "TC6b": 0.0,
         "TC7": 0.0
       },
-      "productTitle": "0 nộp bài (Không có sản phẩm A3 hợp lệ)",
+      "productTitle": "",
       "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 56,
-      "mssv": "2071020211",
-      "name": "Nguyễn Trí Đức",
-      "givenName": "Đức",
+      "mssv": "HIDDEN_047",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 0.0,
       "isZero": true,
@@ -3388,16 +2742,15 @@ window.OBE_DATA = {
       "rawStatus": "Không có bài A3",
       "obeGroup": "0 nộp bài",
       "rawGroup": "Không có bài A3 hợp lệ",
-      "zeroDetail": "",
+      "zeroDetail": "Không có bài nộp A3 trong hồ sơ",
       "pagesUrl": "",
       "hasPagesUrl": false,
       "urlStatus": "Chưa có link GitHub Pages hợp lệ trong hồ sơ",
       "docUrl": "",
-      "archiveNote": "",
       "productCategory": "0 nộp bài",
-      "reportSummary": "0 nộp bài — Chưa có sản phẩm và báo cáo A3 hợp lệ.",
+      "reportSummary": "",
       "competencies": [],
-      "improvementNote": "0 nộp bài — Không có báo cáo A3 hợp lệ để đo năng lực qua A3.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.0,
         "TC1b": 0.0,
@@ -3412,15 +2765,15 @@ window.OBE_DATA = {
         "TC6b": 0.0,
         "TC7": 0.0
       },
-      "productTitle": "0 nộp bài (Không có sản phẩm A3 hợp lệ)",
+      "productTitle": "",
       "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 57,
-      "mssv": "2071020215",
-      "name": "Nguyễn Bá Long",
-      "givenName": "Long",
+      "mssv": "HIDDEN_048",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 8.5,
       "isZero": false,
@@ -3429,20 +2782,19 @@ window.OBE_DATA = {
       "obeGroup": "Đạt tốt",
       "rawGroup": "Đạt tốt",
       "zeroDetail": "",
-      "pagesUrl": "https://longuyen78.github.io/thietkewebsitebanquanao/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://drive.google.com/file/d/1CXvSWT44AjrdZvjSXvX9GaYY5Fbx52dM/view?usp=drivesdk",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Tổ chức · Giáo dục · Chuyên đề",
-      "reportSummary": "Báo cáo long2hand có yêu cầu, kiểm thử, mốc commit và tài liệu bàn giao.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "có nội dung kiểm thử",
         "có mốc phiên bản",
         "có tài liệu bàn giao"
       ],
-      "improvementNote": "Không ghi nhận thiếu sót cụ thể trong ghi chú rà soát.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.85,
         "TC1b": 0.425,
@@ -3457,46 +2809,15 @@ window.OBE_DATA = {
         "TC6b": 0.255,
         "TC7": 0.425
       },
-      "productTitle": "Website Thời trang 2hand (long2hand)",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Đối chiếu Repo / Mốc phiên bản",
-          "clo": "CLO3",
-          "tc": "TC2b",
-          "kind": "info"
-        },
-        {
-          "label": "Hồ sơ bàn giao triển khai",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "info"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": false
     },
     {
       "stt": 58,
-      "mssv": "2071020217",
-      "name": "Nguyễn Bá Trường",
-      "givenName": "Trường",
+      "mssv": "HIDDEN_049",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 9.0,
       "isZero": false,
@@ -3505,19 +2826,18 @@ window.OBE_DATA = {
       "obeGroup": "Đạt tốt",
       "rawGroup": "Đạt tốt",
       "zeroDetail": "",
-      "pagesUrl": "https://truongco0777.github.io/BookingHomestayBTLthietkeweb/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://drive.google.com/file/d/138LSOK739rttOT6kZv4USzJTdETQNlgL/view?usp=drivesdk",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Thương mại · Dịch vụ · Du lịch",
-      "reportSummary": "Báo cáo homestay có mục tiêu, thiết kế responsive và bảng thử; sản phẩm cần thầy chấm riêng.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "trình bày quá trình thiết kế",
         "có minh chứng giao diện responsive"
       ],
-      "improvementNote": "Không ghi nhận thiếu sót cụ thể trong ghi chú rà soát.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.9,
         "TC1b": 0.45,
@@ -3532,40 +2852,15 @@ window.OBE_DATA = {
         "TC6b": 0.27,
         "TC7": 0.45
       },
-      "productTitle": "Website Đặt phòng Homestay",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Quy trình thiết kế giao diện",
-          "clo": "CLO1·CLO2",
-          "tc": "TC1a·1b",
-          "kind": "info"
-        },
-        {
-          "label": "Minh chứng Responsive",
-          "clo": "CLO1·CLO4",
-          "tc": "TC2a·3a",
-          "kind": "good"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": false
     },
     {
       "stt": 59,
-      "mssv": "2071020218",
-      "name": "Ngân Quốc Anh",
-      "givenName": "Anh",
+      "mssv": "HIDDEN_050",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 8.5,
       "isZero": false,
@@ -3574,18 +2869,17 @@ window.OBE_DATA = {
       "obeGroup": "Đạt tốt",
       "rawGroup": "Đạt tốt",
       "zeroDetail": "",
-      "pagesUrl": "https://nganquocanh231.github.io/website_baitaplon_ky1/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://drive.google.com/file/d/1SQ11zooKL07HqzS-V3ec3Gs3YrOAA0it/view?usp=drivesdk",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Tổ chức · Giáo dục · Chuyên đề",
-      "reportSummary": "Báo cáo website đồ thể thao có đủ khung nhưng còn nhiều ô [Điền] và ít kiểm thử.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "có nội dung kiểm thử"
       ],
-      "improvementNote": "Báo cáo website đồ thể thao có đủ khung nhưng còn nhiều ô [Điền] và ít kiểm thử.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.85,
         "TC1b": 0.425,
@@ -3600,34 +2894,15 @@ window.OBE_DATA = {
         "TC6b": 0.255,
         "TC7": 0.425
       },
-      "productTitle": "Website Cửa hàng Đồ thể thao",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 60,
-      "mssv": "2071020222",
-      "name": "Đỗ Thọ Chiến",
-      "givenName": "Chiến",
+      "mssv": "HIDDEN_051",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 0.0,
       "isZero": true,
@@ -3635,16 +2910,15 @@ window.OBE_DATA = {
       "rawStatus": "Không có bài A3 hợp lệ",
       "obeGroup": "0 nộp bài",
       "rawGroup": "Không có bài A3 hợp lệ",
-      "zeroDetail": "",
+      "zeroDetail": "Nộp nhầm môn / thiếu báo cáo tổng hợp A3",
       "pagesUrl": "",
       "hasPagesUrl": false,
       "urlStatus": "Chưa có link GitHub Pages hợp lệ trong hồ sơ",
       "docUrl": "",
-      "archiveNote": "",
       "productCategory": "0 nộp bài",
-      "reportSummary": "0 nộp bài — Chưa có sản phẩm và báo cáo A3 hợp lệ.",
+      "reportSummary": "",
       "competencies": [],
-      "improvementNote": "0 nộp bài — Không có báo cáo A3 hợp lệ để đo năng lực qua A3.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.0,
         "TC1b": 0.0,
@@ -3659,15 +2933,15 @@ window.OBE_DATA = {
         "TC6b": 0.0,
         "TC7": 0.0
       },
-      "productTitle": "0 nộp bài (Không có sản phẩm A3 hợp lệ)",
+      "productTitle": "",
       "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 61,
-      "mssv": "2071060011",
-      "name": "Trần Trung Kiên",
-      "givenName": "Kiên",
+      "mssv": "HIDDEN_052",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 8.0,
       "isZero": false,
@@ -3676,18 +2950,17 @@ window.OBE_DATA = {
       "obeGroup": "Đạt khá",
       "rawGroup": "Đạt khá",
       "zeroDetail": "",
-      "pagesUrl": "https://kiendzww.github.io/K20_Portfolio_CNTT20_02/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://docs.google.com/document/d/1mel80_jN4cobAX_bOXY_7_CXQRE61tWs/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Portfolio cá nhân & Hồ sơ năng lực",
-      "reportSummary": "Portfolio hoạt động; báo cáo có kiểm thử và giới hạn, URL repo trong DOCX dính chữ nên phải tra cứu lại.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "có nội dung kiểm thử"
       ],
-      "improvementNote": "Không ghi nhận thiếu sót cụ thể trong ghi chú rà soát.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.8,
         "TC1b": 0.4,
@@ -3702,34 +2975,15 @@ window.OBE_DATA = {
         "TC6b": 0.24,
         "TC7": 0.4
       },
-      "productTitle": "Website Portfolio cá nhân",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": false
     },
     {
       "stt": 62,
-      "mssv": "2071090067",
-      "name": "Vũ Triệu Hoàng",
-      "givenName": "Hoàng",
+      "mssv": "HIDDEN_053",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-02",
       "score": 7.5,
       "isZero": false,
@@ -3738,18 +2992,17 @@ window.OBE_DATA = {
       "obeGroup": "Đạt khá",
       "rawGroup": "Đạt khá",
       "zeroDetail": "",
-      "pagesUrl": "https://lineagefox.github.io/FIT4014-A3/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://docs.google.com/document/d/1cYtHaYzb60nX7n6a4EP1BuaTnP9KgY7y/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Portfolio cá nhân & Hồ sơ năng lực",
-      "reportSummary": "Portfolio hoạt động; báo cáo ngắn, release note còn ô [Link], hồ sơ bàn giao chưa đầy đủ.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "có tài liệu bàn giao"
       ],
-      "improvementNote": "Portfolio hoạt động; báo cáo ngắn, release note còn ô [Link], hồ sơ bàn giao chưa đầy đủ.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.75,
         "TC1b": 0.375,
@@ -3764,34 +3017,15 @@ window.OBE_DATA = {
         "TC6b": 0.225,
         "TC7": 0.375
       },
-      "productTitle": "Website Portfolio cá nhân",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Hồ sơ bàn giao triển khai",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "info"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 63,
-      "mssv": "1771020045",
-      "name": "Phạm Ngọc Anh",
-      "givenName": "Anh",
+      "mssv": "HIDDEN_054",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 0.0,
       "isZero": true,
@@ -3799,16 +3033,15 @@ window.OBE_DATA = {
       "rawStatus": "Không có bài A3",
       "obeGroup": "0 nộp bài",
       "rawGroup": "Không có bài A3 hợp lệ",
-      "zeroDetail": "",
+      "zeroDetail": "Không có bài nộp A3 trong hồ sơ",
       "pagesUrl": "",
       "hasPagesUrl": false,
       "urlStatus": "Chưa có link GitHub Pages hợp lệ trong hồ sơ",
       "docUrl": "",
-      "archiveNote": "",
       "productCategory": "0 nộp bài",
-      "reportSummary": "0 nộp bài — Chưa có sản phẩm và báo cáo A3 hợp lệ.",
+      "reportSummary": "",
       "competencies": [],
-      "improvementNote": "0 nộp bài — Không có báo cáo A3 hợp lệ để đo năng lực qua A3.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.0,
         "TC1b": 0.0,
@@ -3823,15 +3056,15 @@ window.OBE_DATA = {
         "TC6b": 0.0,
         "TC7": 0.0
       },
-      "productTitle": "0 nộp bài (Không có sản phẩm A3 hợp lệ)",
+      "productTitle": "",
       "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 64,
-      "mssv": "1771020085",
-      "name": "Nguyễn Thanh Bình",
-      "givenName": "Bình",
+      "mssv": "HIDDEN_055",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 0.0,
       "isZero": true,
@@ -3839,16 +3072,15 @@ window.OBE_DATA = {
       "rawStatus": "Không có bài A3",
       "obeGroup": "0 nộp bài",
       "rawGroup": "Không có bài A3 hợp lệ",
-      "zeroDetail": "",
+      "zeroDetail": "Không có bài nộp A3 trong hồ sơ",
       "pagesUrl": "",
       "hasPagesUrl": false,
       "urlStatus": "Chưa có link GitHub Pages hợp lệ trong hồ sơ",
       "docUrl": "",
-      "archiveNote": "",
       "productCategory": "0 nộp bài",
-      "reportSummary": "0 nộp bài — Chưa có sản phẩm và báo cáo A3 hợp lệ.",
+      "reportSummary": "",
       "competencies": [],
-      "improvementNote": "0 nộp bài — Không có báo cáo A3 hợp lệ để đo năng lực qua A3.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.0,
         "TC1b": 0.0,
@@ -3863,15 +3095,15 @@ window.OBE_DATA = {
         "TC6b": 0.0,
         "TC7": 0.0
       },
-      "productTitle": "0 nộp bài (Không có sản phẩm A3 hợp lệ)",
+      "productTitle": "",
       "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 65,
-      "mssv": "1871020125",
-      "name": "Nguyễn Đình Đạt",
-      "givenName": "Đạt",
+      "mssv": "HIDDEN_056",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 0.0,
       "isZero": true,
@@ -3879,16 +3111,15 @@ window.OBE_DATA = {
       "rawStatus": "Không có bài A3",
       "obeGroup": "0 nộp bài",
       "rawGroup": "Không có bài A3 hợp lệ",
-      "zeroDetail": "",
+      "zeroDetail": "Không có bài nộp A3 trong hồ sơ",
       "pagesUrl": "",
       "hasPagesUrl": false,
       "urlStatus": "Chưa có link GitHub Pages hợp lệ trong hồ sơ",
       "docUrl": "",
-      "archiveNote": "",
       "productCategory": "0 nộp bài",
-      "reportSummary": "0 nộp bài — Chưa có sản phẩm và báo cáo A3 hợp lệ.",
+      "reportSummary": "",
       "competencies": [],
-      "improvementNote": "0 nộp bài — Không có báo cáo A3 hợp lệ để đo năng lực qua A3.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.0,
         "TC1b": 0.0,
@@ -3903,15 +3134,15 @@ window.OBE_DATA = {
         "TC6b": 0.0,
         "TC7": 0.0
       },
-      "productTitle": "0 nộp bài (Không có sản phẩm A3 hợp lệ)",
+      "productTitle": "",
       "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 66,
-      "mssv": "2071020002",
-      "name": "Nguyễn Văn An",
-      "givenName": "An",
+      "mssv": "HIDDEN_057",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 9.0,
       "isZero": false,
@@ -3920,18 +3151,17 @@ window.OBE_DATA = {
       "obeGroup": "Đạt tốt",
       "rawGroup": "Đạt tốt",
       "zeroDetail": "",
-      "pagesUrl": "https://nvan208.github.io/K20-BaiTapLon-Thietkewebvatrienkhaihethongphanmem/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://docs.google.com/document/d/1QqANL12636JrfArSMGCa80WF-_jZJUnB/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Portfolio cá nhân & Hồ sơ năng lực",
-      "reportSummary": "Báo cáo portfolio trong ZIP có các mục chính; tệp nén không kèm mã nguồn.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "có ghi nguồn"
       ],
-      "improvementNote": "Báo cáo portfolio trong ZIP có các mục chính; tệp nén không kèm mã nguồn.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.9,
         "TC1b": 0.45,
@@ -3946,34 +3176,15 @@ window.OBE_DATA = {
         "TC6b": 0.27,
         "TC7": 0.45
       },
-      "productTitle": "Website Portfolio cá nhân",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Khai báo nguồn tham khảo",
-          "clo": "CLO5",
-          "tc": "TC7",
-          "kind": "info"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 67,
-      "mssv": "2071020004",
-      "name": "Bùi Tiến An",
-      "givenName": "An",
+      "mssv": "HIDDEN_058",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 8.5,
       "isZero": false,
@@ -3982,19 +3193,18 @@ window.OBE_DATA = {
       "obeGroup": "Đạt tốt",
       "rawGroup": "Đạt tốt",
       "zeroDetail": "",
-      "pagesUrl": "https://antienbui0607-crypto.github.io/an-tech-care/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://drive.google.com/file/d/1Ajesq4lPZ1C82Hdb4jFVOcmZ3h52JtrP/view?usp=drivesdk",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Thương mại · Dịch vụ · Du lịch",
-      "reportSummary": "Báo cáo AN Tech Care có nhiều ca thử, mốc commit và tài liệu; wireframe ở mức cơ bản.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "có phác thảo giao diện",
         "có mốc phiên bản"
       ],
-      "improvementNote": "Không ghi nhận thiếu sót cụ thể trong ghi chú rà soát.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.85,
         "TC1b": 0.425,
@@ -4009,40 +3219,15 @@ window.OBE_DATA = {
         "TC6b": 0.255,
         "TC7": 0.425
       },
-      "productTitle": "Website Dịch vụ Công nghệ AN Tech Care",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Bản phác thảo Wireframe",
-          "clo": "CLO1",
-          "tc": "TC2a",
-          "kind": "info"
-        },
-        {
-          "label": "Đối chiếu Repo / Mốc phiên bản",
-          "clo": "CLO3",
-          "tc": "TC2b",
-          "kind": "info"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": false
     },
     {
       "stt": 68,
-      "mssv": "2071020006",
-      "name": "Nguyễn Quốc Anh",
-      "givenName": "Anh",
+      "mssv": "HIDDEN_059",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 9.0,
       "isZero": false,
@@ -4051,19 +3236,18 @@ window.OBE_DATA = {
       "obeGroup": "Đạt tốt",
       "rawGroup": "Đạt tốt",
       "zeroDetail": "",
-      "pagesUrl": "https://nqanopro.github.io/ong-kinh-ha-thanh/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://drive.google.com/file/d/1Mtr4RwdZd_VOD_o76RhQp1ppWpwCiIfx/view?usp=drivesdk",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Tổ chức · Giáo dục · Chuyên đề",
-      "reportSummary": "Báo cáo CLB nhiếp ảnh mô tả yêu cầu, kiểm thử và nguồn tương đối rõ.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "có nội dung kiểm thử",
         "có ghi nguồn"
       ],
-      "improvementNote": "Không ghi nhận thiếu sót cụ thể trong ghi chú rà soát.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.9,
         "TC1b": 0.45,
@@ -4078,40 +3262,15 @@ window.OBE_DATA = {
         "TC6b": 0.27,
         "TC7": 0.45
       },
-      "productTitle": "Website CLB Nhiếp ảnh (Ống Kính Hà Thành)",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Khai báo nguồn tham khảo",
-          "clo": "CLO5",
-          "tc": "TC7",
-          "kind": "info"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": false
     },
     {
       "stt": 69,
-      "mssv": "2071020013",
-      "name": "Lê Vân Anh",
-      "givenName": "Anh",
+      "mssv": "HIDDEN_060",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 8.5,
       "isZero": false,
@@ -4120,20 +3279,19 @@ window.OBE_DATA = {
       "obeGroup": "Đạt tốt",
       "rawGroup": "Đạt tốt",
       "zeroDetail": "",
-      "pagesUrl": "https://levananh1905.github.io/BTL_DuAnMeoMeo_LVA_20-04/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://drive.google.com/file/d/1otaZRlVkM1XbXStcitgWXjw2X3wz3KcT/view?usp=drivesdk",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Tổ chức · Giáo dục · Chuyên đề",
-      "reportSummary": "Báo cáo 9 trang có chủ đề, nguồn, tài liệu; wireframe và kiểm thử còn ngắn.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "có phác thảo giao diện",
         "có nội dung kiểm thử",
         "có ghi nguồn"
       ],
-      "improvementNote": "Báo cáo 9 trang có chủ đề, nguồn, tài liệu; wireframe và kiểm thử còn ngắn.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.85,
         "TC1b": 0.425,
@@ -4148,46 +3306,15 @@ window.OBE_DATA = {
         "TC6b": 0.255,
         "TC7": 0.425
       },
-      "productTitle": "Website Chủ đề Thú cưng (Dự án Mèo Mèo)",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Bản phác thảo Wireframe",
-          "clo": "CLO1",
-          "tc": "TC2a",
-          "kind": "info"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Khai báo nguồn tham khảo",
-          "clo": "CLO5",
-          "tc": "TC7",
-          "kind": "info"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 70,
-      "mssv": "2071020017",
-      "name": "Lê Đức Anh",
-      "givenName": "Anh",
+      "mssv": "HIDDEN_061",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 8.5,
       "isZero": false,
@@ -4196,18 +3323,17 @@ window.OBE_DATA = {
       "obeGroup": "Đạt tốt",
       "rawGroup": "Đạt tốt",
       "zeroDetail": "",
-      "pagesUrl": "https://ducanhdzct.github.io/da-auto-detailing/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://drive.google.com/file/d/1yjIcDGAgPWONM7rwLI0lAQBpHHUtirVl/view?usp=drivesdk",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Thương mại · Dịch vụ · Du lịch",
-      "reportSummary": "Báo cáo DA Auto Detailing có yêu cầu, nhiều ca thử và tài liệu bàn giao.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "có tài liệu bàn giao"
       ],
-      "improvementNote": "Không ghi nhận thiếu sót cụ thể trong ghi chú rà soát.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.85,
         "TC1b": 0.425,
@@ -4222,27 +3348,8 @@ window.OBE_DATA = {
         "TC6b": 0.255,
         "TC7": 0.425
       },
-      "productTitle": "Website Chăm sóc xe DA Auto Detailing",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Hồ sơ bàn giao triển khai",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "info"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": false
     },
     {
@@ -4262,7 +3369,6 @@ window.OBE_DATA = {
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
       "docUrl": "https://drive.google.com/file/d/1JUmgPvNnuh5wpKh3U6IRq-haFB77YfFp/view?usp=drivesdk",
-      "archiveNote": "",
       "productCategory": "Website Tổ chức · Giáo dục · Chuyên đề",
       "reportSummary": "Báo cáo website Audi 16 trang có wireframe và kiểm thử; tài liệu bàn giao ở mức khá.",
       "competencies": [
@@ -4338,7 +3444,6 @@ window.OBE_DATA = {
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
       "docUrl": "https://drive.google.com/file/d/1kkQ7SBTxpLh3fUGITMZ7VUBjLqAVprIl/view?usp=drivesdk",
-      "archiveNote": "",
       "productCategory": "Website Thương mại · Dịch vụ · Du lịch",
       "reportSummary": "Báo cáo mượn trả sách có thiết kế, kiểm thử, mốc phiên bản và nguồn khá rõ.",
       "competencies": [
@@ -4406,9 +3511,9 @@ window.OBE_DATA = {
     },
     {
       "stt": 73,
-      "mssv": "2071020038",
-      "name": "Bùi Tiến Đạt",
-      "givenName": "Đạt",
+      "mssv": "HIDDEN_062",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 8.5,
       "isZero": false,
@@ -4417,19 +3522,18 @@ window.OBE_DATA = {
       "obeGroup": "Đạt tốt",
       "rawGroup": "Đạt tốt",
       "zeroDetail": "",
-      "pagesUrl": "https://conbocuoi123.github.io/a3-portfolio/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://drive.google.com/file/d/1tHQzpYkGXOR7-27AscvTh7f0PddLSgaB/view?usp=drivesdk",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Portfolio cá nhân & Hồ sơ năng lực",
-      "reportSummary": "Báo cáo portfolio có thiết kế và kiểm thử; URL website ở bìa ghi nhầm repository.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "trình bày quá trình thiết kế",
         "có nội dung kiểm thử"
       ],
-      "improvementNote": "Báo cáo portfolio có thiết kế và kiểm thử; URL website ở bìa ghi nhầm repository.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.85,
         "TC1b": 0.425,
@@ -4444,40 +3548,15 @@ window.OBE_DATA = {
         "TC6b": 0.255,
         "TC7": 0.425
       },
-      "productTitle": "Website Portfolio cá nhân",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Quy trình thiết kế giao diện",
-          "clo": "CLO1·CLO2",
-          "tc": "TC1a·1b",
-          "kind": "info"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 74,
-      "mssv": "2071020040",
-      "name": "Vũ Quang Điệp",
-      "givenName": "Điệp",
+      "mssv": "HIDDEN_063",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 8.5,
       "isZero": false,
@@ -4486,18 +3565,17 @@ window.OBE_DATA = {
       "obeGroup": "Đạt tốt",
       "rawGroup": "Đạt tốt",
       "zeroDetail": "",
-      "pagesUrl": "https://diepvu190408.github.io/A3-2071020040-VuQuangDiep/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://drive.google.com/file/d/1vpyrr8RZZvylZvxNrTB4OZBt8M55BNhF/view?usp=drivesdk",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Portfolio cá nhân & Hồ sơ năng lực",
-      "reportSummary": "Báo cáo portfolio có đối chiếu commit triển khai và bản tài liệu, có khai báo AI.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "có khai báo AI"
       ],
-      "improvementNote": "Không ghi nhận thiếu sót cụ thể trong ghi chú rà soát.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.85,
         "TC1b": 0.425,
@@ -4512,40 +3590,15 @@ window.OBE_DATA = {
         "TC6b": 0.255,
         "TC7": 0.425
       },
-      "productTitle": "Website Portfolio cá nhân",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Đối chiếu Repo / Mốc phiên bản",
-          "clo": "CLO3",
-          "tc": "TC2b",
-          "kind": "info"
-        },
-        {
-          "label": "Nhật ký khai báo AI & nguồn",
-          "clo": "CLO5",
-          "tc": "TC5·TC7",
-          "kind": "good"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": false
     },
     {
       "stt": 75,
-      "mssv": "2071020043",
-      "name": "Trần Quý Đức",
-      "givenName": "Đức",
+      "mssv": "HIDDEN_064",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 8.0,
       "isZero": false,
@@ -4554,18 +3607,17 @@ window.OBE_DATA = {
       "obeGroup": "Đạt khá",
       "rawGroup": "Đạt khá",
       "zeroDetail": "",
-      "pagesUrl": "https://tranquyduc-xia.github.io/DuckPokeArchive-BaitaplonThietkeWeb/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://docs.google.com/document/d/1f6FwjzJCv0avaWaU_moickMgyPAF06ea/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Tổ chức · Giáo dục · Chuyên đề",
-      "reportSummary": "DuckPoke Archive hoạt động; mô tả nguồn, tài liệu và quy trình triển khai khá đầy đủ.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "có ghi nguồn"
       ],
-      "improvementNote": "Không ghi nhận thiếu sót cụ thể trong ghi chú rà soát.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.8,
         "TC1b": 0.4,
@@ -4580,34 +3632,15 @@ window.OBE_DATA = {
         "TC6b": 0.24,
         "TC7": 0.4
       },
-      "productTitle": "Website Bộ sưu tập DuckPoke Archive",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Khai báo nguồn tham khảo",
-          "clo": "CLO5",
-          "tc": "TC7",
-          "kind": "info"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": false
     },
     {
       "stt": 76,
-      "mssv": "2071020049",
-      "name": "Trần Quang Dũng",
-      "givenName": "Dũng",
+      "mssv": "HIDDEN_065",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 8.5,
       "isZero": false,
@@ -4616,17 +3649,16 @@ window.OBE_DATA = {
       "obeGroup": "Đạt tốt",
       "rawGroup": "Đạt tốt",
       "zeroDetail": "",
-      "pagesUrl": "https://tqd12587-dev.github.io/K20_portfolio_CNTT20-04-2/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://docs.google.com/document/d/1gGnPgz6apo-_ZoMiEvTsMsq8EAJ1FpPG/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Portfolio cá nhân & Hồ sơ năng lực",
-      "reportSummary": "Website mở được; báo cáo ngắn, còn ô mẫu và liên kết tài liệu chưa chỉ đúng tệp.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu"
       ],
-      "improvementNote": "Website mở được; báo cáo ngắn, còn ô mẫu và liên kết tài liệu chưa chỉ đúng tệp.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.85,
         "TC1b": 0.425,
@@ -4641,28 +3673,15 @@ window.OBE_DATA = {
         "TC6b": 0.255,
         "TC7": 0.425
       },
-      "productTitle": "Website Portfolio cá nhân",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 77,
-      "mssv": "2071020052",
-      "name": "Đỗ Văn Dũng",
-      "givenName": "Dũng",
+      "mssv": "HIDDEN_066",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 8.5,
       "isZero": false,
@@ -4671,18 +3690,17 @@ window.OBE_DATA = {
       "obeGroup": "Đạt tốt",
       "rawGroup": "Đạt tốt",
       "zeroDetail": "",
-      "pagesUrl": "https://soilaodai123.github.io/A3-TKW-2071020052-DoVanDung/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://docs.google.com/document/d/13WrIW9-6k-o2NEDTxlux9oV9xuvvppYQ/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Thương mại · Dịch vụ · Du lịch",
-      "reportSummary": "Website bán linh kiện hoạt động; báo cáo có ảnh, bảng kiểm thử, nhưng thiếu đối chiếu commit và nhật ký AI rõ.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "có nội dung kiểm thử"
       ],
-      "improvementNote": "Website bán linh kiện hoạt động; báo cáo có ảnh, bảng kiểm thử, nhưng thiếu đối chiếu commit và nhật ký AI rõ.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.85,
         "TC1b": 0.425,
@@ -4697,46 +3715,15 @@ window.OBE_DATA = {
         "TC6b": 0.255,
         "TC7": 0.425
       },
-      "productTitle": "Website Cửa hàng Linh kiện máy tính",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Đối chiếu Repo / Mốc phiên bản",
-          "clo": "CLO3",
-          "tc": "TC2b",
-          "kind": "info"
-        },
-        {
-          "label": "Nhật ký khai báo AI & nguồn",
-          "clo": "CLO5",
-          "tc": "TC5·TC7",
-          "kind": "good"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 78,
-      "mssv": "2071020053",
-      "name": "Đỗ Nguyễn Dũng",
-      "givenName": "Dũng",
+      "mssv": "HIDDEN_067",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 0.0,
       "isZero": true,
@@ -4744,16 +3731,15 @@ window.OBE_DATA = {
       "rawStatus": "Không có bài A3",
       "obeGroup": "0 nộp bài",
       "rawGroup": "Không có bài A3 hợp lệ",
-      "zeroDetail": "",
+      "zeroDetail": "Chỉ có tệp nén mã nguồn, không nộp báo cáo A3",
       "pagesUrl": "",
       "hasPagesUrl": false,
       "urlStatus": "Chưa có link GitHub Pages hợp lệ trong hồ sơ",
       "docUrl": "",
-      "archiveNote": "",
       "productCategory": "0 nộp bài",
-      "reportSummary": "0 nộp bài — Chưa có sản phẩm và báo cáo A3 hợp lệ.",
+      "reportSummary": "",
       "competencies": [],
-      "improvementNote": "0 nộp bài — Không có báo cáo A3 hợp lệ để đo năng lực qua A3.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.0,
         "TC1b": 0.0,
@@ -4768,7 +3754,7 @@ window.OBE_DATA = {
         "TC6b": 0.0,
         "TC7": 0.0
       },
-      "productTitle": "0 nộp bài (Không có sản phẩm A3 hợp lệ)",
+      "productTitle": "",
       "evidenceBadges": [],
       "hasIssueNote": true
     },
@@ -4789,7 +3775,6 @@ window.OBE_DATA = {
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
       "docUrl": "https://docs.google.com/document/d/10ZKjpTs6vGOQWt3hnkp4BwaBAc4xf34w/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
       "productCategory": "Website Tổ chức · Giáo dục · Chuyên đề",
       "reportSummary": "Sản phẩm và Pages khớp repo; báo cáo có thiết kế, kiểm thử, tài liệu và giới hạn tính năng.",
       "competencies": [
@@ -4843,9 +3828,9 @@ window.OBE_DATA = {
     },
     {
       "stt": 80,
-      "mssv": "2071020056",
-      "name": "Ngô Nguyễn Đức Duy",
-      "givenName": "Duy",
+      "mssv": "HIDDEN_068",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 7.0,
       "isZero": false,
@@ -4854,19 +3839,18 @@ window.OBE_DATA = {
       "obeGroup": "Cần củng cố",
       "rawGroup": "Cần củng cố",
       "zeroDetail": "",
-      "pagesUrl": "https://duc-duy1004.github.io/B-i-ki-m-tra-A3-Thi-t-k-web/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://docs.google.com/document/d/1azEvcz_q9_7aW4Te5BicVBKAQ1SjJwKh/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Chuyên đề & Ứng dụng tĩnh",
-      "reportSummary": "Website công khai hoạt động nhưng DOCX còn nhiều ô mẫu, thiếu phần thiết kế và minh chứng kiểm thử.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "trình bày quá trình thiết kế",
         "có nội dung kiểm thử"
       ],
-      "improvementNote": "Website công khai hoạt động nhưng DOCX còn nhiều ô mẫu, thiếu phần thiết kế và minh chứng kiểm thử.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.7,
         "TC1b": 0.35,
@@ -4881,40 +3865,15 @@ window.OBE_DATA = {
         "TC6b": 0.21,
         "TC7": 0.35
       },
-      "productTitle": "Website Bài kiểm tra A3 Thiết kế Web",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Quy trình thiết kế giao diện",
-          "clo": "CLO1·CLO2",
-          "tc": "TC1a·1b",
-          "kind": "info"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 81,
-      "mssv": "2071020057",
-      "name": "Bùi Đức Duy",
-      "givenName": "Duy",
+      "mssv": "HIDDEN_069",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 8.5,
       "isZero": false,
@@ -4923,17 +3882,16 @@ window.OBE_DATA = {
       "obeGroup": "Đạt tốt",
       "rawGroup": "Đạt tốt",
       "zeroDetail": "",
-      "pagesUrl": "https://buiducduy150808.github.io/DuAnA3/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://drive.google.com/file/d/1AM-Wp0rhp5ZnU6jlziITjfwudrbS1Fqe/view?usp=drivesdk",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Chuyên đề & Ứng dụng tĩnh",
-      "reportSummary": "Báo cáo có nội dung và URL nhưng tên đề tài ở bìa còn chỉ dẫn mẫu.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu"
       ],
-      "improvementNote": "Báo cáo có nội dung và URL nhưng tên đề tài ở bìa còn chỉ dẫn mẫu.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.85,
         "TC1b": 0.425,
@@ -4948,28 +3906,15 @@ window.OBE_DATA = {
         "TC6b": 0.255,
         "TC7": 0.425
       },
-      "productTitle": "Website Đồ án A3",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 82,
-      "mssv": "2071020062",
-      "name": "Vũ Nam Hải",
-      "givenName": "Hải",
+      "mssv": "HIDDEN_070",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 8.0,
       "isZero": false,
@@ -4978,20 +3923,19 @@ window.OBE_DATA = {
       "obeGroup": "Đạt khá",
       "rawGroup": "Đạt khá",
       "zeroDetail": "",
-      "pagesUrl": "https://haivunam134-boop.github.io/baitapthietkewedAa3/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://drive.google.com/file/d/1CxPSnRSyXoiMzeqZgm8ggg-NNqMkumyz/view?usp=drivesdk",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Chuyên đề & Ứng dụng tĩnh",
-      "reportSummary": "Báo cáo Premier League Hub có thiết kế và nguồn; minh chứng kiểm thử ở mức vừa.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "trình bày quá trình thiết kế",
         "có nội dung kiểm thử",
         "có ghi nguồn"
       ],
-      "improvementNote": "Không ghi nhận thiếu sót cụ thể trong ghi chú rà soát.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.8,
         "TC1b": 0.4,
@@ -5006,46 +3950,15 @@ window.OBE_DATA = {
         "TC6b": 0.24,
         "TC7": 0.4
       },
-      "productTitle": "Website Bóng đá Premier League Hub",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Quy trình thiết kế giao diện",
-          "clo": "CLO1·CLO2",
-          "tc": "TC1a·1b",
-          "kind": "info"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Khai báo nguồn tham khảo",
-          "clo": "CLO5",
-          "tc": "TC7",
-          "kind": "info"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": false
     },
     {
       "stt": 83,
-      "mssv": "2071020070",
-      "name": "Khoàng Trung Hiếu",
-      "givenName": "Hiếu",
+      "mssv": "HIDDEN_071",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 8.5,
       "isZero": false,
@@ -5054,20 +3967,19 @@ window.OBE_DATA = {
       "obeGroup": "Đạt tốt",
       "rawGroup": "Đạt tốt",
       "zeroDetail": "",
-      "pagesUrl": "https://hieu492003.github.io/baitaplon_Webgioithieuvequehuong/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://drive.google.com/file/d/1fROlYIdJuhqBhj4FzR-YxLv7wcN_mUMH/view?usp=drivesdk",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Chuyên đề & Ứng dụng tĩnh",
-      "reportSummary": "Báo cáo Lai Châu có yêu cầu và nguồn; phần kiểm thử và wireframe còn ngắn.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "có phác thảo giao diện",
         "có nội dung kiểm thử",
         "có ghi nguồn"
       ],
-      "improvementNote": "Báo cáo Lai Châu có yêu cầu và nguồn; phần kiểm thử và wireframe còn ngắn.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.85,
         "TC1b": 0.425,
@@ -5082,46 +3994,15 @@ window.OBE_DATA = {
         "TC6b": 0.255,
         "TC7": 0.425
       },
-      "productTitle": "Website Giới thiệu quê hương Lai Châu",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Bản phác thảo Wireframe",
-          "clo": "CLO1",
-          "tc": "TC2a",
-          "kind": "info"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Khai báo nguồn tham khảo",
-          "clo": "CLO5",
-          "tc": "TC7",
-          "kind": "info"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 84,
-      "mssv": "2071020075",
-      "name": "Lê Minh Hiếu",
-      "givenName": "Hiếu",
+      "mssv": "HIDDEN_072",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 8.5,
       "isZero": false,
@@ -5130,18 +4011,17 @@ window.OBE_DATA = {
       "obeGroup": "Đạt tốt",
       "rawGroup": "Đạt tốt",
       "zeroDetail": "",
-      "pagesUrl": "https://leminhhieu262.github.io/btl.potfolio/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://drive.google.com/file/d/11g_DU03oDgaTurOPBZpHb5bmqyHGkC0u/view?usp=drivesdk",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Portfolio cá nhân & Hồ sơ năng lực",
-      "reportSummary": "Báo cáo portfolio 23 trang có phân tích, kiểm thử và Pages; hồ sơ còn một số URL mẫu.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "có nội dung kiểm thử"
       ],
-      "improvementNote": "Báo cáo portfolio 23 trang có phân tích, kiểm thử và Pages; hồ sơ còn một số URL mẫu.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.85,
         "TC1b": 0.425,
@@ -5156,34 +4036,15 @@ window.OBE_DATA = {
         "TC6b": 0.255,
         "TC7": 0.425
       },
-      "productTitle": "Website Portfolio cá nhân",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 85,
-      "mssv": "2071020087",
-      "name": "Giang Văn Huấn",
-      "givenName": "Huấn",
+      "mssv": "HIDDEN_073",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 8.0,
       "isZero": false,
@@ -5192,20 +4053,19 @@ window.OBE_DATA = {
       "obeGroup": "Đạt khá",
       "rawGroup": "Đạt khá",
       "zeroDetail": "",
-      "pagesUrl": "https://gianghuan2008-svg.github.io/WEBSITE-PORTFOLIO/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://drive.google.com/file/d/1nnRwAL8N_Wm57OKjsPiJ1wsdqr5c024-/view?usp=drivesdk",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Portfolio cá nhân & Hồ sơ năng lực",
-      "reportSummary": "Báo cáo portfolio Christmas Night có thiết kế, kiểm thử và khai báo AI; URL bìa bị ngắt dòng.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "trình bày quá trình thiết kế",
         "có nội dung kiểm thử",
         "có khai báo AI"
       ],
-      "improvementNote": "Không ghi nhận thiếu sót cụ thể trong ghi chú rà soát.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.8,
         "TC1b": 0.4,
@@ -5220,46 +4080,15 @@ window.OBE_DATA = {
         "TC6b": 0.24,
         "TC7": 0.4
       },
-      "productTitle": "Website Portfolio (Christmas Night)",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Quy trình thiết kế giao diện",
-          "clo": "CLO1·CLO2",
-          "tc": "TC1a·1b",
-          "kind": "info"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Nhật ký khai báo AI & nguồn",
-          "clo": "CLO5",
-          "tc": "TC5·TC7",
-          "kind": "good"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": false
     },
     {
       "stt": 86,
-      "mssv": "2071020090",
-      "name": "Phạm Văn Việt Hùng",
-      "givenName": "Hùng",
+      "mssv": "HIDDEN_074",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 8.5,
       "isZero": false,
@@ -5268,20 +4097,19 @@ window.OBE_DATA = {
       "obeGroup": "Đạt tốt",
       "rawGroup": "Đạt tốt",
       "zeroDetail": "",
-      "pagesUrl": "https://phamhung16.github.io/Bai_Tap_Lon_A3/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://drive.google.com/file/d/13BOEYcLnxQhj-U01YLv-oFU6gbGgIyr-/view?usp=drivesdk",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Chuyên đề & Ứng dụng tĩnh",
-      "reportSummary": "Báo cáo Nhịp Điệu 32 trang có wireframe, kiểm thử và nguồn khá đầy đủ.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "có phác thảo giao diện",
         "có nội dung kiểm thử",
         "có ghi nguồn"
       ],
-      "improvementNote": "Không ghi nhận thiếu sót cụ thể trong ghi chú rà soát.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.85,
         "TC1b": 0.425,
@@ -5296,46 +4124,15 @@ window.OBE_DATA = {
         "TC6b": 0.255,
         "TC7": 0.425
       },
-      "productTitle": "Website Âm nhạc Nhịp Điệu",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Bản phác thảo Wireframe",
-          "clo": "CLO1",
-          "tc": "TC2a",
-          "kind": "info"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Khai báo nguồn tham khảo",
-          "clo": "CLO5",
-          "tc": "TC7",
-          "kind": "info"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": false
     },
     {
       "stt": 87,
-      "mssv": "2071020100",
-      "name": "Hà Đình Khoa",
-      "givenName": "Khoa",
+      "mssv": "HIDDEN_075",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 8.0,
       "isZero": false,
@@ -5344,17 +4141,16 @@ window.OBE_DATA = {
       "obeGroup": "Đạt khá",
       "rawGroup": "Đạt khá",
       "zeroDetail": "",
-      "pagesUrl": "https://khoahadinh-cell.github.io/delta-force/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://drive.google.com/file/d/13kGjnnQcZLm_f-NBTabOcZEnHqzEBK9s/view?usp=drivesdk",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Thương mại · Dịch vụ · Du lịch",
-      "reportSummary": "Báo cáo Delta Force có đủ các mục chính; website ở bìa là hồ sơ GitHub, chưa là URL Pages.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu"
       ],
-      "improvementNote": "Báo cáo Delta Force có đủ các mục chính; website ở bìa là hồ sơ GitHub, chưa là URL Pages.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.8,
         "TC1b": 0.4,
@@ -5369,28 +4165,15 @@ window.OBE_DATA = {
         "TC6b": 0.24,
         "TC7": 0.4
       },
-      "productTitle": "Website Chuyên đề Game Delta Force",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 88,
-      "mssv": "2071020109",
-      "name": "Nguyễn Trung Kiên",
-      "givenName": "Kiên",
+      "mssv": "HIDDEN_076",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 0.0,
       "isZero": true,
@@ -5398,16 +4181,15 @@ window.OBE_DATA = {
       "rawStatus": "Không có bài A3 hợp lệ",
       "obeGroup": "0 nộp bài",
       "rawGroup": "Không có bài A3 hợp lệ",
-      "zeroDetail": "",
+      "zeroDetail": "Nộp nhầm môn / thiếu báo cáo tổng hợp A3",
       "pagesUrl": "",
       "hasPagesUrl": false,
       "urlStatus": "Chưa có link GitHub Pages hợp lệ trong hồ sơ",
       "docUrl": "",
-      "archiveNote": "",
       "productCategory": "0 nộp bài",
-      "reportSummary": "0 nộp bài — Chưa có sản phẩm và báo cáo A3 hợp lệ.",
+      "reportSummary": "",
       "competencies": [],
-      "improvementNote": "0 nộp bài — Không có báo cáo A3 hợp lệ để đo năng lực qua A3.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.0,
         "TC1b": 0.0,
@@ -5422,15 +4204,15 @@ window.OBE_DATA = {
         "TC6b": 0.0,
         "TC7": 0.0
       },
-      "productTitle": "0 nộp bài (Không có sản phẩm A3 hợp lệ)",
+      "productTitle": "",
       "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 89,
-      "mssv": "2071020110",
-      "name": "Vũ Trung Kiên",
-      "givenName": "Kiên",
+      "mssv": "HIDDEN_077",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 9.0,
       "isZero": false,
@@ -5439,19 +4221,18 @@ window.OBE_DATA = {
       "obeGroup": "Đạt tốt",
       "rawGroup": "Đạt tốt",
       "zeroDetail": "",
-      "pagesUrl": "https://trungkyenn.github.io/2071020110_VuTrungKien_BaoCaoBaiTapLonThietKeWeb/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://drive.google.com/file/d/1Jpm2YdX5mo_rSNjRScvl5tmXAONNgfDM/view?usp=drivesdk",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Thương mại · Dịch vụ · Du lịch",
-      "reportSummary": "Báo cáo bán đồ cũ có thiết kế và tài liệu; kiểm thử còn ít ca.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "trình bày quá trình thiết kế",
         "có nội dung kiểm thử"
       ],
-      "improvementNote": "Báo cáo bán đồ cũ có thiết kế và tài liệu; kiểm thử còn ít ca.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.9,
         "TC1b": 0.45,
@@ -5466,40 +4247,15 @@ window.OBE_DATA = {
         "TC6b": 0.27,
         "TC7": 0.45
       },
-      "productTitle": "Website Mua bán Đồ cũ",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Quy trình thiết kế giao diện",
-          "clo": "CLO1·CLO2",
-          "tc": "TC1a·1b",
-          "kind": "info"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 90,
-      "mssv": "2071020111",
-      "name": "Nguyễn Trung Kiên",
-      "givenName": "Kiên",
+      "mssv": "HIDDEN_078",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 7.5,
       "isZero": false,
@@ -5508,17 +4264,16 @@ window.OBE_DATA = {
       "obeGroup": "Đạt khá",
       "rawGroup": "Đạt khá",
       "zeroDetail": "",
-      "pagesUrl": "https://nguyentrungkien010.github.io/trungkien123.github.io/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://docs.google.com/document/d/1S_KqqCjvvBPMqSZpUhlagU8XDXO9JiBW/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Portfolio cá nhân & Hồ sơ năng lực",
-      "reportSummary": "Aura Workspace có Pages khớp repo; báo cáo chi tiết, nhiều bảng và ca thử; khai báo cá nhân cần xem xét khi phỏng vấn.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu"
       ],
-      "improvementNote": "Không ghi nhận thiếu sót cụ thể trong ghi chú rà soát.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.75,
         "TC1b": 0.375,
@@ -5533,28 +4288,15 @@ window.OBE_DATA = {
         "TC6b": 0.225,
         "TC7": 0.375
       },
-      "productTitle": "Website Không gian làm việc Aura Workspace",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": false
     },
     {
       "stt": 91,
-      "mssv": "2071020114",
-      "name": "Đặng Đình Lâm",
-      "givenName": "Lâm",
+      "mssv": "HIDDEN_079",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 8.0,
       "isZero": false,
@@ -5563,18 +4305,17 @@ window.OBE_DATA = {
       "obeGroup": "Đạt khá",
       "rawGroup": "Đạt khá",
       "zeroDetail": "",
-      "pagesUrl": "https://dangdihnlam.github.io/A3/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://drive.google.com/file/d/1-gC2vWxcobSKXxYORp1rAv-jf3cf7v9Q/view?usp=drivesdk",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Chuyên đề & Ứng dụng tĩnh",
-      "reportSummary": "Báo cáo Amphoreus có kiểm thử và URL; MSSV trên bìa vẫn là ô điền mẫu.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "có nội dung kiểm thử"
       ],
-      "improvementNote": "Báo cáo Amphoreus có kiểm thử và URL; MSSV trên bìa vẫn là ô điền mẫu.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.8,
         "TC1b": 0.4,
@@ -5589,34 +4330,15 @@ window.OBE_DATA = {
         "TC6b": 0.24,
         "TC7": 0.4
       },
-      "productTitle": "Website Chuyên đề Amphoreus",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 92,
-      "mssv": "2071020117",
-      "name": "Đàm Quang Linh",
-      "givenName": "Linh",
+      "mssv": "HIDDEN_080",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 7.5,
       "isZero": false,
@@ -5625,19 +4347,18 @@ window.OBE_DATA = {
       "obeGroup": "Đạt khá",
       "rawGroup": "Đạt khá",
       "zeroDetail": "",
-      "pagesUrl": "https://linhdam208-hash.github.io/trang-trai-ga/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://drive.google.com/file/d/1dSWRHVpwdjsQKWSfjDJdBew50pSoKdvS/view?usp=drivesdk",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Chuyên đề & Ứng dụng tĩnh",
-      "reportSummary": "Báo cáo trang trại gà có nguồn và cấu trúc; minh chứng kiểm thử còn ngắn.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "có nội dung kiểm thử",
         "có ghi nguồn"
       ],
-      "improvementNote": "Báo cáo trang trại gà có nguồn và cấu trúc; minh chứng kiểm thử còn ngắn.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.75,
         "TC1b": 0.375,
@@ -5652,40 +4373,15 @@ window.OBE_DATA = {
         "TC6b": 0.225,
         "TC7": 0.375
       },
-      "productTitle": "Website Giới thiệu Trang trại gà",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Khai báo nguồn tham khảo",
-          "clo": "CLO5",
-          "tc": "TC7",
-          "kind": "info"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 93,
-      "mssv": "2071020120",
-      "name": "Bùi Văn Lộc",
-      "givenName": "Lộc",
+      "mssv": "HIDDEN_081",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 9.0,
       "isZero": false,
@@ -5694,19 +4390,18 @@ window.OBE_DATA = {
       "obeGroup": "Đạt tốt",
       "rawGroup": "Đạt tốt",
       "zeroDetail": "",
-      "pagesUrl": "https://bui-loc.github.io/Portfolio-BuiVanLocA3/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://drive.google.com/file/d/1nhFsRmFTYfDn_stvwss8avmR1PGfYFwd/view?usp=drivesdk",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Portfolio cá nhân & Hồ sơ năng lực",
-      "reportSummary": "Báo cáo portfolio và game có yêu cầu, kiểm thử, nguồn; URL bị tách dòng trong PDF.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "có nội dung kiểm thử",
         "có ghi nguồn"
       ],
-      "improvementNote": "Không ghi nhận thiếu sót cụ thể trong ghi chú rà soát.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.9,
         "TC1b": 0.45,
@@ -5721,40 +4416,15 @@ window.OBE_DATA = {
         "TC6b": 0.27,
         "TC7": 0.45
       },
-      "productTitle": "Website Portfolio cá nhân & Mini Game",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Khai báo nguồn tham khảo",
-          "clo": "CLO5",
-          "tc": "TC7",
-          "kind": "info"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": false
     },
     {
       "stt": 94,
-      "mssv": "2071020131",
-      "name": "Nguyễn Công Minh",
-      "givenName": "Minh",
+      "mssv": "HIDDEN_082",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 8.0,
       "isZero": false,
@@ -5766,15 +4436,14 @@ window.OBE_DATA = {
       "pagesUrl": "",
       "hasPagesUrl": false,
       "urlStatus": "Chưa có link GitHub Pages hợp lệ trong hồ sơ",
-      "docUrl": "https://docs.google.com/document/d/1Ixvf_SUYhyih3YPRDYQSfk-4iIGAFiLG/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Thương mại · Dịch vụ · Du lịch",
-      "reportSummary": "Báo cáo cửa hàng sách rất chi tiết nhưng không có URL repo/Pages để xác minh bản triển khai; mã học phần ghi sai.",
+      "reportSummary": "",
       "competencies": [
         "Có bài A3 được chấm",
         "cần xem tệp gốc để mô tả năng lực cụ thể"
       ],
-      "improvementNote": "Báo cáo cửa hàng sách rất chi tiết nhưng không có URL repo/Pages để xác minh bản triển khai; mã học phần ghi sai.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.8,
         "TC1b": 0.4,
@@ -5789,28 +4458,15 @@ window.OBE_DATA = {
         "TC6b": 0.24,
         "TC7": 0.4
       },
-      "productTitle": "Website Cửa hàng Sách",
-      "evidenceBadges": [
-        {
-          "label": "Thiếu URL Pages hợp lệ",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "warn"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 95,
-      "mssv": "2071020137",
-      "name": "Trần Hoài Nam",
-      "givenName": "Nam",
+      "mssv": "HIDDEN_083",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 7.5,
       "isZero": false,
@@ -5822,17 +4478,16 @@ window.OBE_DATA = {
       "pagesUrl": "",
       "hasPagesUrl": false,
       "urlStatus": "Chưa có link GitHub Pages hợp lệ trong hồ sơ",
-      "docUrl": "https://drive.google.com/file/d/1XbdkS2SRIilqlRGABbv847ckgjzyFTQf/view?usp=drivesdk",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Portfolio cá nhân & Hồ sơ năng lực",
-      "reportSummary": "Báo cáo portfolio 39 trang có thiết kế responsive và kiểm thử; tài liệu bàn giao còn thiếu.",
+      "reportSummary": "",
       "competencies": [
         "trình bày quá trình thiết kế",
         "có minh chứng giao diện responsive",
         "có nội dung kiểm thử",
         "có tài liệu bàn giao"
       ],
-      "improvementNote": "Báo cáo portfolio 39 trang có thiết kế responsive và kiểm thử; tài liệu bàn giao còn thiếu.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.75,
         "TC1b": 0.375,
@@ -5847,52 +4502,15 @@ window.OBE_DATA = {
         "TC6b": 0.225,
         "TC7": 0.375
       },
-      "productTitle": "Website Portfolio cá nhân",
-      "evidenceBadges": [
-        {
-          "label": "Thiếu URL Pages hợp lệ",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "warn"
-        },
-        {
-          "label": "Quy trình thiết kế giao diện",
-          "clo": "CLO1·CLO2",
-          "tc": "TC1a·1b",
-          "kind": "info"
-        },
-        {
-          "label": "Minh chứng Responsive",
-          "clo": "CLO1·CLO4",
-          "tc": "TC2a·3a",
-          "kind": "good"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Hồ sơ bàn giao triển khai",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "info"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 96,
-      "mssv": "2071020138",
-      "name": "Lê Hoài Nam",
-      "givenName": "Nam",
+      "mssv": "HIDDEN_084",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 7.0,
       "isZero": false,
@@ -5904,14 +4522,13 @@ window.OBE_DATA = {
       "pagesUrl": "",
       "hasPagesUrl": false,
       "urlStatus": "Chưa có link GitHub Pages hợp lệ trong hồ sơ",
-      "docUrl": "https://drive.google.com/file/d/1RXx1ypcmqybmQ20VDlHZ2JIMsHrK1b39/view?usp=drivesdk",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Tổ chức · Giáo dục · Chuyên đề",
-      "reportSummary": "Báo cáo CLB 35 trang có thiết kế và thử nghiệm; chưa có URL Pages rõ.",
+      "reportSummary": "",
       "competencies": [
         "trình bày quá trình thiết kế"
       ],
-      "improvementNote": "Báo cáo CLB 35 trang có thiết kế và thử nghiệm; chưa có URL Pages rõ.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.7,
         "TC1b": 0.35,
@@ -5926,34 +4543,15 @@ window.OBE_DATA = {
         "TC6b": 0.21,
         "TC7": 0.35
       },
-      "productTitle": "Website Giới thiệu Câu lạc bộ",
-      "evidenceBadges": [
-        {
-          "label": "Thiếu URL Pages hợp lệ",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "warn"
-        },
-        {
-          "label": "Quy trình thiết kế giao diện",
-          "clo": "CLO1·CLO2",
-          "tc": "TC1a·1b",
-          "kind": "info"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 97,
-      "mssv": "2071020143",
-      "name": "Trần Văn Anh Ngọc",
-      "givenName": "Ngọc",
+      "mssv": "HIDDEN_085",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 8.0,
       "isZero": false,
@@ -5962,19 +4560,18 @@ window.OBE_DATA = {
       "obeGroup": "Đạt khá",
       "rawGroup": "Đạt khá",
       "zeroDetail": "",
-      "pagesUrl": "https://bopbihihi-1908.github.io/tech-create-club/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://docs.google.com/document/d/1Ssp1YF1RczJdDuq0iUi29GiydPX6PTF1/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Tổ chức · Giáo dục · Chuyên đề",
-      "reportSummary": "Website CLB Tech & Create hoạt động, cấu trúc và khả dụng tốt; tài liệu kiểm thử và nguồn được khai báo.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "có nội dung kiểm thử",
         "có ghi nguồn"
       ],
-      "improvementNote": "Không ghi nhận thiếu sót cụ thể trong ghi chú rà soát.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.8,
         "TC1b": 0.4,
@@ -5989,40 +4586,15 @@ window.OBE_DATA = {
         "TC6b": 0.24,
         "TC7": 0.4
       },
-      "productTitle": "Website CLB Công nghệ Tech & Create",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Khai báo nguồn tham khảo",
-          "clo": "CLO5",
-          "tc": "TC7",
-          "kind": "info"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": false
     },
     {
       "stt": 98,
-      "mssv": "2071020147",
-      "name": "Nguyễn Việt Nhật",
-      "givenName": "Nhật",
+      "mssv": "HIDDEN_086",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 7.5,
       "isZero": false,
@@ -6031,18 +4603,17 @@ window.OBE_DATA = {
       "obeGroup": "Đạt khá",
       "rawGroup": "Đạt khá",
       "zeroDetail": "",
-      "pagesUrl": "https://nhat2210dz.github.io/Portfolio_gioi_thieu_ca_nhan/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://docs.google.com/document/d/1FOlVX16nOAFMQ50NawQlSg8qGMEdL5oE/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Portfolio cá nhân & Hồ sơ năng lực",
-      "reportSummary": "Portfolio hoạt động; một số mô tả form và tài liệu bàn giao trong báo cáo chưa đối chiếu được với mã công khai.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "có tài liệu bàn giao"
       ],
-      "improvementNote": "Portfolio hoạt động; một số mô tả form và tài liệu bàn giao trong báo cáo chưa đối chiếu được với mã công khai.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.75,
         "TC1b": 0.375,
@@ -6057,27 +4628,8 @@ window.OBE_DATA = {
         "TC6b": 0.225,
         "TC7": 0.375
       },
-      "productTitle": "Website Portfolio giới thiệu cá nhân",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Hồ sơ bàn giao triển khai",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "info"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
@@ -6097,7 +4649,6 @@ window.OBE_DATA = {
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
       "docUrl": "https://drive.google.com/file/d/1ECS9KD3PTjzeKWVlOS78hmo5pJMe4-xZ/view?usp=drivesdk",
-      "archiveNote": "",
       "productCategory": "Website Chuyên đề & Ứng dụng tĩnh",
       "reportSummary": "Báo cáo tiệm nail mô tả responsive rõ, nhưng kiểm thử ít minh chứng.",
       "competencies": [
@@ -6151,9 +4702,9 @@ window.OBE_DATA = {
     },
     {
       "stt": 100,
-      "mssv": "2071020158",
-      "name": "Đinh Nhật Quang",
-      "givenName": "Quang",
+      "mssv": "HIDDEN_087",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 8.5,
       "isZero": false,
@@ -6162,13 +4713,12 @@ window.OBE_DATA = {
       "obeGroup": "Đạt tốt",
       "rawGroup": "Đạt tốt",
       "zeroDetail": "",
-      "pagesUrl": "https://dinhquang22489-max.github.io/booknest-student-book/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://docs.google.com/document/d/1p8A6qpHoumHLHx35aaBZtT5YA_As1IQU/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Tổ chức · Giáo dục · Chuyên đề",
-      "reportSummary": "BookNest hoạt động; có yêu cầu, wireframe, kiểm thử Playwright, tài liệu bàn giao và nguồn ảnh.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "có phác thảo giao diện",
@@ -6176,7 +4726,7 @@ window.OBE_DATA = {
         "có tài liệu bàn giao",
         "có ghi nguồn"
       ],
-      "improvementNote": "Không ghi nhận thiếu sót cụ thể trong ghi chú rà soát.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.85,
         "TC1b": 0.425,
@@ -6191,52 +4741,15 @@ window.OBE_DATA = {
         "TC6b": 0.255,
         "TC7": 0.425
       },
-      "productTitle": "Website Sách sinh viên BookNest",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Bản phác thảo Wireframe",
-          "clo": "CLO1",
-          "tc": "TC2a",
-          "kind": "info"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Hồ sơ bàn giao triển khai",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "info"
-        },
-        {
-          "label": "Khai báo nguồn tham khảo",
-          "clo": "CLO5",
-          "tc": "TC7",
-          "kind": "info"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": false
     },
     {
       "stt": 101,
-      "mssv": "2071020160",
-      "name": "Nguyễn Văn Quang",
-      "givenName": "Quang",
+      "mssv": "HIDDEN_088",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 0.0,
       "isZero": true,
@@ -6244,16 +4757,15 @@ window.OBE_DATA = {
       "rawStatus": "Không có bài A3",
       "obeGroup": "0 nộp bài",
       "rawGroup": "Không có bài A3 hợp lệ",
-      "zeroDetail": "",
+      "zeroDetail": "Không có bài nộp A3 trong hồ sơ",
       "pagesUrl": "",
       "hasPagesUrl": false,
       "urlStatus": "Chưa có link GitHub Pages hợp lệ trong hồ sơ",
       "docUrl": "",
-      "archiveNote": "",
       "productCategory": "0 nộp bài",
-      "reportSummary": "0 nộp bài — Chưa có sản phẩm và báo cáo A3 hợp lệ.",
+      "reportSummary": "",
       "competencies": [],
-      "improvementNote": "0 nộp bài — Không có báo cáo A3 hợp lệ để đo năng lực qua A3.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.0,
         "TC1b": 0.0,
@@ -6268,15 +4780,15 @@ window.OBE_DATA = {
         "TC6b": 0.0,
         "TC7": 0.0
       },
-      "productTitle": "0 nộp bài (Không có sản phẩm A3 hợp lệ)",
+      "productTitle": "",
       "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 102,
-      "mssv": "2071020162",
-      "name": "Đặng Văn Quyết",
-      "givenName": "Quyết",
+      "mssv": "HIDDEN_089",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 8.5,
       "isZero": false,
@@ -6285,20 +4797,19 @@ window.OBE_DATA = {
       "obeGroup": "Đạt tốt",
       "rawGroup": "Đạt tốt",
       "zeroDetail": "",
-      "pagesUrl": "https://dangvanquyet-8608.github.io/ThietKeWeb_BaiTapLon/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://drive.google.com/file/d/1YEuF2sHrejoxMqG8K-yxFytFFu1kP6MH/view?usp=drivesdk",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Thương mại · Dịch vụ · Du lịch",
-      "reportSummary": "Báo cáo TEYUQ Coffee có yêu cầu, wireframe, kiểm thử và nguồn.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "có phác thảo giao diện",
         "có nội dung kiểm thử",
         "có ghi nguồn"
       ],
-      "improvementNote": "Không ghi nhận thiếu sót cụ thể trong ghi chú rà soát.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.85,
         "TC1b": 0.425,
@@ -6313,39 +4824,8 @@ window.OBE_DATA = {
         "TC6b": 0.255,
         "TC7": 0.425
       },
-      "productTitle": "Website Quán cà phê TEYUQ Coffee",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Bản phác thảo Wireframe",
-          "clo": "CLO1",
-          "tc": "TC2a",
-          "kind": "info"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Khai báo nguồn tham khảo",
-          "clo": "CLO5",
-          "tc": "TC7",
-          "kind": "info"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": false
     },
     {
@@ -6365,7 +4845,6 @@ window.OBE_DATA = {
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
       "docUrl": "https://drive.google.com/file/d/1tkbLwkzyyrJXzatSfwLw0MoeIvBCPLxG/view?usp=drivesdk",
-      "archiveNote": "",
       "productCategory": "Website Thương mại · Dịch vụ · Du lịch",
       "reportSummary": "Báo cáo tiệm cà phê sách có thiết kế, kiểm thử, phiên bản và nguồn.",
       "competencies": [
@@ -6433,9 +4912,9 @@ window.OBE_DATA = {
     },
     {
       "stt": 104,
-      "mssv": "2071020166",
-      "name": "Phan Anh Tài",
-      "givenName": "Tài",
+      "mssv": "HIDDEN_090",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 8.5,
       "isZero": false,
@@ -6444,17 +4923,16 @@ window.OBE_DATA = {
       "obeGroup": "Đạt tốt",
       "rawGroup": "Đạt tốt",
       "zeroDetail": "",
-      "pagesUrl": "https://taiphan208.github.io/hanoi-warriors-fc-a3",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://docs.google.com/document/d/1gCXH_zYBROWgftuznfu5Bod74l6WzwrO/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Chuyên đề & Ứng dụng tĩnh",
-      "reportSummary": "Hanoi Warriors FC hoạt động; báo cáo chi tiết, bảng yêu cầu và minh chứng theo tiêu chí rubric.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu"
       ],
-      "improvementNote": "Không ghi nhận thiếu sót cụ thể trong ghi chú rà soát.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.85,
         "TC1b": 0.425,
@@ -6469,28 +4947,15 @@ window.OBE_DATA = {
         "TC6b": 0.255,
         "TC7": 0.425
       },
-      "productTitle": "Website CLB Bóng đá Hanoi Warriors FC",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": false
     },
     {
       "stt": 105,
-      "mssv": "2071020167",
-      "name": "Lê Văn Thái",
-      "givenName": "Thái",
+      "mssv": "HIDDEN_091",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 8.5,
       "isZero": false,
@@ -6502,16 +4967,15 @@ window.OBE_DATA = {
       "pagesUrl": "",
       "hasPagesUrl": false,
       "urlStatus": "Chưa có link GitHub Pages hợp lệ trong hồ sơ",
-      "docUrl": "https://drive.google.com/file/d/1gUCoq73_Nh_FJVydsPt6dkUixWi8NSE7/view?usp=drivesdk",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Thương mại · Dịch vụ · Du lịch",
-      "reportSummary": "Báo cáo Food Journey 48 trang trong ZIP có thiết kế, kiểm thử và nguồn dày dặn.",
+      "reportSummary": "",
       "competencies": [
         "trình bày quá trình thiết kế",
         "có nội dung kiểm thử",
         "có ghi nguồn"
       ],
-      "improvementNote": "Không ghi nhận thiếu sót cụ thể trong ghi chú rà soát.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.85,
         "TC1b": 0.425,
@@ -6526,46 +4990,15 @@ window.OBE_DATA = {
         "TC6b": 0.255,
         "TC7": 0.425
       },
-      "productTitle": "Website Ẩm thực Food Journey",
-      "evidenceBadges": [
-        {
-          "label": "Thiếu URL Pages hợp lệ",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "warn"
-        },
-        {
-          "label": "Quy trình thiết kế giao diện",
-          "clo": "CLO1·CLO2",
-          "tc": "TC1a·1b",
-          "kind": "info"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Khai báo nguồn tham khảo",
-          "clo": "CLO5",
-          "tc": "TC7",
-          "kind": "info"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": false
     },
     {
       "stt": 106,
-      "mssv": "2071020168",
-      "name": "Kiều Cao Thăng",
-      "givenName": "Thăng",
+      "mssv": "HIDDEN_092",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 8.0,
       "isZero": false,
@@ -6574,19 +5007,18 @@ window.OBE_DATA = {
       "obeGroup": "Đạt khá",
       "rawGroup": "Đạt khá",
       "zeroDetail": "",
-      "pagesUrl": "https://caothangzzz55-cmyk.github.io/fit4014-a3-Portfolio/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://drive.google.com/file/d/1QB0vjH7I4gzwL3CG_KV_Edg6p2qm1EW6/view?usp=drivesdk",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Portfolio cá nhân & Hồ sơ năng lực",
-      "reportSummary": "Báo cáo portfolio 16 trang có nhiều kiểm thử và tài liệu; wireframe còn khái quát.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "có phác thảo giao diện",
         "có nội dung kiểm thử"
       ],
-      "improvementNote": "Báo cáo portfolio 16 trang có nhiều kiểm thử và tài liệu; wireframe còn khái quát.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.8,
         "TC1b": 0.4,
@@ -6601,40 +5033,15 @@ window.OBE_DATA = {
         "TC6b": 0.24,
         "TC7": 0.4
       },
-      "productTitle": "Website Portfolio cá nhân",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Bản phác thảo Wireframe",
-          "clo": "CLO1",
-          "tc": "TC2a",
-          "kind": "info"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 107,
-      "mssv": "2071020175",
-      "name": "Đào Duy Thương",
-      "givenName": "Thương",
+      "mssv": "HIDDEN_093",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 8.5,
       "isZero": false,
@@ -6646,15 +5053,14 @@ window.OBE_DATA = {
       "pagesUrl": "",
       "hasPagesUrl": false,
       "urlStatus": "Chưa có link GitHub Pages hợp lệ trong hồ sơ",
-      "docUrl": "https://drive.google.com/file/d/1E6xZrtJJ8fNKa1c119pFp-GmqzD2xW_6/view?usp=drivesdk",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Portfolio cá nhân & Hồ sơ năng lực",
-      "reportSummary": "Báo cáo portfolio 6 trang có kiểm thử và nguồn; URL Pages chưa ghi rõ.",
+      "reportSummary": "",
       "competencies": [
         "có nội dung kiểm thử",
         "có ghi nguồn"
       ],
-      "improvementNote": "Báo cáo portfolio 6 trang có kiểm thử và nguồn; URL Pages chưa ghi rõ.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.85,
         "TC1b": 0.425,
@@ -6669,40 +5075,15 @@ window.OBE_DATA = {
         "TC6b": 0.255,
         "TC7": 0.425
       },
-      "productTitle": "Website Portfolio cá nhân",
-      "evidenceBadges": [
-        {
-          "label": "Thiếu URL Pages hợp lệ",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "warn"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Khai báo nguồn tham khảo",
-          "clo": "CLO5",
-          "tc": "TC7",
-          "kind": "info"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 108,
-      "mssv": "2071020176",
-      "name": "Dương Sỹ Tiến",
-      "givenName": "Tiến",
+      "mssv": "HIDDEN_094",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 7.5,
       "isZero": false,
@@ -6711,18 +5092,17 @@ window.OBE_DATA = {
       "obeGroup": "Đạt khá",
       "rawGroup": "Đạt khá",
       "zeroDetail": "",
-      "pagesUrl": "https://duongsytien.github.io/MO_PHONG_MOTO_FIT404/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://drive.google.com/file/d/15sbHmfniQCcQb0BpzEU5ujsrwS85Zeqf/view?usp=drivesdk",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Chuyên đề & Ứng dụng tĩnh",
-      "reportSummary": "Báo cáo MOTO 24H có yêu cầu và kiểm thử; MSSV trên bìa thiếu một chữ số.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "có nội dung kiểm thử"
       ],
-      "improvementNote": "Báo cáo MOTO 24H có yêu cầu và kiểm thử; MSSV trên bìa thiếu một chữ số.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.75,
         "TC1b": 0.375,
@@ -6737,27 +5117,8 @@ window.OBE_DATA = {
         "TC6b": 0.225,
         "TC7": 0.375
       },
-      "productTitle": "Website Mô phỏng Xe MOTO 24H",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
@@ -6777,7 +5138,6 @@ window.OBE_DATA = {
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
       "docUrl": "https://docs.google.com/document/d/1tsTEMbZnQ-j9J9Ksn8XbAgC59swpqMTo/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
       "productCategory": "Website Thương mại · Dịch vụ · Du lịch",
       "reportSummary": "Website booking KOC 5 trang hoạt động; kiểm thử responsive, accessibility, tài liệu và nguồn tự viết rõ.",
       "competencies": [
@@ -6838,9 +5198,9 @@ window.OBE_DATA = {
     },
     {
       "stt": 110,
-      "mssv": "2071020190",
-      "name": "Nguyễn Văn Anh Tuấn",
-      "givenName": "Tuấn",
+      "mssv": "HIDDEN_095",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 8.5,
       "isZero": false,
@@ -6849,20 +5209,19 @@ window.OBE_DATA = {
       "obeGroup": "Đạt tốt",
       "rawGroup": "Đạt tốt",
       "zeroDetail": "",
-      "pagesUrl": "https://anhtuan221.github.io/BAI-KIEM-TRA-A3_NGUYEN-VAN-ANH-TUAN_CNTT-20_04/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://drive.google.com/file/d/1GQ7Ayd06_3WDuhrzvJgUEhnHDeHZUeAF/view?usp=drivesdk",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Chuyên đề & Ứng dụng tĩnh",
-      "reportSummary": "Báo cáo TechSupport SV có thiết kế, kiểm thử và khai báo AI; URL bị ngắt dòng.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "trình bày quá trình thiết kế",
         "có nội dung kiểm thử",
         "có khai báo AI"
       ],
-      "improvementNote": "Không ghi nhận thiếu sót cụ thể trong ghi chú rà soát.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.85,
         "TC1b": 0.425,
@@ -6877,46 +5236,15 @@ window.OBE_DATA = {
         "TC6b": 0.255,
         "TC7": 0.425
       },
-      "productTitle": "Website Hỗ trợ Kỹ thuật SV (TechSupport SV)",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Quy trình thiết kế giao diện",
-          "clo": "CLO1·CLO2",
-          "tc": "TC1a·1b",
-          "kind": "info"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Nhật ký khai báo AI & nguồn",
-          "clo": "CLO5",
-          "tc": "TC5·TC7",
-          "kind": "good"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": false
     },
     {
       "stt": 111,
-      "mssv": "2071020197",
-      "name": "Lã Đức Tuyền",
-      "givenName": "Tuyền",
+      "mssv": "HIDDEN_096",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 8.0,
       "isZero": false,
@@ -6925,20 +5253,19 @@ window.OBE_DATA = {
       "obeGroup": "Đạt khá",
       "rawGroup": "Đạt khá",
       "zeroDetail": "",
-      "pagesUrl": "https://ductuyen2902.github.io/K20_portfolio_CNTT20-04_LaDucTuyen/#gioi-thieu",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://docs.google.com/document/d/1LPSne5uxjCBbVBvNI2cy7Kf28ioF2nWC/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Portfolio cá nhân & Hồ sơ năng lực",
-      "reportSummary": "Portfolio bốn trang hoạt động; phần yêu cầu, kiểm thử, nguồn và bàn giao còn ngắn và chung.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "có nội dung kiểm thử",
         "có tài liệu bàn giao",
         "có ghi nguồn"
       ],
-      "improvementNote": "Portfolio bốn trang hoạt động; phần yêu cầu, kiểm thử, nguồn và bàn giao còn ngắn và chung.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.8,
         "TC1b": 0.4,
@@ -6953,46 +5280,15 @@ window.OBE_DATA = {
         "TC6b": 0.24,
         "TC7": 0.4
       },
-      "productTitle": "Website Portfolio cá nhân (4 trang)",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Hồ sơ bàn giao triển khai",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "info"
-        },
-        {
-          "label": "Khai báo nguồn tham khảo",
-          "clo": "CLO5",
-          "tc": "TC7",
-          "kind": "info"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 112,
-      "mssv": "2071020200",
-      "name": "Phan Tuấn Việt",
-      "givenName": "Việt",
+      "mssv": "HIDDEN_097",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 7.5,
       "isZero": false,
@@ -7001,18 +5297,17 @@ window.OBE_DATA = {
       "obeGroup": "Đạt khá",
       "rawGroup": "Đạt khá",
       "zeroDetail": "",
-      "pagesUrl": "https://phantuanviet1102-del.github.io/tuanviet1102.github.io/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://docs.google.com/document/d/13JEMNhXjkDx7VnpR5Q8KQr6ZpwnpQIOZ/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Thương mại · Dịch vụ · Du lịch",
-      "reportSummary": "Website tiện ích mua sắm hoạt động; báo cáo có nhiều bảng kiểm thử và đối chiếu với yêu cầu.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "có nội dung kiểm thử"
       ],
-      "improvementNote": "Không ghi nhận thiếu sót cụ thể trong ghi chú rà soát.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.75,
         "TC1b": 0.375,
@@ -7027,34 +5322,15 @@ window.OBE_DATA = {
         "TC6b": 0.225,
         "TC7": 0.375
       },
-      "productTitle": "Website Tiện ích Mua sắm",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": false
     },
     {
       "stt": 113,
-      "mssv": "2071020202",
-      "name": "Nguyễn Đức Việt",
-      "givenName": "Việt",
+      "mssv": "HIDDEN_098",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 8.5,
       "isZero": false,
@@ -7063,19 +5339,18 @@ window.OBE_DATA = {
       "obeGroup": "Đạt tốt",
       "rawGroup": "Đạt tốt",
       "zeroDetail": "",
-      "pagesUrl": "https://vietoni2008-cloud.github.io/-thi-t-k-wed/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://drive.google.com/file/d/1CN3whhxDYd0qdJLZvi_QuHLI517UYVkh/view?usp=drivesdk",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Tổ chức · Giáo dục · Chuyên đề",
-      "reportSummary": "Báo cáo An ninh mạng có kiểm thử, tài liệu và nguồn; cần chấm website riêng.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "có nội dung kiểm thử",
         "có ghi nguồn"
       ],
-      "improvementNote": "Không ghi nhận thiếu sót cụ thể trong ghi chú rà soát.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.85,
         "TC1b": 0.425,
@@ -7090,40 +5365,15 @@ window.OBE_DATA = {
         "TC6b": 0.255,
         "TC7": 0.425
       },
-      "productTitle": "Website Chuyên đề An ninh mạng",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Khai báo nguồn tham khảo",
-          "clo": "CLO5",
-          "tc": "TC7",
-          "kind": "info"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": false
     },
     {
       "stt": 114,
-      "mssv": "2071020204",
-      "name": "Phạm Hùng Vỹ",
-      "givenName": "Vỹ",
+      "mssv": "HIDDEN_099",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 8.5,
       "isZero": false,
@@ -7132,20 +5382,19 @@ window.OBE_DATA = {
       "obeGroup": "Đạt tốt",
       "rawGroup": "Đạt tốt",
       "zeroDetail": "",
-      "pagesUrl": "https://vyphamhung706-creator.github.io/bai-tap-lon/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://drive.google.com/file/d/1dJTYKbamAzdLb-I79ZNksYXn48E1M8n2/view?usp=drivesdk",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Tổ chức · Giáo dục · Chuyên đề",
-      "reportSummary": "Báo cáo website Đại Nam 37 trang có thiết kế, kiểm thử và nguồn.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "trình bày quá trình thiết kế",
         "có nội dung kiểm thử",
         "có ghi nguồn"
       ],
-      "improvementNote": "Không ghi nhận thiếu sót cụ thể trong ghi chú rà soát.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.85,
         "TC1b": 0.425,
@@ -7160,46 +5409,15 @@ window.OBE_DATA = {
         "TC6b": 0.255,
         "TC7": 0.425
       },
-      "productTitle": "Website Giới thiệu Đại học Đại Nam",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Quy trình thiết kế giao diện",
-          "clo": "CLO1·CLO2",
-          "tc": "TC1a·1b",
-          "kind": "info"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Khai báo nguồn tham khảo",
-          "clo": "CLO5",
-          "tc": "TC7",
-          "kind": "info"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": false
     },
     {
       "stt": 115,
-      "mssv": "2071020206",
-      "name": "Vy Đức Hiếu",
-      "givenName": "Hiếu",
+      "mssv": "HIDDEN_100",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 0.0,
       "isZero": true,
@@ -7207,16 +5425,15 @@ window.OBE_DATA = {
       "rawStatus": "Không có bài A3",
       "obeGroup": "0 nộp bài",
       "rawGroup": "Không có bài A3 hợp lệ",
-      "zeroDetail": "",
+      "zeroDetail": "Không có bài nộp A3 trong hồ sơ",
       "pagesUrl": "",
       "hasPagesUrl": false,
       "urlStatus": "Chưa có link GitHub Pages hợp lệ trong hồ sơ",
       "docUrl": "",
-      "archiveNote": "",
       "productCategory": "0 nộp bài",
-      "reportSummary": "0 nộp bài — Chưa có sản phẩm và báo cáo A3 hợp lệ.",
+      "reportSummary": "",
       "competencies": [],
-      "improvementNote": "0 nộp bài — Không có báo cáo A3 hợp lệ để đo năng lực qua A3.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.0,
         "TC1b": 0.0,
@@ -7231,15 +5448,15 @@ window.OBE_DATA = {
         "TC6b": 0.0,
         "TC7": 0.0
       },
-      "productTitle": "0 nộp bài (Không có sản phẩm A3 hợp lệ)",
+      "productTitle": "",
       "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 116,
-      "mssv": "2071020209",
-      "name": "Vũ Ngọc Khánh Trung",
-      "givenName": "Trung",
+      "mssv": "HIDDEN_101",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 7.0,
       "isZero": false,
@@ -7248,20 +5465,19 @@ window.OBE_DATA = {
       "obeGroup": "Cần củng cố",
       "rawGroup": "Cần củng cố",
       "zeroDetail": "",
-      "pagesUrl": "https://vungockhanhtrung.github.io/baitapweb/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://drive.google.com/file/d/1qp3z8gbcMM67zjOtoKDraC9sgQfKzI0g/view?usp=drivesdk",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Portfolio cá nhân & Hồ sơ năng lực",
-      "reportSummary": "Báo cáo portfolio có thiết kế và nguồn; còn lời nhắc chèn minh chứng, kiểm thử ngắn.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "trình bày quá trình thiết kế",
         "có nội dung kiểm thử",
         "có ghi nguồn"
       ],
-      "improvementNote": "Báo cáo portfolio có thiết kế và nguồn; còn lời nhắc chèn minh chứng, kiểm thử ngắn.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.7,
         "TC1b": 0.35,
@@ -7276,46 +5492,15 @@ window.OBE_DATA = {
         "TC6b": 0.21,
         "TC7": 0.35
       },
-      "productTitle": "Website Portfolio cá nhân",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Quy trình thiết kế giao diện",
-          "clo": "CLO1·CLO2",
-          "tc": "TC1a·1b",
-          "kind": "info"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Khai báo nguồn tham khảo",
-          "clo": "CLO5",
-          "tc": "TC7",
-          "kind": "info"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 117,
-      "mssv": "2071020210",
-      "name": "Nguyễn Văn Quốc Bảo",
-      "givenName": "Bảo",
+      "mssv": "HIDDEN_102",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 8.0,
       "isZero": false,
@@ -7327,15 +5512,14 @@ window.OBE_DATA = {
       "pagesUrl": "",
       "hasPagesUrl": false,
       "urlStatus": "Chưa có link GitHub Pages hợp lệ trong hồ sơ",
-      "docUrl": "https://docs.google.com/document/d/1E8Rm6bhOnJbdt0isWfpIWNRgs4fBssKv/edit?usp=drivesdk&ouid=109173226546642257349&rtpof=true&sd=true",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Chuyên đề & Ứng dụng tĩnh",
-      "reportSummary": "Báo cáo có phân tích và mã repo; chưa có URL Pages đúng trong hồ sơ, MSSV ở lời cam đoan không khớp bìa.",
+      "reportSummary": "",
       "competencies": [
         "Có bài A3 được chấm",
         "cần xem tệp gốc để mô tả năng lực cụ thể"
       ],
-      "improvementNote": "Báo cáo có phân tích và mã repo; chưa có URL Pages đúng trong hồ sơ, MSSV ở lời cam đoan không khớp bìa.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.8,
         "TC1b": 0.4,
@@ -7350,28 +5534,15 @@ window.OBE_DATA = {
         "TC6b": 0.24,
         "TC7": 0.4
       },
-      "productTitle": "Website Đồ án (Báo cáo & Mã nguồn Repo)",
-      "evidenceBadges": [
-        {
-          "label": "Thiếu URL Pages hợp lệ",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "warn"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": true
     },
     {
       "stt": 118,
-      "mssv": "2071020214",
-      "name": "Mai Lâm Duy",
-      "givenName": "Duy",
+      "mssv": "HIDDEN_103",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 8.5,
       "isZero": false,
@@ -7380,18 +5551,17 @@ window.OBE_DATA = {
       "obeGroup": "Đạt tốt",
       "rawGroup": "Đạt tốt",
       "zeroDetail": "",
-      "pagesUrl": "https://duy200779.github.io/mld-game-store/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://drive.google.com/file/d/1UO0yqmOeJrEVfzjrbBooxr6D9Hb3w8jg/view?usp=drivesdk",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Website Thương mại · Dịch vụ · Du lịch",
-      "reportSummary": "Báo cáo MLD Game Store có yêu cầu, kiểm thử và tài liệu tương đối đầy đủ.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu",
         "có nội dung kiểm thử"
       ],
-      "improvementNote": "Không ghi nhận thiếu sót cụ thể trong ghi chú rà soát.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.85,
         "TC1b": 0.425,
@@ -7406,34 +5576,15 @@ window.OBE_DATA = {
         "TC6b": 0.255,
         "TC7": 0.425
       },
-      "productTitle": "Website Cửa hàng Game (MLD Game Store)",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Kịch bản & minh chứng kiểm thử",
-          "clo": "CLO4",
-          "tc": "TC4b",
-          "kind": "good"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": false
     },
     {
       "stt": 119,
-      "mssv": "2071020223",
-      "name": "Nguyễn Thế Đạt",
-      "givenName": "Đạt",
+      "mssv": "HIDDEN_104",
+      "name": "",
+      "givenName": "",
       "className": "CNTT 20-04",
       "score": 8.5,
       "isZero": false,
@@ -7442,17 +5593,16 @@ window.OBE_DATA = {
       "obeGroup": "Đạt tốt",
       "rawGroup": "Đạt tốt",
       "zeroDetail": "",
-      "pagesUrl": "https://nthedat39-maker.github.io/K20_PORTFOLIO_CNTT-20-04/",
+      "pagesUrl": "",
       "hasPagesUrl": true,
       "urlStatus": "Mở được",
-      "docUrl": "https://drive.google.com/file/d/10ex3KE0v89uZUeOIhO-RvOHuIvzUXwXw/view?usp=drivesdk",
-      "archiveNote": "",
+      "docUrl": "",
       "productCategory": "Portfolio cá nhân & Hồ sơ năng lực",
-      "reportSummary": "Portfolio có báo cáo và URL; còn lời nhắc chèn minh chứng trong bản nộp.",
+      "reportSummary": "",
       "competencies": [
         "Có website công khai được ghi nhận mở được trong đợt đối chiếu"
       ],
-      "improvementNote": "Portfolio có báo cáo và URL; còn lời nhắc chèn minh chứng trong bản nộp.",
+      "improvementNote": "",
       "tcContrib": {
         "TC1a": 0.85,
         "TC1b": 0.425,
@@ -7467,21 +5617,8 @@ window.OBE_DATA = {
         "TC6b": 0.255,
         "TC7": 0.425
       },
-      "productTitle": "Website Portfolio cá nhân",
-      "evidenceBadges": [
-        {
-          "label": "Web GitHub Pages mở được",
-          "clo": "CLO6",
-          "tc": "TC3b",
-          "kind": "good"
-        },
-        {
-          "label": "Báo cáo kỹ thuật A3",
-          "clo": "CLO5",
-          "tc": "TC5",
-          "kind": "neutral"
-        }
-      ],
+      "productTitle": "",
+      "evidenceBadges": [],
       "hasIssueNote": true
     }
   ]

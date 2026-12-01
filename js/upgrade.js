@@ -15,63 +15,67 @@
     return b;
   };
 
-  /* ---------- A. Chip lọc nhanh ---------- */
-  const groupSelect = $("#sel-group");
-  const chipBar = document.createElement("div");
-  chipBar.className = "quick-chips";
-  chipBar.setAttribute("role", "group");
-  chipBar.setAttribute("aria-label", "Lọc nhanh theo nhóm kết quả");
+  /* ---------- A. Chip lọc nhanh (chỉ khởi tạo khi bảng cả lớp không bị tạm ẩn) ---------- */
+  const secStudentsEl = $("#sec-students");
+  const isRosterVisible = secStudentsEl && !secStudentsEl.hidden && !secStudentsEl.classList.contains("roster-temp-hidden");
+  if (isRosterVisible) {
+    const groupSelect = $("#sel-group");
+    const chipBar = document.createElement("div");
+    chipBar.className = "quick-chips";
+    chipBar.setAttribute("role", "group");
+    chipBar.setAttribute("aria-label", "Lọc nhanh theo nhóm kết quả");
 
-  [["ALL", "Tất cả"], ["Đạt tốt", "Đạt tốt"], ["Đạt khá", "Đạt khá"],
-   ["Cần củng cố", "Cần củng cố"], ["0 nộp bài", "0 nộp bài"]].forEach(([value, label]) => {
-    const chip = makeBtn("chip", `${label} <b></b>`);
-    chip.dataset.group = value;
-    chipBar.append(chip);
-  });
-  const resetChip = makeBtn("chip chip-reset", "✕ Xóa mọi bộ lọc");
-  chipBar.append(resetChip);
-  $(".table-toolbar").after(chipBar);
-
-  function syncChips() {
-    const cls = $("#class-switcher .seg-btn.active").dataset.class;
-    const list = cls === "ALL" ? DATA.students : DATA.students.filter((s) => s.className === cls);
-    chipBar.querySelectorAll("[data-group]").forEach((chip) => {
-      const v = chip.dataset.group;
-      chip.querySelector("b").textContent =
-        v === "ALL" ? list.length : list.filter((s) => s.obeGroup === v).length;
-      const on = groupSelect.value === v;
-      chip.classList.toggle("on", on);
-      chip.setAttribute("aria-pressed", String(on));
+    [["ALL", "Tất cả"], ["Đạt tốt", "Đạt tốt"], ["Đạt khá", "Đạt khá"],
+     ["Cần củng cố", "Cần củng cố"], ["0 nộp bài", "0 nộp bài"]].forEach(([value, label]) => {
+      const chip = makeBtn("chip", `${label} <b></b>`);
+      chip.dataset.group = value;
+      chipBar.append(chip);
     });
-  }
+    const resetChip = makeBtn("chip chip-reset", "✕ Xóa mọi bộ lọc");
+    chipBar.append(resetChip);
+    $(".table-toolbar").after(chipBar);
 
-  chipBar.addEventListener("click", (ev) => {
-    const chip = ev.target.closest("button");
-    if (!chip) return;
-    if (chip === resetChip) {
-      $("#inp-search").value = "";
-      fire($("#inp-search"), "input");
-      $("#sel-pages").value = "ALL";
-      fire($("#sel-pages"), "change");
-      const selEv = $("#sel-evidence");
-      if (selEv) {
-        selEv.value = "ALL";
-        fire(selEv, "change");
-      }
-      groupSelect.value = "ALL";
-    } else {
-      groupSelect.value = chip.dataset.group;
+    function syncChips() {
+      const cls = $("#class-switcher .seg-btn.active").dataset.class;
+      const list = cls === "ALL" ? DATA.students : DATA.students.filter((s) => s.className === cls);
+      chipBar.querySelectorAll("[data-group]").forEach((chip) => {
+        const v = chip.dataset.group;
+        chip.querySelector("b").textContent =
+          v === "ALL" ? list.length : list.filter((s) => s.obeGroup === v).length;
+        const on = groupSelect.value === v;
+        chip.classList.toggle("on", on);
+        chip.setAttribute("aria-pressed", String(on));
+      });
     }
-    fire(groupSelect, "change");
-    $("#btn-clear-chart-filter").click(); // tránh lọc chồng với cột biểu đồ
-  });
 
-  new MutationObserver(syncChips).observe($("#students-tbody"), { childList: true });
-  syncChips();
+    chipBar.addEventListener("click", (ev) => {
+      const chip = ev.target.closest("button");
+      if (!chip) return;
+      if (chip === resetChip) {
+        $("#inp-search").value = "";
+        fire($("#inp-search"), "input");
+        $("#sel-pages").value = "ALL";
+        fire($("#sel-pages"), "change");
+        const selEv = $("#sel-evidence");
+        if (selEv) {
+          selEv.value = "ALL";
+          fire(selEv, "change");
+        }
+        groupSelect.value = "ALL";
+      } else {
+        groupSelect.value = chip.dataset.group;
+      }
+      fire(groupSelect, "change");
+      $("#btn-clear-chart-filter").click();
+    });
+
+    new MutationObserver(syncChips).observe($("#students-tbody"), { childList: true });
+    syncChips();
+  }
 
   /* ---------- B. Chế độ trình chiếu ---------- */
   const root = document.documentElement;
-  const slides = [...document.querySelectorAll("main .section")];
+  const slides = [...document.querySelectorAll("main .section:not([hidden]):not(.roster-temp-hidden)")];
   let current = 0;
 
   const startBtn = makeBtn("btn btn-present", "▶ Trình chiếu");
@@ -110,7 +114,7 @@
     topMaskBtn.innerHTML = on ? "👁 Hiện danh tính (A)" : "🙈 Ẩn danh tính (A)";
   }
   topMaskBtn.addEventListener("click", () => setMask(!document.body.classList.contains("masked")));
-  setMask(true); // Mặc định làm mờ danh tính trên link công khai theo lựa chọn của giảng viên
+  setMask(true); // Mặc định làm mờ danh tính trên link công khai
 
   function start() {
     let first = 0;
@@ -137,9 +141,14 @@
   maskBtn.addEventListener("click", () => setMask(!document.body.classList.contains("masked")));
   exitBtn.addEventListener("click", stop);
 
-  // Bấm cột biểu đồ khi đang chiếu -> sang thẳng phần danh sách
+  // Bấm cột biểu đồ khi đang chiếu -> sang phần sản phẩm tiêu biểu (hoặc danh sách nếu đang bật)
   $("#score-chart-container").addEventListener("click", (ev) => {
-    if (presenting() && ev.target.closest(".bar-group")) show(slides.findIndex((s) => s.id === "sec-students"));
+    if (presenting() && ev.target.closest(".bar-group")) {
+      const idxStudents = slides.findIndex((s) => s.id === "sec-students");
+      const idxProducts = slides.findIndex((s) => s.id === "sec-products");
+      if (idxStudents !== -1) show(idxStudents);
+      else if (idxProducts !== -1) show(idxProducts);
+    }
   }, true);
 
   // capture: đọc trạng thái hộp thoại trước khi app.js đóng nó bằng Esc

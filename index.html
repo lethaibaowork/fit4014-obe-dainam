@@ -32,8 +32,8 @@
         </div>
 
         <div class="action-buttons">
-          <button type="button" class="btn btn-outline" id="btn-export-csv" title="Xuất danh sách CSV (nhóm 0 nộp bài xếp cuối)">
-            <span>⬇ Xuất CSV</span>
+          <button type="button" class="btn btn-outline" id="btn-export-csv" title="Xuất CSV 15 bài tiêu biểu (10 bài làm tốt &amp; 5 bài 7–8 điểm)">
+            <span>⬇ Xuất CSV (15 bài)</span>
           </button>
           <button type="button" class="btn btn-outline" id="btn-print" title="In hoặc lưu báo cáo PDF">
             <span>🖨 In / PDF</span>
@@ -52,8 +52,8 @@
         <a href="#sec-overview" class="subnav-link">1. Tổng quan OBE</a>
         <a href="#sec-distribution" class="subnav-link">2. Biểu đồ phân phối điểm</a>
         <a href="#sec-clo-matrix" class="subnav-link">3. Chuẩn đầu ra CLO &amp; 12 TC</a>
-        <a href="#sec-products" class="subnav-link">4. Sản phẩm năng lực đầu ra</a>
-        <a href="#sec-students" class="subnav-link">5. Danh sách &amp; Minh chứng (0 nộp bài xếp cuối)</a>
+        <a href="#sec-products" class="subnav-link">4. Sản phẩm tiêu biểu (10 Tốt · 5 Khá 7–8đ)</a>
+        <a href="#sec-students" class="subnav-link roster-temp-hidden" hidden aria-hidden="true">5. Danh sách &amp; Minh chứng (Tạm ẩn)</a>
       </div>
     </nav>
   </header>
@@ -105,8 +105,8 @@
 
             <div class="dnu-kv-actions">
               <a href="#sec-distribution" class="dnu-cta dnu-cta-orange">📊 Xem Biểu đồ Phân phối Điểm</a>
-              <a href="#sec-products" class="dnu-cta dnu-cta-glass">🌐 Xem Sản phẩm Năng lực Đầu ra</a>
-              <a href="#sec-students" class="dnu-cta dnu-cta-glass">📋 Danh sách 119 SV</a>
+              <a href="#showcase-top10" class="dnu-cta dnu-cta-glass">🏆 10 Bài làm tốt (9,0–9,5đ)</a>
+              <a href="#showcase-band78" class="dnu-cta dnu-cta-glass">📘 5 Bài mức 7,0–8,0 điểm</a>
             </div>
           </div>
 
@@ -175,7 +175,7 @@
             <span class="eyebrow">PHẦN 2 · PHÂN TÍCH PHỔ ĐIỂM ĐÁNH GIÁ A3</span>
             <h2>Biểu đồ phân phối điểm &amp; Tách nhóm 0 nộp bài ở cuối</h2>
             <p class="section-desc">
-              Toàn bộ sinh viên <strong>0 điểm</strong> được đẩy về cột cuối cùng bên phải và gắn nhãn <strong>"0 nộp bài"</strong> để không làm méo phổ điểm năng lực của nhóm có sản phẩm. Bấm vào cột bất kỳ để lọc danh sách bên dưới.
+              Toàn bộ sinh viên <strong>0 điểm</strong> được đẩy về cột cuối cùng bên phải và gắn nhãn <strong>"0 nộp bài"</strong> để không làm méo phổ điểm năng lực của nhóm có sản phẩm. <em>(Danh sách chi tiết cả lớp hiện đang tạm ẩn khỏi web; Phần 4 bên dưới giới thiệu chọn lọc 10 bài làm tốt và 5 bài mức 7–8 điểm).</em>
             </p>
           </div>
 
@@ -303,14 +303,15 @@
       </div>
 
       <!-- Top 10 Best Student Output Products Showcase -->
-      <div class="card showcase-card">
+      <div class="card showcase-card" id="showcase-top10">
         <div class="card-header showcase-header">
           <div>
-            <h3>10 Sản phẩm năng lực đầu ra tốt nhất tiêu biểu (9,0 – 9,5 điểm)</h3>
+            <span class="eyebrow">NHÓM XUẤT SẮC TIÊU BIỂU (9,0 – 9,5 ĐIỂM)</span>
+            <h3>10 Bài làm tốt tiêu biểu (9,0 – 9,5 điểm)</h3>
             <p class="card-sub" id="showcase-sub"></p>
           </div>
           <div class="segmented-control" id="showcase-filter" aria-label="Lọc loại hình sản phẩm tiêu biểu">
-            <button type="button" class="seg-btn active" data-cat="ALL">Top 10 toàn diện</button>
+            <button type="button" class="seg-btn active" data-cat="ALL">Tất cả (10 bài)</button>
             <button type="button" class="seg-btn" data-cat="Portfolio cá nhân & Hồ sơ năng lực">Portfolio</button>
             <button type="button" class="seg-btn" data-cat="Website Thương mại · Dịch vụ · Du lịch">Thương mại · Dịch vụ</button>
             <button type="button" class="seg-btn" data-cat="Website Tổ chức · Giáo dục · Chuyên đề">Tổ chức · Chuyên đề</button>
@@ -321,25 +322,25 @@
         </div>
       </div>
 
-      <!-- 4-5 Unsatisfactory / Remediation Representative Cases -->
-      <div class="card remediation-card">
+      <!-- 5 Representative 7.0 - 8.0 Point Student Works -->
+      <div class="card midband-card" id="showcase-band78">
         <div class="card-header">
           <div>
-            <span class="eyebrow">ĐỐI CHỨNG KIỂM ĐỊNH &amp; RÚT KINH NGHIỆM (CQI)</span>
-            <h3>Các trường hợp chưa đạt yêu cầu điển hình &amp; Lý do cụ thể</h3>
-            <p class="card-sub" id="remediation-sub">
-              Trích xuất 5 hồ sơ điển hình chưa đạt điều kiện công nhận A3 hoặc thiếu hụt nghiêm trọng minh chứng chuẩn đầu ra để làm căn cứ cải tiến học kỳ tới.
+            <span class="eyebrow">NHÓM ĐẠT KHÁ &amp; ĐẠT YÊU CẦU TIÊU BIỂU (7,0 – 8,0 ĐIỂM)</span>
+            <h3>5 Bài làm tiêu biểu mức 7,0 – 8,0 điểm</h3>
+            <p class="card-sub" id="midband-sub">
+              Tuyển chọn 5 đồ án đại diện phổ điểm 7,0–8,0 điểm có Website GitHub Pages hoạt động và báo cáo A3, phản ánh rõ phần chuẩn đầu ra đã đạt và các chi tiết có thể hoàn thiện thêm.
             </p>
           </div>
         </div>
-        <div class="remediation-grid" id="remediation-grid">
+        <div class="showcase-grid showcase-grid-top10" id="midband-grid">
           <!-- Rendered by app.js -->
         </div>
       </div>
     </section>
 
-    <!-- SECTION 5: FULL STUDENT TABLE (0 POINTS AT BOTTOM AS "0 NỘP BÀI") -->
-    <section id="sec-students" class="section">
+    <!-- SECTION 5: FULL STUDENT TABLE (TEMPORARILY HIDDEN FROM WEB PER INSTRUCTOR REQUEST) -->
+    <section id="sec-students" class="section roster-temp-hidden" hidden aria-hidden="true">
       <div class="card">
         <div class="card-header">
           <div>

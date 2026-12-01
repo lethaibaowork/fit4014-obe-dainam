@@ -7,6 +7,53 @@
     return;
   }
 
+  // Curated 15 Showcase Works (10 Best Works 9.0–9.5 + 5 Representative Works 7.0–8.0)
+  const TOP10_IDS = [
+    "1671020151", // Lê Ngọc Hưng (9.5 - CNTT 20-02 - Cafe Guest)
+    "2071020020", // Trần Việt Anh (9.5 - CNTT 20-04 - Audi Vietnam)
+    "1771020780", // Đỗ Trung Kiên (9.5 - CNTT 20-02 - Gein Hotel)
+    "2071020054", // Nguyễn Bình Dương (9.5 - CNTT 20-04 - Đồ án cuối kỳ)
+    "2071020088", // Lê Văn Hùng (9.5 - CNTT 20-02 - Portfolio cá nhân)
+    "2071020163", // Đỗ Thị Quỳnh (9.5 - CNTT 20-02 - Qtech)
+    "2071020046", // Bùi Trung Đức (9.5 - CNTT 20-02 - Portfolio cá nhân)
+    "2071020181", // Ngô Quốc Triệu (9.0 - CNTT 20-04 - BookingKOC101)
+    "2071020026", // Bàn An Bình (9.0 - CNTT 20-04 - Mượn trả sách)
+    "1771020359"  // Trần Đoàn Quang Huy (9.0 - CNTT 20-02 - Huni Uniform)
+  ];
+
+  const BAND78_CATALOG = [
+    {
+      mssv: "1771020011", // Nguyễn Chính Việt Anh (8.0 - CNTT 20-02)
+      achieved: "Website Portfolio cá nhân có GitHub Pages khớp mã nguồn; báo cáo trình bày wireframe, kịch bản kiểm thử và hồ sơ bàn giao tương đối đầy đủ.",
+      improve: "Mức độ chi tiết của ca kiểm thử và chiều sâu tương tác giao diện dừng ở ngưỡng Khá (8,0 điểm)."
+    },
+    {
+      mssv: "2071020164", // Tạ Hoàng Sơn (8.0 - CNTT 20-04)
+      achieved: "Website Tiệm Cà phê Sách vận hành ổn định; báo cáo A3 có đủ các phần thiết kế, kiểm thử, mốc phiên bản Git và nguồn tham khảo.",
+      improve: "Cần bổ sung thêm bằng chứng đối chiếu chi tiết trên nhiều kích thước màn hình để đạt mức Xuất sắc."
+    },
+    {
+      mssv: "2071020148", // Nguyễn Yến Nhi (7.5 - CNTT 20-04)
+      achieved: "Website Dịch vụ Tiệm Nail Nhi Xinh triển khai hoạt động tốt, mô tả rõ phương án bố cục đáp ứng (responsive) đa thiết bị.",
+      improve: "Phần minh chứng kiểm thử thực tế trong báo cáo còn ít ảnh chụp đối chiếu kết quả."
+    },
+    {
+      mssv: "2071020150", // Ma Tráng Pao (7.5 - CNTT 20-02)
+      achieved: "Báo cáo PDF 12 trang của Website Portfolio có phác thảo wireframe, bảng kiểm thử và khai báo nguồn tham khảo.",
+      improve: "Một số đường dẫn URL ghi giữa các mục trong tài liệu trình bày chưa thật thống nhất."
+    },
+    {
+      mssv: "1871020707", // Nguyễn Bá Khánh Duy (7.0 - CNTT 20-02)
+      achieved: "Website Đặt đồ ăn FoodOrder mở được công khai; báo cáo trong gói nộp có mục thiết kế giao diện và kiểm thử cơ bản.",
+      improve: "Phần quản lý mốc phiên bản và bản phác thảo wireframe còn trình bày ngắn gọn, cần mở rộng chi tiết kỹ thuật."
+    }
+  ];
+
+  function isFullRosterHidden() {
+    const sec = document.getElementById("sec-students");
+    return !sec || sec.hidden || sec.classList.contains("roster-temp-hidden");
+  }
+
   // State
   const state = {
     selectedClass: "ALL",        // "ALL" | "CNTT 20-02" | "CNTT 20-04"
@@ -87,10 +134,6 @@
         ? `Phạm vi: Cả 2 lớp (${total} sinh viên)`
         : `Phạm vi: Lớp ${state.selectedClass} (${total} sinh viên)`;
 
-    const nDropped = zeros.filter((s) => s.internalGroup === "Nghỉ học").length;
-    const nMidtermAbs = zeros.filter((s) => s.internalGroup === "Nghỉ giữa kỳ A2.1 / A2.2").length;
-    const nForgot = zeros.filter((s) => s.internalGroup === "Quên nộp Smart-Test / thiếu báo cáo").length;
-
     const kpiGrid = document.getElementById("kpi-grid");
     kpiGrid.innerHTML = `
       <div class="kpi-card kpi-primary">
@@ -132,7 +175,6 @@
         <div class="kpi-value" style="color:var(--zero)">${zeros.length}</div>
         <div class="kpi-sub">
           ${fmtPct(zeros.length, total)} sĩ số · Xếp cuối danh sách
-          <span class="internal-secret"><br />🔒 Nội bộ: ${nDropped} nghỉ học · ${nMidtermAbs} nghỉ GK · ${nForgot} quên/thiếu BC</span>
         </div>
       </div>
     `;
@@ -179,9 +221,6 @@
       const nA3 = list.filter((s) => !s.isZero).length;
       const nPages = list.filter((s) => s.hasPagesUrl).length;
       const zList = list.filter((s) => s.isZero);
-      const cDrop = zList.filter((s) => s.internalGroup === "Nghỉ học").length;
-      const cMid = zList.filter((s) => s.internalGroup === "Nghỉ giữa kỳ A2.1 / A2.2").length;
-      const cFor = zList.filter((s) => s.internalGroup === "Quên nộp Smart-Test / thiếu báo cáo").length;
       return `
         <tr>
           <td><strong>${esc(cls)}</strong></td>
@@ -190,7 +229,6 @@
           <td><strong>${nPages}</strong> (${fmtPct(nPages, n)} sĩ số · ${fmtPct(nPages, nA3)} A3)</td>
           <td style="color:var(--zero)">
             <strong>${zList.length}</strong> (${fmtPct(zList.length, n)})
-            <small class="internal-secret" style="margin-left:4px">🔒 ${cDrop} nghỉ học · ${cMid} nghỉ GK · ${cFor} quên/thiếu BC</small>
           </td>
         </tr>
       `;
@@ -450,7 +488,7 @@
           <div style="border-top:1px solid var(--border);padding-top:4px;margin-top:4px;font-size:0.76rem">
             CNTT 20-02: <strong>${b.count02}</strong> · CNTT 20-04: <strong>${b.count04}</strong>
           </div>
-          <div style="color:var(--primary);font-size:0.74rem;margin-top:4px;font-weight:600">Bấm để lọc danh sách sinh viên</div>
+          ${!isFullRosterHidden() ? '<div style="color:var(--primary);font-size:0.74rem;margin-top:4px;font-weight:600">Bấm để lọc danh sách sinh viên</div>' : ""}
         `;
         tooltip.classList.remove("hidden");
       });
@@ -476,14 +514,19 @@
         state.pagesFilter = "ALL";
         state.evidenceFilter = "ALL";
         state.searchQuery = "";
-        document.getElementById("sel-group").value = "ALL";
-        document.getElementById("sel-pages").value = "ALL";
+        const selG = document.getElementById("sel-group");
+        if (selG) selG.value = "ALL";
+        const selP = document.getElementById("sel-pages");
+        if (selP) selP.value = "ALL";
         const selEv = document.getElementById("sel-evidence");
         if (selEv) selEv.value = "ALL";
-        document.getElementById("inp-search").value = "";
+        const inpS = document.getElementById("inp-search");
+        if (inpS) inpS.value = "";
         renderScoreChart();
-        renderStudentTable();
-        document.getElementById("sec-students").scrollIntoView({ behavior: "smooth", block: "start" });
+        if (!isFullRosterHidden()) {
+          renderStudentTable();
+          document.getElementById("sec-students").scrollIntoView({ behavior: "smooth", block: "start" });
+        }
       });
     });
 
@@ -779,7 +822,6 @@
             </div>
             <div style="font-size:0.78rem;color:var(--text-secondary)">
               Chưa có sản phẩm &amp; báo cáo A3 hợp lệ để đo chuẩn đầu ra học phần.
-              <span class="internal-secret"><br />🔒 Nội bộ: Nghỉ học <strong>${zeroList.filter((s) => s.internalGroup === "Nghỉ học").length}</strong> · Nghỉ giữa kỳ A2.1/A2.2 <strong>${zeroList.filter((s) => s.internalGroup === "Nghỉ giữa kỳ A2.1 / A2.2").length}</strong> · Quên nộp Smart-Test / nộp thiếu báo cáo <strong>${zeroList.filter((s) => s.internalGroup === "Quên nộp Smart-Test / thiếu báo cáo").length}</strong></span>
             </div>
           </div>
         </div>
@@ -800,24 +842,11 @@
       </ul>
     `;
 
-    // Top 10 Best Products Showcase (strictly capped at 10 best representative works)
-    const TOP10_PRIORITY = [
-      "1671020151", // Lê Ngọc Hưng (9.5 - 20-02 - Cafe Guest)
-      "2071020020", // Trần Việt Anh (9.5 - 20-04 - Audi Vietnam)
-      "1771020780", // Đỗ Trung Kiên (9.5 - 20-02 - Gein Hotel)
-      "2071020054", // Nguyễn Bình Dương (9.5 - 20-04 - Đồ án cuối kỳ khớp repo)
-      "2071020088", // Lê Văn Hùng (9.5 - 20-02 - Portfolio đầy đủ bàn giao)
-      "2071020163", // Đỗ Thị Quỳnh (9.5 - 20-02 - Qtech)
-      "2071020046", // Bùi Trung Đức (9.5 - 20-02 - Portfolio khai báo AI rõ)
-      "2071020181", // Ngô Quốc Triệu (9.0 - 20-04 - BookingKOC101 5 trang)
-      "2071020026", // Bàn An Bình (9.0 - 20-04 - Mượn trả sách)
-      "1771020359"  // Trần Đoàn Quang Huy (9.0 - 20-02 - Huni Uniform)
-    ];
-    const prioMap = new Map(TOP10_PRIORITY.map((id, idx) => [id, idx]));
-    const hasTest = (s) => s.competencies.some((c) => c.toLowerCase().includes("kiểm thử"));
-
-    const pool = scoped
-      .filter((s) => !s.isZero && s.hasPagesUrl && s.score >= 9.0)
+    // 1. Top 10 Best Products Showcase (strictly the 10 curated best works 9.0–9.5)
+    const studentMap = new Map(scoped.map((s) => [s.mssv, s]));
+    const candidates = TOP10_IDS
+      .map((id) => studentMap.get(id))
+      .filter(Boolean)
       .filter((s) => {
         if (state.showcaseCat === "ALL") return true;
         if (state.showcaseCat === "Website Tổ chức · Giáo dục · Chuyên đề") {
@@ -827,18 +856,10 @@
           );
         }
         return s.productCategory === state.showcaseCat;
-      })
-      .sort((a, b) => {
-        const pa = prioMap.has(a.mssv) ? prioMap.get(a.mssv) : 999;
-        const pb = prioMap.has(b.mssv) ? prioMap.get(b.mssv) : 999;
-        if (pa !== pb) return pa - pb;
-        return b.score - a.score || Number(hasTest(b)) - Number(hasTest(a)) || a.stt - b.stt;
       });
 
-    const candidates = pool.slice(0, 10);
-
     document.getElementById("showcase-sub").textContent =
-      `Tuyển chọn gọn ${candidates.length} đồ án xuất sắc nhất (9,0–9,5 điểm) đại diện cho hai lớp, có đầy đủ Website GitHub Pages hoạt động và hồ sơ báo cáo A3 chuẩn mực.`;
+      `Tuyển chọn ${candidates.length} bài làm tốt nhất (9,0–9,5 điểm${state.selectedClass === "ALL" ? ", cân đối cả 2 lớp" : `, lớp ${state.selectedClass}`}) có đầy đủ Website GitHub Pages hoạt động và báo cáo A3 chuẩn mực. Bấm vào thẻ để xem phân rã 12 tiêu chí.`;
 
     const showcaseGrid = document.getElementById("showcase-grid");
     if (!candidates.length) {
@@ -850,7 +871,7 @@
             .map((b) => `<span class="ev-badge ${b.kind === "good" ? "ev-good" : ""}">${esc(b.label)} · <b>${esc(b.clo)}</b></span>`)
             .join("");
           return `
-            <article class="prod-card">
+            <article class="prod-card" data-mssv="${esc(s.mssv)}" title="Bấm để xem phân rã 12 tiêu chí A3">
               <div>
                 <div class="prod-top">
                   <div>
@@ -875,129 +896,56 @@
         .join("");
     }
 
-    // 4-5 Representative Unsatisfactory / Non-passing Cases with Explicit Reasons
-    const REMEDIATION_CATALOG = [
-      {
-        mssv: "2071020222",
-        issueTitle: "Chỉ nộp mã nguồn & tài liệu rời, thiếu báo cáo A3 tổng hợp",
-        statusTag: "0 điểm · Không đủ điều kiện A3",
-        severity: "zero",
-        reason:
-          "Gói nộp ZIP chỉ có mã nguồn portfolio và hai tệp PDF tài liệu kỹ thuật rời; không nộp báo cáo A3 tổng hợp theo biểu mẫu và chưa có đường dẫn GitHub Pages hợp lệ để kiểm chứng triển khai.",
-        missingClo: "Thiếu báo cáo tổng hợp TC5 (CLO5) · Thiếu URL triển khai TC3b (CLO6)"
-      },
-      {
-        mssv: "1771020119",
-        issueTitle: "Nộp nhầm báo cáo của học phần khác (sai môn)",
-        statusTag: "0 điểm · Hồ sơ không hợp lệ",
-        severity: "zero",
-        reason:
-          "Tệp nộp là báo cáo môn Thiết kế, lập trình Front-end năm 2025, không phải sản phẩm và báo cáo đánh giá A3 của học phần FIT4014 hiện tại; không có link GitHub Pages.",
-        missingClo: "Không có minh chứng CLO1–CLO6 của học phần FIT4014"
-      },
-      {
-        mssv: "2071020109",
-        issueTitle: "Nộp nhầm báo cáo môn Hệ thống máy tính (FIT4013)",
-        statusTag: "0 điểm · Hồ sơ không hợp lệ",
-        severity: "zero",
-        reason:
-          "Tệp gửi lên hệ thống là báo cáo của môn FIT4013, hoàn toàn không có mã nguồn website tĩnh, đường dẫn triển khai GitHub Pages hay báo cáo kỹ thuật A3 của môn FIT4014.",
-        missingClo: "Không có minh chứng CLO1–CLO6 của học phần FIT4014"
-      },
-      {
-        mssv: "2071020183",
-        issueTitle: "Có website chạy nhưng báo cáo DOCX để trống khung mẫu",
-        statusTag: "5,5 điểm · Thiếu hụt nặng minh chứng",
-        severity: "warn",
-        reason:
-          "Website công khai có hoạt động nhưng tệp báo cáo A3 gần như còn nguyên biểu mẫu trống; thiếu phân tích thiết kế giao diện, thiếu bảng kịch bản kiểm thử và thiếu hồ sơ bàn giao.",
-        missingClo: "Hổng minh chứng TC1a, TC2a (CLO1) · TC4b (CLO4) · TC5 (CLO5)"
-      },
-      {
-        mssv: "2071020130",
-        issueTitle: "Lẫn tên sinh viên khác trong báo cáo, ít minh chứng & gõ sai URL",
-        statusTag: "6,5 điểm · Sai quy cách & thiếu đối chiếu",
-        severity: "warn",
-        reason:
-          "Báo cáo rất ít ảnh minh chứng thực tế, xuất hiện tên của sinh viên khác trong nội dung và gõ sai địa chỉ URL GitHub Pages trong DOCX (phải tự tra cứu khôi phục lại).",
-        missingClo: "Vi phạm quy cách TC7 · Hạn chế minh chứng TC3b, TC4b (CLO4, CLO6)"
-      },
-      {
-        mssv: "2071020081",
-        issueTitle: "Lệch tên Repository với GitHub Pages & chưa điền khai báo AI",
-        statusTag: "6,5 điểm · Chưa đạt chuẩn quy cách bàn giao",
-        severity: "warn",
-        reason:
-          "Website và repo mở được nhưng đường dẫn repo và GitHub Pages không đồng nhất tên dự án; mục khai báo sử dụng AI trong báo cáo vẫn để nguyên câu chỉ dẫn mẫu chưa điền.",
-        missingClo: "Hạn chế quản lý cấu hình TC2b (CLO3) · Thiếu khai báo AI TC5, TC7 (CLO5)"
-      },
-      {
-        mssv: "2071020053",
-        issueTitle: "Chỉ nén mã nguồn & tệp chứa link GitHub, không viết báo cáo A3",
-        statusTag: "0 điểm · Không đủ điều kiện A3",
-        severity: "zero",
-        reason:
-          "Gói RAR nộp lên chỉ có mã nguồn, README và một tệp Word gắn đường dẫn GitHub; hoàn toàn không có nội dung báo cáo kỹ thuật A3 phân tích thiết kế, kiểm thử và bàn giao.",
-        missingClo: "Thiếu toàn bộ minh chứng báo cáo TC1a–TC7 (CLO1–CLO6)"
-      },
-      {
-        mssv: "2071020056",
-        issueTitle: "Báo cáo còn nhiều ô mẫu chưa điền, thiếu thiết kế & kiểm thử",
-        statusTag: "7,0 điểm · Cần củng cố hồ sơ kỹ thuật",
-        severity: "warn",
-        reason:
-          "Website công khai mở được nhưng tệp DOCX còn sót nhiều ô hướng dẫn của mẫu, thiếu hẳn mục phân tích thiết kế giao diện và không có minh chứng kiểm thử cụ thể.",
-        missingClo: "Thiếu hụt TC1a, TC2a (CLO1) · TC4b (CLO4)"
-      },
-      {
-        mssv: "2071020138",
-        issueTitle: "Có báo cáo đề tài nhưng thiếu URL GitHub Pages hợp lệ",
-        statusTag: "7,0 điểm · Thiếu minh chứng triển khai công khai",
-        severity: "warn",
-        reason:
-          "Báo cáo CLB dài 35 trang có trình bày thiết kế và thử nghiệm nhưng không cung cấp được đường dẫn GitHub Pages công khai hợp lệ để xác minh sản phẩm vận hành thực tế.",
-        missingClo: "Thiếu minh chứng triển khai công khai TC3b, TC6b (CLO6)"
-      }
-    ];
-
-    const studentMap = new Map(scoped.map((s) => [s.mssv, s]));
-    const remedItems = REMEDIATION_CATALOG
-      .filter((item) => studentMap.has(item.mssv))
-      .slice(0, 5);
-
-    const remedSub = document.getElementById("remediation-sub");
-    if (remedSub) {
-      remedSub.textContent =
-        `Chọn lọc ${remedItems.length} trường hợp chưa đạt yêu cầu hoặc hồ sơ yếu điển hình (${state.selectedClass === "ALL" ? "cả 2 lớp" : state.selectedClass}), chỉ rõ nguyên nhân chuyên môn/quy cách và chuẩn đầu ra bị thiếu hụt.`;
+    // 2. 5 Representative 7.0–8.0 Point Student Works
+    const midItems = BAND78_CATALOG.filter((item) => studentMap.has(item.mssv));
+    const midSub = document.getElementById("midband-sub");
+    if (midSub) {
+      midSub.textContent =
+        `Tuyển chọn ${midItems.length} bài làm tiêu biểu ở phổ điểm 7,0–8,0 (${state.selectedClass === "ALL" ? "cả 2 lớp" : `lớp ${state.selectedClass}`}) có đầy đủ Website GitHub Pages mở được và báo cáo A3, nêu rõ mặt đạt được và gợi ý hoàn thiện thêm.`;
     }
 
-    const remedGrid = document.getElementById("remediation-grid");
-    if (remedGrid) {
-      remedGrid.innerHTML = remedItems
-        .map((item) => {
+    const midGrid = document.getElementById("midband-grid");
+    if (midGrid) {
+      midGrid.innerHTML = midItems
+        .map((item, idx) => {
           const s = studentMap.get(item.mssv);
-          const isZeroCase = item.severity === "zero";
+          const tags = (s.evidenceBadges || [])
+            .map((b) => `<span class="ev-badge ${b.kind === "good" ? "ev-good" : b.kind === "warn" ? "ev-warn" : ""}">${esc(b.label)} · <b>${esc(b.clo)}</b></span>`)
+            .join("");
           return `
-            <article class="remed-card ${isZeroCase ? "remed-zero" : "remed-warn"}">
+            <article class="prod-card" data-mssv="${esc(s.mssv)}" title="Bấm để xem phân rã 12 tiêu chí A3">
               <div>
                 <div class="prod-top">
                   <div>
-                    <div class="remed-student">${esc(s.name)}</div>
-                    <div class="remed-meta">${esc(s.mssv)} · ${esc(s.className)}</div>
+                    <div class="prod-student"><span class="mid-rank-badge">#${idx + 1}</span> ${esc(s.name)}</div>
+                    <div class="prod-meta">${esc(s.mssv)} · ${esc(s.className)} · ${esc(s.productCategory)}</div>
                   </div>
-                  <span class="status-badge ${isZeroCase ? "badge-zero" : "badge-warn"}">${esc(item.statusTag)}</span>
+                  <span class="prod-score prod-score-mid">${fmtScore(s.score)} đ</span>
                 </div>
-                <div class="remed-issue-title">⚠ ${esc(item.issueTitle)}</div>
-                <p class="remed-reason"><strong>Lý do chưa đạt:</strong> ${esc(item.reason)}</p>
+                <div class="prod-topic-banner">🏷 ${esc(s.productTitle || s.productCategory)}</div>
+                <p class="prod-summary" style="margin-top:8px"><strong>Điểm đạt được:</strong> ${esc(item.achieved)}</p>
+                <div class="prod-improve-note"><strong>Gợi ý hoàn thiện thêm:</strong> ${esc(item.improve)}</div>
               </div>
-              <div class="remed-footer">
-                <span class="ev-badge ${isZeroCase ? "ev-zero" : "ev-warn"}">🎯 ${esc(item.missingClo)}</span>
+              <div style="margin-top:8px">
+                <div class="ev-badge-row" style="margin-bottom:8px">${tags}</div>
+                <div class="prod-links">
+                  ${s.pagesUrl ? `<a class="ext-link" href="${esc(s.pagesUrl)}" target="_blank" rel="noopener noreferrer">🌐 Mở Website Live ↗</a>` : ""}
+                  ${s.docUrl ? `<a class="ext-link" href="${esc(s.docUrl)}" target="_blank" rel="noopener noreferrer">📄 Báo cáo A3 ↗</a>` : ""}
+                </div>
               </div>
             </article>
           `;
         })
         .join("");
     }
+
+    // Allow clicking any showcase/midband card (except external links) to inspect 12-TC modal
+    document.querySelectorAll("#showcase-grid .prod-card[data-mssv], #midband-grid .prod-card[data-mssv]").forEach((card) => {
+      card.addEventListener("click", (ev) => {
+        if (ev.target.closest("a")) return;
+        openStudentModal(card.getAttribute("data-mssv"));
+      });
+    });
   }
 
   // 5. RENDER STUDENT TABLE (0 POINTS ALWAYS PUSHED TO BOTTOM AS "0 NỘP BÀI")
@@ -1097,6 +1045,11 @@
   }
 
   function renderStudentTable() {
+    if (isFullRosterHidden()) {
+      const tbodyHidden = document.getElementById("students-tbody");
+      if (tbodyHidden) tbodyHidden.innerHTML = "";
+      return;
+    }
     const filtered = getFilteredStudentsForTable();
     const submittedRows = filtered.filter((s) => !s.isZero);
     const zeroRows = filtered.filter((s) => s.isZero);
@@ -1106,7 +1059,6 @@
       <span>Hiển thị <strong>${filtered.length}</strong> sinh viên (Có bài nộp: <strong>${submittedRows.length}</strong> · Cuối danh sách - <strong>0 nộp bài</strong>: <strong style="color:var(--zero)">${zeroRows.length}</strong>)</span>
       <span style="display:inline-flex;align-items:center;gap:10px;flex-wrap:wrap">
         <span>Quy tắc: <strong>Nhóm 0 điểm luôn đẩy xuống cuối và ghi "0 nộp bài"</strong></span>
-        
       </span>
     `;
 
@@ -1198,9 +1150,6 @@
           </div>
           <div class="ev-badge-row">
             <span class="ev-badge ev-zero">✕ Chưa có minh chứng đo lường CLO1–CLO6 qua A3</span>
-          </div>
-          <div class="internal-secret internal-note-box">
-            🔒 <strong>Ghi chú nội bộ:</strong> ${esc(s.internalNote)}${extraAudit}
           </div>
         </div>
       `;
@@ -1343,11 +1292,7 @@
         ${!s.isZero ? `<div style="margin-top:10px"><strong>Điểm cần củng cố:</strong> <span style="color:var(--text-secondary)">${esc(s.improvementNote)}</span></div>` : ""}
         ${
           s.isZero
-            ? `<div class="internal-secret internal-note-box" style="margin-top:10px">
-                🔒 <strong>Ghi chú nội bộ giảng viên:</strong> ${esc(s.internalNote)}
-                ${s.internalAuditDetail && s.internalAuditDetail !== "Không có bài A3 hợp lệ." ? `<br /><span>Đối chiếu hồ sơ: ${esc(s.internalAuditDetail)}</span>` : ""}
-                ${s.archiveNote ? `<br /><span>Tệp lưu: <code>${esc(s.archiveNote)}</code></span>` : ""}
-              </div>`
+            ? ``
             : ""
         }
       </div>
@@ -1381,10 +1326,14 @@
     document.getElementById("student-modal").classList.add("hidden");
   }
 
-  // 7. EXPORT CSV (WITH 0 NỘP BÀI AT THE BOTTOM)
+  // 7. EXPORT CSV (15 SHOWCASE WORKS WHEN FULL ROSTER IS HIDDEN)
   function exportCsv() {
-    const rows = getFilteredStudentsForTable();
-    const includeInternal = document.body.classList.contains("show-internal-notes");
+    const scopedMap = new Map(getScopedStudents().map((s) => [s.mssv, s]));
+    const curatedIds = [...TOP10_IDS, ...BAND78_CATALOG.map((x) => x.mssv)];
+    const rows = isFullRosterHidden()
+      ? curatedIds.map((id) => scopedMap.get(id)).filter(Boolean)
+      : getFilteredStudentsForTable();
+    const includeInternal = !isFullRosterHidden() && document.body.classList.contains("show-internal-notes");
     const headers = [
       "ThuTuHienThi",
       "MSSV",
@@ -1445,7 +1394,9 @@
     const a = document.createElement("a");
     a.href = url;
     const clsSuffix = state.selectedClass === "ALL" ? "2Lop" : state.selectedClass.replace(/\s+/g, "_");
-    a.download = `FIT4014_OBE_KetQua_${clsSuffix}_0NopBaiCuoi.csv`;
+    a.download = isFullRosterHidden()
+      ? `FIT4014_15_BaiTieuBieu_${clsSuffix}.csv`
+      : `FIT4014_OBE_KetQua_${clsSuffix}_0NopBaiCuoi.csv`;
     document.body.appendChild(a);
     a.click();
     document.body.removeChild(a);
