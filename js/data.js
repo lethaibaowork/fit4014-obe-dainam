@@ -1,4 +1,4 @@
-// Dữ liệu chuẩn đầu ra OBE & 15 đồ án tiêu biểu FIT4014 (đã gỡ toàn bộ thống kê chung và thống kê theo lớp)
+// Dữ liệu chuẩn đầu ra OBE & 15 đồ án tiêu biểu FIT4014 (không lưu MSSV, không thống kê lớp)
 window.OBE_DATA = {
   "meta": {
     "courseCode": "FIT4014",
@@ -185,7 +185,6 @@ window.OBE_DATA = {
   "students": [
     {
       "stt": 1,
-      "mssv": "1671020151",
       "name": "Lê Ngọc Hưng",
       "givenName": "Hưng",
       "className": "",
@@ -256,11 +255,11 @@ window.OBE_DATA = {
           "kind": "neutral"
         }
       ],
-      "hasIssueNote": false
+      "hasIssueNote": false,
+      "uid": "SP01"
     },
     {
       "stt": 71,
-      "mssv": "2071020020",
       "name": "Trần Việt Anh",
       "givenName": "Anh",
       "className": "",
@@ -331,11 +330,11 @@ window.OBE_DATA = {
           "kind": "neutral"
         }
       ],
-      "hasIssueNote": false
+      "hasIssueNote": false,
+      "uid": "SP02"
     },
     {
       "stt": 6,
-      "mssv": "1771020780",
       "name": "Đỗ Trung Kiên",
       "givenName": "Kiên",
       "className": "",
@@ -399,11 +398,11 @@ window.OBE_DATA = {
           "kind": "neutral"
         }
       ],
-      "hasIssueNote": false
+      "hasIssueNote": false,
+      "uid": "SP03"
     },
     {
       "stt": 79,
-      "mssv": "2071020054",
       "name": "Nguyễn Bình Dương",
       "givenName": "Dương",
       "className": "",
@@ -467,11 +466,11 @@ window.OBE_DATA = {
           "kind": "neutral"
         }
       ],
-      "hasIssueNote": false
+      "hasIssueNote": false,
+      "uid": "SP04"
     },
     {
       "stt": 30,
-      "mssv": "2071020088",
       "name": "Lê Văn Hùng",
       "givenName": "Hùng",
       "className": "",
@@ -549,11 +548,11 @@ window.OBE_DATA = {
           "kind": "neutral"
         }
       ],
-      "hasIssueNote": false
+      "hasIssueNote": false,
+      "uid": "SP05"
     },
     {
       "stt": 47,
-      "mssv": "2071020163",
       "name": "Đỗ Thị Quỳnh",
       "givenName": "Quỳnh",
       "className": "",
@@ -617,11 +616,11 @@ window.OBE_DATA = {
           "kind": "neutral"
         }
       ],
-      "hasIssueNote": false
+      "hasIssueNote": false,
+      "uid": "SP06"
     },
     {
       "stt": 17,
-      "mssv": "2071020046",
       "name": "Bùi Trung Đức",
       "givenName": "Đức",
       "className": "",
@@ -678,11 +677,11 @@ window.OBE_DATA = {
           "kind": "neutral"
         }
       ],
-      "hasIssueNote": false
+      "hasIssueNote": false,
+      "uid": "SP07"
     },
     {
       "stt": 109,
-      "mssv": "2071020181",
       "name": "Ngô Quốc Triệu",
       "givenName": "Triệu",
       "className": "",
@@ -753,11 +752,11 @@ window.OBE_DATA = {
           "kind": "neutral"
         }
       ],
-      "hasIssueNote": false
+      "hasIssueNote": false,
+      "uid": "SP08"
     },
     {
       "stt": 72,
-      "mssv": "2071020026",
       "name": "Bàn An Bình",
       "givenName": "Bình",
       "className": "",
@@ -835,11 +834,11 @@ window.OBE_DATA = {
           "kind": "neutral"
         }
       ],
-      "hasIssueNote": false
+      "hasIssueNote": false,
+      "uid": "SP09"
     },
     {
       "stt": 4,
-      "mssv": "1771020359",
       "name": "Trần Đoàn Quang Huy",
       "givenName": "Huy",
       "className": "",
@@ -903,11 +902,11 @@ window.OBE_DATA = {
           "kind": "neutral"
         }
       ],
-      "hasIssueNote": false
+      "hasIssueNote": false,
+      "uid": "SP10"
     },
     {
       "stt": 2,
-      "mssv": "1771020011",
       "name": "Nguyễn Chính Việt Anh",
       "givenName": "Anh",
       "className": "",
@@ -978,11 +977,11 @@ window.OBE_DATA = {
           "kind": "neutral"
         }
       ],
-      "hasIssueNote": false
+      "hasIssueNote": false,
+      "uid": "SP11"
     },
     {
       "stt": 103,
-      "mssv": "2071020164",
       "name": "Tạ Hoàng Sơn",
       "givenName": "Sơn",
       "className": "",
@@ -1060,11 +1059,11 @@ window.OBE_DATA = {
           "kind": "neutral"
         }
       ],
-      "hasIssueNote": false
+      "hasIssueNote": false,
+      "uid": "SP12"
     },
     {
       "stt": 99,
-      "mssv": "2071020148",
       "name": "Nguyễn Yến Nhi",
       "givenName": "Nhi",
       "className": "",
@@ -1128,11 +1127,11 @@ window.OBE_DATA = {
           "kind": "neutral"
         }
       ],
-      "hasIssueNote": true
+      "hasIssueNote": true,
+      "uid": "SP13"
     },
     {
       "stt": 45,
-      "mssv": "2071020150",
       "name": "Ma Tráng Pao",
       "givenName": "Pao",
       "className": "",
@@ -1203,11 +1202,11 @@ window.OBE_DATA = {
           "kind": "neutral"
         }
       ],
-      "hasIssueNote": true
+      "hasIssueNote": true,
+      "uid": "SP14"
     },
     {
       "stt": 8,
-      "mssv": "1871020707",
       "name": "Nguyễn Bá Khánh Duy",
       "givenName": "Duy",
       "className": "",
@@ -1285,7 +1284,8 @@ window.OBE_DATA = {
           "kind": "neutral"
         }
       ],
-      "hasIssueNote": true
+      "hasIssueNote": true,
+      "uid": "SP15"
     }
   ]
 };

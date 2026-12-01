@@ -616,12 +616,12 @@
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
-.prod-card[data-mssv] {
+.prod-card[data-key] {
   cursor: pointer;
   transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
 }
 
-.prod-card[data-mssv]:hover {
+.prod-card[data-key]:hover {
   transform: translateY(-2px);
   box-shadow: var(--shadow-md);
   border-color: var(--primary);
@@ -708,18 +708,6 @@ html.presenting .present-hud {
   position: fixed; right: 18px; bottom: 18px; z-index: 70; display: flex; align-items: center; gap: 10px;
   padding: 8px 12px; border-radius: 999px; background: var(--bg-elevated);
   border: 1px solid var(--border-strong); box-shadow: var(--shadow-md); font-weight: 700;
-}
-
-/* Che danh tính (chỉ che Họ tên, MSSV; giữ rõ Sản phẩm, Minh chứng & nút mở Website Live) */
-body.masked #students-tbody tr.student-row td:nth-child(2),
-body.masked #students-tbody tr.student-row td:nth-child(3),
-body.masked #students-tbody tr.student-row td:nth-child(8),
-body.masked .prod-student,
-body.masked .prod-meta,
-body.masked #modal-student-meta,
-body.masked #modal-student-name,
-body.masked #modal-body-content > .modal-grid > .modal-box:nth-child(2) > div {
-  filter: blur(7px); user-select: none; pointer-events: none;
 }
 
 /* Ghi chú nội bộ giảng viên: MẶC ĐỊNH GIẤU HOÀN TOÀN */

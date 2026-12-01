@@ -9,45 +9,49 @@
 
   // Curated 15 Showcase Works (10 Best Works 9.0–9.5 + 5 Representative Works 7.0–8.0)
   const TOP10_IDS = [
-    "1671020151", // Lê Ngọc Hưng (9.5 - CNTT 20-02 - Cafe Guest)
-    "2071020020", // Trần Việt Anh (9.5 - CNTT 20-04 - Audi Vietnam)
-    "1771020780", // Đỗ Trung Kiên (9.5 - CNTT 20-02 - Gein Hotel)
-    "2071020054", // Nguyễn Bình Dương (9.5 - CNTT 20-04 - Đồ án cuối kỳ)
-    "2071020088", // Lê Văn Hùng (9.5 - CNTT 20-02 - Portfolio cá nhân)
-    "2071020163", // Đỗ Thị Quỳnh (9.5 - CNTT 20-02 - Qtech)
-    "2071020046", // Bùi Trung Đức (9.5 - CNTT 20-02 - Portfolio cá nhân)
-    "2071020181", // Ngô Quốc Triệu (9.0 - CNTT 20-04 - BookingKOC101)
-    "2071020026", // Bàn An Bình (9.0 - CNTT 20-04 - Mượn trả sách)
-    "1771020359"  // Trần Đoàn Quang Huy (9.0 - CNTT 20-02 - Huni Uniform)
+    "SP01", // Lê Ngọc Hưng (9.5 - CNTT 20-02 - Cafe Guest)
+    "SP02", // Trần Việt Anh (9.5 - CNTT 20-04 - Audi Vietnam)
+    "SP03", // Đỗ Trung Kiên (9.5 - CNTT 20-02 - Gein Hotel)
+    "SP04", // Nguyễn Bình Dương (9.5 - CNTT 20-04 - Đồ án cuối kỳ)
+    "SP05", // Lê Văn Hùng (9.5 - CNTT 20-02 - Portfolio cá nhân)
+    "SP06", // Đỗ Thị Quỳnh (9.5 - CNTT 20-02 - Qtech)
+    "SP07", // Bùi Trung Đức (9.5 - CNTT 20-02 - Portfolio cá nhân)
+    "SP08", // Ngô Quốc Triệu (9.0 - CNTT 20-04 - BookingKOC101)
+    "SP09", // Bàn An Bình (9.0 - CNTT 20-04 - Mượn trả sách)
+    "SP10"  // Trần Đoàn Quang Huy (9.0 - CNTT 20-02 - Huni Uniform)
   ];
 
   const BAND78_CATALOG = [
     {
-      mssv: "1771020011", // Nguyễn Chính Việt Anh (8.0 - CNTT 20-02)
+      mssv: "SP11", // Nguyễn Chính Việt Anh (8.0 - CNTT 20-02)
       achieved: "Website Portfolio cá nhân có GitHub Pages khớp mã nguồn; báo cáo trình bày wireframe, kịch bản kiểm thử và hồ sơ bàn giao tương đối đầy đủ.",
       improve: "Mức độ chi tiết của ca kiểm thử và chiều sâu tương tác giao diện dừng ở ngưỡng Khá (8,0 điểm)."
     },
     {
-      mssv: "2071020164", // Tạ Hoàng Sơn (8.0 - CNTT 20-04)
+      mssv: "SP12", // Tạ Hoàng Sơn (8.0 - CNTT 20-04)
       achieved: "Website Tiệm Cà phê Sách vận hành ổn định; báo cáo A3 có đủ các phần thiết kế, kiểm thử, mốc phiên bản Git và nguồn tham khảo.",
       improve: "Cần bổ sung thêm bằng chứng đối chiếu chi tiết trên nhiều kích thước màn hình để đạt mức Xuất sắc."
     },
     {
-      mssv: "2071020148", // Nguyễn Yến Nhi (7.5 - CNTT 20-04)
+      mssv: "SP13", // Nguyễn Yến Nhi (7.5 - CNTT 20-04)
       achieved: "Website Dịch vụ Tiệm Nail Nhi Xinh triển khai hoạt động tốt, mô tả rõ phương án bố cục đáp ứng (responsive) đa thiết bị.",
       improve: "Phần minh chứng kiểm thử thực tế trong báo cáo còn ít ảnh chụp đối chiếu kết quả."
     },
     {
-      mssv: "2071020150", // Ma Tráng Pao (7.5 - CNTT 20-02)
+      mssv: "SP14", // Ma Tráng Pao (7.5 - CNTT 20-02)
       achieved: "Báo cáo PDF 12 trang của Website Portfolio có phác thảo wireframe, bảng kiểm thử và khai báo nguồn tham khảo.",
       improve: "Một số đường dẫn URL ghi giữa các mục trong tài liệu trình bày chưa thật thống nhất."
     },
     {
-      mssv: "1871020707", // Nguyễn Bá Khánh Duy (7.0 - CNTT 20-02)
+      mssv: "SP15", // Nguyễn Bá Khánh Duy (7.0 - CNTT 20-02)
       achieved: "Website Đặt đồ ăn FoodOrder mở được công khai; báo cáo trong gói nộp có mục thiết kế giao diện và kiểm thử cơ bản.",
       improve: "Phần quản lý mốc phiên bản và bản phác thảo wireframe còn trình bày ngắn gọn, cần mở rộng chi tiết kỹ thuật."
     }
   ];
+
+  function getItemKey(s) {
+    return s.uid || s.mssv;
+  }
 
   function isFullRosterHidden() {
     const sec = document.getElementById("sec-students");
@@ -858,7 +862,7 @@
     }
 
     // 1. Top 10 Best Products Showcase (strictly the 10 curated best works 9.0–9.5)
-    const studentMap = new Map(scoped.map((s) => [s.mssv, s]));
+    const studentMap = new Map(scoped.map((s) => [getItemKey(s), s]));
     const candidates = TOP10_IDS
       .map((id) => studentMap.get(id))
       .filter(Boolean)
@@ -885,16 +889,14 @@
           const tags = (s.evidenceBadges || [])
             .map((b) => `<span class="ev-badge ${b.kind === "good" ? "ev-good" : ""}">${esc(b.label)} · <b>${esc(b.clo)}</b></span>`)
             .join("");
-          const metaText = isStatsHidden()
-            ? `${esc(s.mssv)} · ${esc(s.productCategory)}`
-            : `${esc(s.mssv)} · ${esc(s.className)} · ${esc(s.productCategory)}`;
+          const itemKey = getItemKey(s);
           return `
-            <article class="prod-card" data-mssv="${esc(s.mssv)}" title="Bấm để xem phân rã 12 tiêu chí A3">
+            <article class="prod-card" data-key="${esc(itemKey)}" title="Bấm để xem phân rã 12 tiêu chí A3">
               <div>
                 <div class="prod-top">
                   <div>
                     <div class="prod-student"><span class="top-rank-badge">#${idx + 1}</span> ${esc(s.name)}</div>
-                    <div class="prod-meta">${metaText}</div>
+                    <div class="prod-meta">${esc(s.productCategory)}</div>
                   </div>
                   <span class="prod-score">${fmtScore(s.score)} đ</span>
                 </div>
@@ -930,16 +932,14 @@
           const tags = (s.evidenceBadges || [])
             .map((b) => `<span class="ev-badge ${b.kind === "good" ? "ev-good" : b.kind === "warn" ? "ev-warn" : ""}">${esc(b.label)} · <b>${esc(b.clo)}</b></span>`)
             .join("");
-          const metaText = isStatsHidden()
-            ? `${esc(s.mssv)} · ${esc(s.productCategory)}`
-            : `${esc(s.mssv)} · ${esc(s.className)} · ${esc(s.productCategory)}`;
+          const itemKey = getItemKey(s);
           return `
-            <article class="prod-card" data-mssv="${esc(s.mssv)}" title="Bấm để xem phân rã 12 tiêu chí A3">
+            <article class="prod-card" data-key="${esc(itemKey)}" title="Bấm để xem phân rã 12 tiêu chí A3">
               <div>
                 <div class="prod-top">
                   <div>
                     <div class="prod-student"><span class="mid-rank-badge">#${idx + 1}</span> ${esc(s.name)}</div>
-                    <div class="prod-meta">${metaText}</div>
+                    <div class="prod-meta">${esc(s.productCategory)}</div>
                   </div>
                   <span class="prod-score prod-score-mid">${fmtScore(s.score)} đ</span>
                 </div>
@@ -961,10 +961,10 @@
     }
 
     // Allow clicking any showcase/midband card (except external links) to inspect 12-TC modal
-    document.querySelectorAll("#showcase-grid .prod-card[data-mssv], #midband-grid .prod-card[data-mssv]").forEach((card) => {
+    document.querySelectorAll("#showcase-grid .prod-card[data-key], #midband-grid .prod-card[data-key]").forEach((card) => {
       card.addEventListener("click", (ev) => {
         if (ev.target.closest("a")) return;
-        openStudentModal(card.getAttribute("data-mssv"));
+        openStudentModal(card.getAttribute("data-key"));
       });
     });
   }
@@ -1227,9 +1227,8 @@
     `;
 
     return `
-      <tr class="student-row ${s.isZero ? "zero-row" : ""}" data-mssv="${esc(s.mssv)}">
+      <tr class="student-row ${s.isZero ? "zero-row" : ""}" data-mssv="${esc(getItemKey(s))}">
         <td>${index}</td>
-        <td><code>${esc(s.mssv)}</code></td>
         <td><strong>${esc(s.name)}</strong></td>
         <td>${esc(s.className)}</td>
         <td class="col-score">${scoreDisplay}</td>
@@ -1242,13 +1241,11 @@
   }
 
   // 6. STUDENT MODAL WITH 12 TC BREAKDOWN
-  function openStudentModal(mssv) {
-    const s = DATA.students.find((item) => item.mssv === mssv);
+  function openStudentModal(key) {
+    const s = DATA.students.find((item) => getItemKey(item) === key || item.mssv === key);
     if (!s) return;
 
-    document.getElementById("modal-student-meta").textContent = isStatsHidden()
-      ? `MSSV: ${s.mssv}`
-      : `MSSV: ${s.mssv} · Lớp: ${s.className}`;
+    document.getElementById("modal-student-meta").textContent = s.productCategory || "Hồ sơ sản phẩm đánh giá A3";
     document.getElementById("modal-student-name").textContent = s.name;
 
     const tcRows = DATA.criteria
@@ -1349,9 +1346,9 @@
     document.getElementById("student-modal").classList.add("hidden");
   }
 
-  // 7. EXPORT CSV (15 SHOWCASE WORKS WHEN FULL ROSTER IS HIDDEN)
+  // 7. EXPORT CSV (15 SHOWCASE WORKS, WITHOUT STUDENT IDs)
   function exportCsv() {
-    const scopedMap = new Map(getScopedStudents().map((s) => [s.mssv, s]));
+    const scopedMap = new Map(getScopedStudents().map((s) => [getItemKey(s), s]));
     const curatedIds = [...TOP10_IDS, ...BAND78_CATALOG.map((x) => x.mssv)];
     const rows = isFullRosterHidden()
       ? curatedIds.map((id) => scopedMap.get(id)).filter(Boolean)
@@ -1359,7 +1356,6 @@
     const includeInternal = !isFullRosterHidden() && document.body.classList.contains("show-internal-notes");
     const headers = [
       "ThuTuHienThi",
-      "MSSV",
       "HoVaTen",
       ...(!isStatsHidden() ? ["Lop"] : []),
       "DiemA3",
@@ -1391,7 +1387,6 @@
         : (s.evidenceBadges || []).map((b) => `${b.label} [${b.clo}]`).join("; ");
       const rowData = [
         idx + 1,
-        s.mssv,
         s.name,
         ...(!isStatsHidden() ? [s.className] : []),
         s.score,
